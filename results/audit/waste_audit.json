@@ -1,0 +1,62 @@
+{
+ "v4 s0.5 no_drill_rule": {
+  "profit": 3182181.4348180885,
+  "haul_idle": 0.28131333017538857,
+  "plant_idle": 0.21706583752076192,
+  "waste_share": 0.4755387589811035,
+  "waste_cost": 380661.34694473125,
+  "band_penalty": 482134.26473723864,
+  "drill_spend": 0.0,
+  "rec_curve_loss": 0.0,
+  "util_loss": 0.0,
+  "hardness_idle": 0.0,
+  "ore_dumped_loss": 267248.9366274325,
+  "waste_milled_loss": 111253.87143109836,
+  "misrouted_share": 0.11273938238565917
+ },
+ "v4 s0.5 drill_rule": {
+  "profit": 2914680.9542912925,
+  "haul_idle": 0.22404767842521864,
+  "plant_idle": 0.24775294308702228,
+  "waste_share": 0.5269837420871396,
+  "waste_cost": 462330.2742235953,
+  "band_penalty": 449101.5389690855,
+  "drill_spend": 139360.0,
+  "rec_curve_loss": 0.0,
+  "util_loss": 0.0,
+  "hardness_idle": 0.0,
+  "ore_dumped_loss": 45638.09516687678,
+  "waste_milled_loss": 28781.423546287402,
+  "misrouted_share": 0.04400057526794714
+ },
+ "v4 s0.5 info_oracle_rule": {
+  "profit": 3687197.7805651003,
+  "haul_idle": 0.2707269307363975,
+  "plant_idle": 0.15094739074999125,
+  "waste_share": 0.42913327388665823,
+  "waste_cost": 357089.2609063408,
+  "band_penalty": 392839.4731705008,
+  "drill_spend": 0.0,
+  "rec_curve_loss": 0.0,
+  "util_loss": 0.0,
+  "hardness_idle": 0.0,
+  "ore_dumped_loss": 10918.029815400745,
+  "waste_milled_loss": 14089.782810234681,
+  "misrouted_share": 0.03451394310206603
+ },
+ "v2 s0.3 tuned_rule": {
+  "profit": 2359231.339677614,
+  "haul_idle": 0.38190156934707586,
+  "plant_idle": 0.360969455617819,
+  "waste_share": 0.4886343706657186,
+  "waste_cost": 331834.9702476815,
+  "band_penalty": 166246.4424536883,
+  "drill_spend": 0.0,
+  "rec_curve_loss": 619111.5912363637,
+  "util_loss": 99735.5502017447,
+  "hardness_idle": 0.05361472355394209,
+  "ore_dumped_loss": 561958.914429669,
+  "waste_milled_loss": 40001.2558883251,
+  "misrouted_share": 0.21278002642881028
+ }
+}

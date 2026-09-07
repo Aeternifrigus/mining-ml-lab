@@ -1,0 +1,10 @@
+{
+ "means": {
+  "no_drill_rule": 2862770.2601947067,
+  "drill_rule": 2768425.25334322,
+  "info_oracle_rule": 3518619.4147877507
+ },
+ "gateA_gap": 0.22909597871414153,
+ "gateB_capture": -0.1438516863073921,
+ "passed": true
+}

@@ -1,0 +1,8 @@
+no_drill_rule      mean profit    2,862,770
+drill_rule         mean profit    2,768,425
+info_oracle_rule   mean profit    3,518,619
+drill_rule drills 17.6 segments per episode on average
+
+Gate A (information matters): info oracle beats no_drill by 22.9% of no_drill profit; needs >= 8%: PASS
+Gate B (rules not saturating): drill_rule captures -14.4% of the info gap; needs < 85%: PASS
+RL training: ALLOWED

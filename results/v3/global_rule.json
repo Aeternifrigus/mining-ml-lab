@@ -1,0 +1,20 @@
+{
+ "theta": [
+  0.07719590602542395,
+  0.8497923952657342,
+  0.35356074161141926,
+  0.9618695547924592,
+  0.9071887914412604,
+  1.00565778014589
+ ],
+ "knobs": [
+  "ceiling_margin",
+  "bias_weight",
+  "strip_spare",
+  "pile_fill",
+  "util_target",
+  "floor_grade"
+ ],
+ "train_mean_profit": 2439034.542214985,
+ "episodes": 8000
+}

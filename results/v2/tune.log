@@ -1,0 +1,21 @@
+iter  0  best mean profit 1,900,035  episodes 400
+iter  1  best mean profit 2,413,787  episodes 800
+iter  2  best mean profit 2,620,664  episodes 1200
+iter  3  best mean profit 2,620,664  episodes 1600
+iter  4  best mean profit 2,620,664  episodes 2000
+iter  5  best mean profit 2,620,664  episodes 2400
+iter  6  best mean profit 2,687,353  episodes 2800
+iter  7  best mean profit 2,687,353  episodes 3200
+iter  8  best mean profit 2,687,353  episodes 3600
+iter  9  best mean profit 2,687,353  episodes 4000
+iter 10  best mean profit 2,715,299  episodes 4400
+iter 11  best mean profit 2,715,299  episodes 4800
+iter 12  best mean profit 2,716,794  episodes 5200
+iter 13  best mean profit 2,754,481  episodes 5600
+iter 14  best mean profit 2,754,481  episodes 6000
+iter 15  best mean profit 2,754,481  episodes 6400
+iter 16  best mean profit 2,754,481  episodes 6800
+iter 17  best mean profit 2,754,481  episodes 7200
+iter 18  best mean profit 2,754,481  episodes 7600
+iter 19  best mean profit 2,754,481  episodes 8000
+{'ceiling_margin': np.float64(0.104), 'bias_weight': np.float64(0.654), 'strip_spare': np.float64(0.398), 'pile_fill': np.float64(0.943), 'util_target': np.float64(0.913), 'floor_grade': np.float64(1.009)}

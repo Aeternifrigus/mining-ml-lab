@@ -1,0 +1,12 @@
+[project]
+name = "minerl"
+version = "0.1.0"
+description = "Stockpile and blending control for an open-pit mine: RL agent versus MILP planners"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "pyomo", "highspy", "gymnasium", "stable-baselines3", "matplotlib", "requests"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

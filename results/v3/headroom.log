@@ -1,0 +1,12 @@
+global rule tuned: train mean profit 2,439,035 (8000 episodes, 45s)
+bin g_mid/g_scale/util_pen=(0, 0, 0): per-bin 2,375,057  global 2,398,650  gain -1.0%  [80s]
+bin g_mid/g_scale/util_pen=(0, 0, 1): per-bin 2,245,193  global 2,275,432  gain -1.3%  [114s]
+bin g_mid/g_scale/util_pen=(0, 1, 0): per-bin 2,264,033  global 2,237,526  gain +1.2%  [148s]
+bin g_mid/g_scale/util_pen=(0, 1, 1): per-bin 2,086,399  global 2,112,902  gain -1.3%  [183s]
+bin g_mid/g_scale/util_pen=(1, 0, 0): per-bin 1,744,793  global 1,773,719  gain -1.6%  [218s]
+bin g_mid/g_scale/util_pen=(1, 0, 1): per-bin 1,653,897  global 1,701,256  gain -2.8%  [253s]
+bin g_mid/g_scale/util_pen=(1, 1, 0): per-bin 1,710,297  global 1,680,191  gain +1.8%  [290s]
+bin g_mid/g_scale/util_pen=(1, 1, 1): per-bin 1,640,087  global 1,574,892  gain +4.1%  [327s]
+
+POOLED over 800 fresh scenarios: per-bin rules 1,964,969, global rule 1,969,321, gain -0.2% (95% interval -1.4% to +1.0%)
+GATE (>= 5%): FAILED, adaptation has no value in this design, stop

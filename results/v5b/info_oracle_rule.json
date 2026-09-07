@@ -1,0 +1,30 @@
+{
+ "theta": [
+  0.3332953521088808,
+  0.40235258222377296,
+  0.5770121526215911,
+  0.7812569565510219,
+  0.988433393634214,
+  1.0257541632017209,
+  1.2443880419093918,
+  0.2132857632983228,
+  0.9524110494195401,
+  5102.9130646983585
+ ],
+ "drilling": false,
+ "knobs": [
+  "ceiling_margin",
+  "bias_weight",
+  "strip_spare",
+  "pile_fill",
+  "util_target",
+  "floor_grade",
+  "nbr_weight",
+  "rho_hat",
+  "grade_scale",
+  "voi_threshold"
+ ],
+ "train_mean_profit": 4066808.360508175,
+ "episodes": 4800,
+ "seconds": 16.87129306793213
+}

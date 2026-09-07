@@ -1,0 +1,68 @@
+{
+  "0.5": {
+    "drill_rule": {
+      "mean": 2732430.7611704334,
+      "std": 2163090.734147486
+    },
+    "bayesian_no_drill": {
+      "mean": 2446032.2733424315,
+      "std": 2247098.9926597136
+    },
+    "bayesian_analytical": {
+      "mean": 2690970.3504780834,
+      "std": 2011777.2345514009,
+      "drilled": 15.25,
+      "diff": -41460.41069235001,
+      "pct": -1.517345335205877
+    },
+    "bayesian_chance_constrained": {
+      "mean": 2690970.3504780834,
+      "std": 2011777.2345514009,
+      "drilled": 15.25,
+      "diff": -41460.41069235001,
+      "pct": -1.517345335205877
+    },
+    "bayesian_milp_H15_B4": {
+      "error": "Solver pyomo.contrib.appsi.solvers.highs.Highs is not available (NotFound)."
+    },
+    "bayesian_milp_H15_B6": {
+      "error": "Solver pyomo.contrib.appsi.solvers.highs.Highs is not available (NotFound)."
+    },
+    "bayesian_milp_H20_B4": {
+      "error": "Solver pyomo.contrib.appsi.solvers.highs.Highs is not available (NotFound)."
+    }
+  },
+  "0.8": {
+    "drill_rule": {
+      "mean": 3178376.4577870327,
+      "std": 2987897.6175917494
+    },
+    "bayesian_no_drill": {
+      "mean": 2730614.8252269863,
+      "std": 3194676.771112687
+    },
+    "bayesian_analytical": {
+      "mean": 3380902.421253869,
+      "std": 3154659.060519807,
+      "drilled": 14.425,
+      "diff": 202525.96346683614,
+      "pct": 6.371994197561049
+    },
+    "bayesian_chance_constrained": {
+      "mean": 3380902.421253869,
+      "std": 3154659.060519807,
+      "drilled": 14.425,
+      "diff": 202525.96346683614,
+      "pct": 6.371994197561049
+    },
+    "bayesian_milp_H15_B4": {
+      "error": "Solver pyomo.contrib.appsi.solvers.highs.Highs is not available (NotFound)."
+    },
+    "bayesian_milp_H15_B6": {
+      "error": "Solver pyomo.contrib.appsi.solvers.highs.Highs is not available (NotFound)."
+    },
+    "bayesian_milp_H20_B4": {
+      "error": "Solver pyomo.contrib.appsi.solvers.highs.Highs is not available (NotFound)."
+    }
+  }
+}

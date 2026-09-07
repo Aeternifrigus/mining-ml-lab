@@ -1,0 +1,2244 @@
+{
+  "test_profits": [
+    {
+      "sigma": 0.5,
+      "seed": 83000,
+      "method": "drill_rule",
+      "profit": 2593932.1125123645,
+      "drilled": 16.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83000,
+      "method": "bayesian_no_drill_rule",
+      "profit": 4486644.69488275,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83000,
+      "method": "bayesian_drill_rule",
+      "profit": 3317693.862972459,
+      "drilled": 16.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83000,
+      "method": "info_oracle_rule",
+      "profit": 4302814.530568911,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83001,
+      "method": "drill_rule",
+      "profit": 4748838.281105305,
+      "drilled": 18.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83001,
+      "method": "bayesian_no_drill_rule",
+      "profit": 4593897.8172120005,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83001,
+      "method": "bayesian_drill_rule",
+      "profit": 4451086.870585006,
+      "drilled": 10.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83001,
+      "method": "info_oracle_rule",
+      "profit": 5195839.1773725925,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83002,
+      "method": "drill_rule",
+      "profit": 3929177.320187015,
+      "drilled": 14.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83002,
+      "method": "bayesian_no_drill_rule",
+      "profit": 4063049.663426414,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83002,
+      "method": "bayesian_drill_rule",
+      "profit": 2552836.874523258,
+      "drilled": 15.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83002,
+      "method": "info_oracle_rule",
+      "profit": 3687310.828787593,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83003,
+      "method": "drill_rule",
+      "profit": 1200728.4946380728,
+      "drilled": 20.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83003,
+      "method": "bayesian_no_drill_rule",
+      "profit": 1349457.4845695463,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83003,
+      "method": "bayesian_drill_rule",
+      "profit": 1356797.0673735265,
+      "drilled": 14.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83003,
+      "method": "info_oracle_rule",
+      "profit": 1466734.5135837377,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83004,
+      "method": "drill_rule",
+      "profit": 1624065.6981065143,
+      "drilled": 19.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83004,
+      "method": "bayesian_no_drill_rule",
+      "profit": 1634681.5493998353,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83004,
+      "method": "bayesian_drill_rule",
+      "profit": 1340226.6868466688,
+      "drilled": 15.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83004,
+      "method": "info_oracle_rule",
+      "profit": 1725300.2080260385,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83005,
+      "method": "drill_rule",
+      "profit": 3046166.7870108956,
+      "drilled": 17.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83005,
+      "method": "bayesian_no_drill_rule",
+      "profit": -291017.32479999994,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83005,
+      "method": "bayesian_drill_rule",
+      "profit": 3076039.2019379074,
+      "drilled": 8.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83005,
+      "method": "info_oracle_rule",
+      "profit": 3056351.742134503,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83006,
+      "method": "drill_rule",
+      "profit": -142856.14766853236,
+      "drilled": 16.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83006,
+      "method": "bayesian_no_drill_rule",
+      "profit": 882401.9236199993,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83006,
+      "method": "bayesian_drill_rule",
+      "profit": 337284.702480828,
+      "drilled": 19.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83006,
+      "method": "info_oracle_rule",
+      "profit": 1047701.9902511716,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83007,
+      "method": "drill_rule",
+      "profit": 5726109.564561186,
+      "drilled": 18.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83007,
+      "method": "bayesian_no_drill_rule",
+      "profit": 7299290.668475391,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83007,
+      "method": "bayesian_drill_rule",
+      "profit": 6330010.567951067,
+      "drilled": 12.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83007,
+      "method": "info_oracle_rule",
+      "profit": 6327470.94074305,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83008,
+      "method": "drill_rule",
+      "profit": 2470162.7906711344,
+      "drilled": 22.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83008,
+      "method": "bayesian_no_drill_rule",
+      "profit": 650340.804402556,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83008,
+      "method": "bayesian_drill_rule",
+      "profit": 2205416.4210000853,
+      "drilled": 18.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83008,
+      "method": "info_oracle_rule",
+      "profit": 2621138.210851841,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83009,
+      "method": "drill_rule",
+      "profit": -41934.49025207965,
+      "drilled": 22.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83009,
+      "method": "bayesian_no_drill_rule",
+      "profit": 568128.450507652,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83009,
+      "method": "bayesian_drill_rule",
+      "profit": 565253.1605408336,
+      "drilled": 14.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83009,
+      "method": "info_oracle_rule",
+      "profit": 573789.2542975461,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83010,
+      "method": "drill_rule",
+      "profit": 3594028.8335704487,
+      "drilled": 16.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83010,
+      "method": "bayesian_no_drill_rule",
+      "profit": 3997444.495666239,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83010,
+      "method": "bayesian_drill_rule",
+      "profit": 3415406.37741347,
+      "drilled": 16.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83010,
+      "method": "info_oracle_rule",
+      "profit": 3364819.9339750228,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83011,
+      "method": "drill_rule",
+      "profit": 1019336.276183997,
+      "drilled": 19.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83011,
+      "method": "bayesian_no_drill_rule",
+      "profit": 554750.7218462051,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83011,
+      "method": "bayesian_drill_rule",
+      "profit": 653003.7246633255,
+      "drilled": 14.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83011,
+      "method": "info_oracle_rule",
+      "profit": 41848.49869242104,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83012,
+      "method": "drill_rule",
+      "profit": -1108563.5298901915,
+      "drilled": 22.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83012,
+      "method": "bayesian_no_drill_rule",
+      "profit": -677542.1022342268,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83012,
+      "method": "bayesian_drill_rule",
+      "profit": -715440.2682943371,
+      "drilled": 16.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83012,
+      "method": "info_oracle_rule",
+      "profit": -138479.9508238479,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83013,
+      "method": "drill_rule",
+      "profit": 205932.18739127278,
+      "drilled": 23.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83013,
+      "method": "bayesian_no_drill_rule",
+      "profit": -573060.1497331528,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83013,
+      "method": "bayesian_drill_rule",
+      "profit": -564348.699254208,
+      "drilled": 15.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83013,
+      "method": "info_oracle_rule",
+      "profit": 657092.9849571064,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83014,
+      "method": "drill_rule",
+      "profit": 3825729.58306637,
+      "drilled": 14.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83014,
+      "method": "bayesian_no_drill_rule",
+      "profit": 5455540.150167626,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83014,
+      "method": "bayesian_drill_rule",
+      "profit": 4523712.5061030695,
+      "drilled": 15.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83014,
+      "method": "info_oracle_rule",
+      "profit": 4275322.7782383,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83015,
+      "method": "drill_rule",
+      "profit": 4716430.9891298255,
+      "drilled": 17.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83015,
+      "method": "bayesian_no_drill_rule",
+      "profit": 5324766.927420543,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83015,
+      "method": "bayesian_drill_rule",
+      "profit": 4578534.563226103,
+      "drilled": 12.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83015,
+      "method": "info_oracle_rule",
+      "profit": 5248189.092640753,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83016,
+      "method": "drill_rule",
+      "profit": 3286740.8666767906,
+      "drilled": 22.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83016,
+      "method": "bayesian_no_drill_rule",
+      "profit": 2704944.793668947,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83016,
+      "method": "bayesian_drill_rule",
+      "profit": 2443035.1698325817,
+      "drilled": 16.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83016,
+      "method": "info_oracle_rule",
+      "profit": 3141360.0513031515,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83017,
+      "method": "drill_rule",
+      "profit": 3034992.0486071035,
+      "drilled": 18.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83017,
+      "method": "bayesian_no_drill_rule",
+      "profit": 3372648.5895438995,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83017,
+      "method": "bayesian_drill_rule",
+      "profit": 2977425.9464402506,
+      "drilled": 22.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83017,
+      "method": "info_oracle_rule",
+      "profit": 3699312.496582013,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83018,
+      "method": "drill_rule",
+      "profit": 2478250.463676757,
+      "drilled": 21.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83018,
+      "method": "bayesian_no_drill_rule",
+      "profit": 2446120.3906569164,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83018,
+      "method": "bayesian_drill_rule",
+      "profit": 2636828.4679290103,
+      "drilled": 12.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83018,
+      "method": "info_oracle_rule",
+      "profit": 3889390.2814388,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83019,
+      "method": "drill_rule",
+      "profit": 2824064.9021390514,
+      "drilled": 18.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83019,
+      "method": "bayesian_no_drill_rule",
+      "profit": 1855514.1971061088,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83019,
+      "method": "bayesian_drill_rule",
+      "profit": 2201931.636505085,
+      "drilled": 17.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83019,
+      "method": "info_oracle_rule",
+      "profit": 3444729.6509235855,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83020,
+      "method": "drill_rule",
+      "profit": -834201.514877618,
+      "drilled": 24.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83020,
+      "method": "bayesian_no_drill_rule",
+      "profit": -821442.9553991867,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83020,
+      "method": "bayesian_drill_rule",
+      "profit": -231214.0908769475,
+      "drilled": 20.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83020,
+      "method": "info_oracle_rule",
+      "profit": 132754.39896814918,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83021,
+      "method": "drill_rule",
+      "profit": 3444070.2270151293,
+      "drilled": 22.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83021,
+      "method": "bayesian_no_drill_rule",
+      "profit": 3680776.6572145387,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83021,
+      "method": "bayesian_drill_rule",
+      "profit": 2362484.5411254847,
+      "drilled": 28.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83021,
+      "method": "info_oracle_rule",
+      "profit": 3118357.1316625807,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83022,
+      "method": "drill_rule",
+      "profit": 3862652.314465535,
+      "drilled": 23.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83022,
+      "method": "bayesian_no_drill_rule",
+      "profit": 3858366.122972904,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83022,
+      "method": "bayesian_drill_rule",
+      "profit": 3608284.8554953057,
+      "drilled": 13.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83022,
+      "method": "info_oracle_rule",
+      "profit": 5204150.038918472,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83023,
+      "method": "drill_rule",
+      "profit": 7742472.950531236,
+      "drilled": 16.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83023,
+      "method": "bayesian_no_drill_rule",
+      "profit": 7305463.727327285,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83023,
+      "method": "bayesian_drill_rule",
+      "profit": 6482144.450233408,
+      "drilled": 10.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83023,
+      "method": "info_oracle_rule",
+      "profit": 7042142.971662282,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83024,
+      "method": "drill_rule",
+      "profit": 2099483.0554529987,
+      "drilled": 23.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83024,
+      "method": "bayesian_no_drill_rule",
+      "profit": 1819112.5829109428,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83024,
+      "method": "bayesian_drill_rule",
+      "profit": 1656288.3659710817,
+      "drilled": 15.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83024,
+      "method": "info_oracle_rule",
+      "profit": 2027815.245989017,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83025,
+      "method": "drill_rule",
+      "profit": 1659416.1454811723,
+      "drilled": 16.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83025,
+      "method": "bayesian_no_drill_rule",
+      "profit": 1078796.6553488818,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83025,
+      "method": "bayesian_drill_rule",
+      "profit": 1789550.8196305677,
+      "drilled": 17.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83025,
+      "method": "info_oracle_rule",
+      "profit": 2054610.97483581,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83026,
+      "method": "drill_rule",
+      "profit": 2827854.1482586674,
+      "drilled": 20.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83026,
+      "method": "bayesian_no_drill_rule",
+      "profit": 962384.8698259182,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83026,
+      "method": "bayesian_drill_rule",
+      "profit": 2888067.581405679,
+      "drilled": 15.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83026,
+      "method": "info_oracle_rule",
+      "profit": 2871678.12342457,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83027,
+      "method": "drill_rule",
+      "profit": 7521743.018804138,
+      "drilled": 13.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83027,
+      "method": "bayesian_no_drill_rule",
+      "profit": 8004396.051128153,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83027,
+      "method": "bayesian_drill_rule",
+      "profit": 6165829.57707857,
+      "drilled": 12.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83027,
+      "method": "info_oracle_rule",
+      "profit": 6897029.744700011,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83028,
+      "method": "drill_rule",
+      "profit": 2105444.35327943,
+      "drilled": 20.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83028,
+      "method": "bayesian_no_drill_rule",
+      "profit": 3021954.0946524073,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83028,
+      "method": "bayesian_drill_rule",
+      "profit": 2703258.5242057233,
+      "drilled": 15.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83028,
+      "method": "info_oracle_rule",
+      "profit": 3705748.53746743,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83029,
+      "method": "drill_rule",
+      "profit": 2192996.982792486,
+      "drilled": 15.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83029,
+      "method": "bayesian_no_drill_rule",
+      "profit": 3466656.8208114663,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83029,
+      "method": "bayesian_drill_rule",
+      "profit": 2824734.9611398512,
+      "drilled": 17.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83029,
+      "method": "info_oracle_rule",
+      "profit": 2130919.99351799,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83030,
+      "method": "drill_rule",
+      "profit": -1074221.454735967,
+      "drilled": 16.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83030,
+      "method": "bayesian_no_drill_rule",
+      "profit": -442579.9376676935,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83030,
+      "method": "bayesian_drill_rule",
+      "profit": -381073.701770866,
+      "drilled": 22.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83030,
+      "method": "info_oracle_rule",
+      "profit": -344589.83499246265,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83031,
+      "method": "drill_rule",
+      "profit": 7974193.085970985,
+      "drilled": 8.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83031,
+      "method": "bayesian_no_drill_rule",
+      "profit": 8086665.373666728,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83031,
+      "method": "bayesian_drill_rule",
+      "profit": 8256010.664390586,
+      "drilled": 5.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83031,
+      "method": "info_oracle_rule",
+      "profit": 7981653.149698297,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83032,
+      "method": "drill_rule",
+      "profit": 4009783.910510009,
+      "drilled": 16.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83032,
+      "method": "bayesian_no_drill_rule",
+      "profit": 2642955.151226393,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83032,
+      "method": "bayesian_drill_rule",
+      "profit": 4260223.850017725,
+      "drilled": 14.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83032,
+      "method": "info_oracle_rule",
+      "profit": 3985950.2121602804,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83033,
+      "method": "drill_rule",
+      "profit": 4413354.732400029,
+      "drilled": 18.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83033,
+      "method": "bayesian_no_drill_rule",
+      "profit": 2196652.4846169567,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83033,
+      "method": "bayesian_drill_rule",
+      "profit": 3632409.697972265,
+      "drilled": 18.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83033,
+      "method": "info_oracle_rule",
+      "profit": 4434763.150020501,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83034,
+      "method": "drill_rule",
+      "profit": 2520102.2977209813,
+      "drilled": 20.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83034,
+      "method": "bayesian_no_drill_rule",
+      "profit": 3445862.4969090745,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83034,
+      "method": "bayesian_drill_rule",
+      "profit": 996347.5793240261,
+      "drilled": 24.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83034,
+      "method": "info_oracle_rule",
+      "profit": 1770332.482253577,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83035,
+      "method": "drill_rule",
+      "profit": -294202.83462659613,
+      "drilled": 18.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83035,
+      "method": "bayesian_no_drill_rule",
+      "profit": -765893.0145390058,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83035,
+      "method": "bayesian_drill_rule",
+      "profit": 200299.87026746006,
+      "drilled": 17.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83035,
+      "method": "info_oracle_rule",
+      "profit": 981742.4672681552,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83036,
+      "method": "drill_rule",
+      "profit": 1978441.2022082154,
+      "drilled": 12.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83036,
+      "method": "bayesian_no_drill_rule",
+      "profit": 5488515.206219239,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83036,
+      "method": "bayesian_drill_rule",
+      "profit": 5044669.966110054,
+      "drilled": 13.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83036,
+      "method": "info_oracle_rule",
+      "profit": 4917790.459532243,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83037,
+      "method": "drill_rule",
+      "profit": 1748692.657186302,
+      "drilled": 15.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83037,
+      "method": "bayesian_no_drill_rule",
+      "profit": 2365970.074456784,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83037,
+      "method": "bayesian_drill_rule",
+      "profit": 2297380.1333560375,
+      "drilled": 14.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83037,
+      "method": "info_oracle_rule",
+      "profit": 2333137.0517781144,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83038,
+      "method": "drill_rule",
+      "profit": 2871813.848474133,
+      "drilled": 17.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83038,
+      "method": "bayesian_no_drill_rule",
+      "profit": 3170080.5433893288,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83038,
+      "method": "bayesian_drill_rule",
+      "profit": 3201025.8480367097,
+      "drilled": 16.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83038,
+      "method": "info_oracle_rule",
+      "profit": 3309825.54543506,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83039,
+      "method": "drill_rule",
+      "profit": 3496008.2890827768,
+      "drilled": 10.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83039,
+      "method": "bayesian_no_drill_rule",
+      "profit": 4098318.1150794458,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83039,
+      "method": "bayesian_drill_rule",
+      "profit": 2199355.685234616,
+      "drilled": 9.0
+    },
+    {
+      "sigma": 0.5,
+      "seed": 83039,
+      "method": "info_oracle_rule",
+      "profit": 3264297.1316685965,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83000,
+      "method": "drill_rule",
+      "profit": 5017036.508161904,
+      "drilled": 16.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83000,
+      "method": "bayesian_no_drill_rule",
+      "profit": 2327003.2980710096,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83000,
+      "method": "bayesian_drill_rule",
+      "profit": 5128422.428319913,
+      "drilled": 21.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83000,
+      "method": "info_oracle_rule",
+      "profit": 3950293.273630014,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83001,
+      "method": "drill_rule",
+      "profit": 950946.4368497293,
+      "drilled": 16.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83001,
+      "method": "bayesian_no_drill_rule",
+      "profit": 5385538.382286185,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83001,
+      "method": "bayesian_drill_rule",
+      "profit": 5039206.295678275,
+      "drilled": 10.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83001,
+      "method": "info_oracle_rule",
+      "profit": 5820474.4228559295,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83002,
+      "method": "drill_rule",
+      "profit": 2980332.340507842,
+      "drilled": 15.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83002,
+      "method": "bayesian_no_drill_rule",
+      "profit": 4959506.398994719,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83002,
+      "method": "bayesian_drill_rule",
+      "profit": 4682723.078391721,
+      "drilled": 17.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83002,
+      "method": "info_oracle_rule",
+      "profit": 5331866.12649685,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83003,
+      "method": "drill_rule",
+      "profit": 1539104.2377114512,
+      "drilled": 14.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83003,
+      "method": "bayesian_no_drill_rule",
+      "profit": 1103235.568708601,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83003,
+      "method": "bayesian_drill_rule",
+      "profit": 1087109.7874362739,
+      "drilled": 14.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83003,
+      "method": "info_oracle_rule",
+      "profit": 785033.7455911877,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83004,
+      "method": "drill_rule",
+      "profit": 1200818.5052879036,
+      "drilled": 24.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83004,
+      "method": "bayesian_no_drill_rule",
+      "profit": -339687.97664423985,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83004,
+      "method": "bayesian_drill_rule",
+      "profit": 139750.40339075864,
+      "drilled": 13.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83004,
+      "method": "info_oracle_rule",
+      "profit": 1539924.6209027881,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83005,
+      "method": "drill_rule",
+      "profit": 3012595.563531053,
+      "drilled": 19.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83005,
+      "method": "bayesian_no_drill_rule",
+      "profit": -291017.32479999994,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83005,
+      "method": "bayesian_drill_rule",
+      "profit": 3520710.2693807413,
+      "drilled": 8.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83005,
+      "method": "info_oracle_rule",
+      "profit": 3744480.3183896136,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83006,
+      "method": "drill_rule",
+      "profit": 835020.7071441575,
+      "drilled": 16.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83006,
+      "method": "bayesian_no_drill_rule",
+      "profit": 262443.5876146403,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83006,
+      "method": "bayesian_drill_rule",
+      "profit": 597501.5105843208,
+      "drilled": 16.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83006,
+      "method": "info_oracle_rule",
+      "profit": 1105830.4000878197,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83007,
+      "method": "drill_rule",
+      "profit": 10866115.285225376,
+      "drilled": 19.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83007,
+      "method": "bayesian_no_drill_rule",
+      "profit": 10537811.771408554,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83007,
+      "method": "bayesian_drill_rule",
+      "profit": 11166130.042429699,
+      "drilled": 11.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83007,
+      "method": "info_oracle_rule",
+      "profit": 11621720.305577666,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83008,
+      "method": "drill_rule",
+      "profit": 2217517.3756116387,
+      "drilled": 24.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83008,
+      "method": "bayesian_no_drill_rule",
+      "profit": 832847.4941062344,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83008,
+      "method": "bayesian_drill_rule",
+      "profit": 846496.0511139166,
+      "drilled": 13.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83008,
+      "method": "info_oracle_rule",
+      "profit": 3132408.3067994732,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83009,
+      "method": "drill_rule",
+      "profit": -593972.3070797262,
+      "drilled": 17.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83009,
+      "method": "bayesian_no_drill_rule",
+      "profit": -594851.5157258904,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83009,
+      "method": "bayesian_drill_rule",
+      "profit": -297743.9484280806,
+      "drilled": 21.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83009,
+      "method": "info_oracle_rule",
+      "profit": 107940.35966688319,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83010,
+      "method": "drill_rule",
+      "profit": 5095410.93595477,
+      "drilled": 10.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83010,
+      "method": "bayesian_no_drill_rule",
+      "profit": 621263.9224693376,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83010,
+      "method": "bayesian_drill_rule",
+      "profit": 622713.1328829775,
+      "drilled": 12.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83010,
+      "method": "info_oracle_rule",
+      "profit": 3212703.487224343,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83011,
+      "method": "drill_rule",
+      "profit": -351311.7743871849,
+      "drilled": 9.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83011,
+      "method": "bayesian_no_drill_rule",
+      "profit": 461264.40482538415,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83011,
+      "method": "bayesian_drill_rule",
+      "profit": 715121.3641003444,
+      "drilled": 13.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83011,
+      "method": "info_oracle_rule",
+      "profit": 2552205.297614473,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83012,
+      "method": "drill_rule",
+      "profit": -1941043.4608704317,
+      "drilled": 23.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83012,
+      "method": "bayesian_no_drill_rule",
+      "profit": -514184.92779003247,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83012,
+      "method": "bayesian_drill_rule",
+      "profit": -405918.86879999994,
+      "drilled": 7.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83012,
+      "method": "info_oracle_rule",
+      "profit": -187780.8942725049,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83013,
+      "method": "drill_rule",
+      "profit": -708578.7904610271,
+      "drilled": 20.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83013,
+      "method": "bayesian_no_drill_rule",
+      "profit": -320677.2148218426,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83013,
+      "method": "bayesian_drill_rule",
+      "profit": -432327.103800188,
+      "drilled": 11.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83013,
+      "method": "info_oracle_rule",
+      "profit": 759599.2460170801,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83014,
+      "method": "drill_rule",
+      "profit": 5928019.6666287165,
+      "drilled": 17.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83014,
+      "method": "bayesian_no_drill_rule",
+      "profit": 6624943.249543654,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83014,
+      "method": "bayesian_drill_rule",
+      "profit": 5681699.329518103,
+      "drilled": 17.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83014,
+      "method": "info_oracle_rule",
+      "profit": 6524387.006461821,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83015,
+      "method": "drill_rule",
+      "profit": 6325579.913600913,
+      "drilled": 16.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83015,
+      "method": "bayesian_no_drill_rule",
+      "profit": 6680550.734122052,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83015,
+      "method": "bayesian_drill_rule",
+      "profit": 5866255.257694201,
+      "drilled": 21.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83015,
+      "method": "info_oracle_rule",
+      "profit": 6655720.919724896,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83016,
+      "method": "drill_rule",
+      "profit": 3348677.6213192716,
+      "drilled": 23.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83016,
+      "method": "bayesian_no_drill_rule",
+      "profit": 3480013.663419562,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83016,
+      "method": "bayesian_drill_rule",
+      "profit": 3365667.0491720405,
+      "drilled": 13.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83016,
+      "method": "info_oracle_rule",
+      "profit": 4322417.234038401,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83017,
+      "method": "drill_rule",
+      "profit": 4321765.467443665,
+      "drilled": 21.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83017,
+      "method": "bayesian_no_drill_rule",
+      "profit": 4270682.293618042,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83017,
+      "method": "bayesian_drill_rule",
+      "profit": 4282239.236028112,
+      "drilled": 17.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83017,
+      "method": "info_oracle_rule",
+      "profit": 4718788.178787119,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83018,
+      "method": "drill_rule",
+      "profit": 3289939.1533605116,
+      "drilled": 17.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83018,
+      "method": "bayesian_no_drill_rule",
+      "profit": 2974717.7318666913,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83018,
+      "method": "bayesian_drill_rule",
+      "profit": 3276164.370059016,
+      "drilled": 10.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83018,
+      "method": "info_oracle_rule",
+      "profit": 5044645.941797021,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83019,
+      "method": "drill_rule",
+      "profit": 2146736.8117746757,
+      "drilled": 17.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83019,
+      "method": "bayesian_no_drill_rule",
+      "profit": 2315711.0921057872,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83019,
+      "method": "bayesian_drill_rule",
+      "profit": 2187644.7207723404,
+      "drilled": 21.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83019,
+      "method": "info_oracle_rule",
+      "profit": 3691483.023696028,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83020,
+      "method": "drill_rule",
+      "profit": -585386.3650080737,
+      "drilled": 18.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83020,
+      "method": "bayesian_no_drill_rule",
+      "profit": -717265.8484031227,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83020,
+      "method": "bayesian_drill_rule",
+      "profit": -299663.8645388829,
+      "drilled": 15.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83020,
+      "method": "info_oracle_rule",
+      "profit": 468188.9022274892,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83021,
+      "method": "drill_rule",
+      "profit": 3754629.5094964853,
+      "drilled": 12.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83021,
+      "method": "bayesian_no_drill_rule",
+      "profit": 4238608.930134689,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83021,
+      "method": "bayesian_drill_rule",
+      "profit": 2662136.1383548155,
+      "drilled": 23.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83021,
+      "method": "info_oracle_rule",
+      "profit": 3425144.1690933034,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83022,
+      "method": "drill_rule",
+      "profit": 4593836.044757735,
+      "drilled": 13.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83022,
+      "method": "bayesian_no_drill_rule",
+      "profit": 4663979.897587414,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83022,
+      "method": "bayesian_drill_rule",
+      "profit": 4772113.639096121,
+      "drilled": 11.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83022,
+      "method": "info_oracle_rule",
+      "profit": 6255137.338700838,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83023,
+      "method": "drill_rule",
+      "profit": 10108173.594591513,
+      "drilled": 14.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83023,
+      "method": "bayesian_no_drill_rule",
+      "profit": 9553316.089982936,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83023,
+      "method": "bayesian_drill_rule",
+      "profit": 9527558.004732857,
+      "drilled": 9.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83023,
+      "method": "info_oracle_rule",
+      "profit": 9691501.527428387,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83024,
+      "method": "drill_rule",
+      "profit": 2380159.90857066,
+      "drilled": 18.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83024,
+      "method": "bayesian_no_drill_rule",
+      "profit": -291017.3248,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83024,
+      "method": "bayesian_drill_rule",
+      "profit": 2065600.2496082305,
+      "drilled": 12.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83024,
+      "method": "info_oracle_rule",
+      "profit": 2682226.882806629,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83025,
+      "method": "drill_rule",
+      "profit": 1012127.2250918942,
+      "drilled": 18.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83025,
+      "method": "bayesian_no_drill_rule",
+      "profit": 195481.74072863618,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83025,
+      "method": "bayesian_drill_rule",
+      "profit": 52888.52461721796,
+      "drilled": 13.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83025,
+      "method": "info_oracle_rule",
+      "profit": 1397383.4262709043,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83026,
+      "method": "drill_rule",
+      "profit": 1592903.0419684018,
+      "drilled": 10.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83026,
+      "method": "bayesian_no_drill_rule",
+      "profit": -80687.97613925941,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83026,
+      "method": "bayesian_drill_rule",
+      "profit": 3516598.219170551,
+      "drilled": 15.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83026,
+      "method": "info_oracle_rule",
+      "profit": 3445425.400066015,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83027,
+      "method": "drill_rule",
+      "profit": 9953530.308447758,
+      "drilled": 19.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83027,
+      "method": "bayesian_no_drill_rule",
+      "profit": 8484871.937198969,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83027,
+      "method": "bayesian_drill_rule",
+      "profit": 9179074.650208518,
+      "drilled": 21.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83027,
+      "method": "info_oracle_rule",
+      "profit": 10145965.071425213,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83028,
+      "method": "drill_rule",
+      "profit": 3497038.3252013237,
+      "drilled": 17.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83028,
+      "method": "bayesian_no_drill_rule",
+      "profit": 3861724.247950473,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83028,
+      "method": "bayesian_drill_rule",
+      "profit": 4520891.524878331,
+      "drilled": 16.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83028,
+      "method": "info_oracle_rule",
+      "profit": 4967810.996340756,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83029,
+      "method": "drill_rule",
+      "profit": 2676153.753752006,
+      "drilled": 12.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83029,
+      "method": "bayesian_no_drill_rule",
+      "profit": 4079316.6171562527,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83029,
+      "method": "bayesian_drill_rule",
+      "profit": 3005711.255141899,
+      "drilled": 20.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83029,
+      "method": "info_oracle_rule",
+      "profit": 2829160.1946791993,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83030,
+      "method": "drill_rule",
+      "profit": -1033869.7036283469,
+      "drilled": 24.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83030,
+      "method": "bayesian_no_drill_rule",
+      "profit": -4541.116527482869,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83030,
+      "method": "bayesian_drill_rule",
+      "profit": -207031.11919901535,
+      "drilled": 17.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83030,
+      "method": "info_oracle_rule",
+      "profit": -395515.700682236,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83031,
+      "method": "drill_rule",
+      "profit": 13789517.13377317,
+      "drilled": 8.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83031,
+      "method": "bayesian_no_drill_rule",
+      "profit": 13079984.686763508,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83031,
+      "method": "bayesian_drill_rule",
+      "profit": 12682369.06081448,
+      "drilled": 11.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83031,
+      "method": "info_oracle_rule",
+      "profit": 12174479.216354689,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83032,
+      "method": "drill_rule",
+      "profit": 4629987.596748247,
+      "drilled": 14.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83032,
+      "method": "bayesian_no_drill_rule",
+      "profit": 3704573.6499984562,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83032,
+      "method": "bayesian_drill_rule",
+      "profit": 5105789.399195722,
+      "drilled": 16.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83032,
+      "method": "info_oracle_rule",
+      "profit": 3612791.1484306743,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83033,
+      "method": "drill_rule",
+      "profit": 4183875.556741289,
+      "drilled": 12.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83033,
+      "method": "bayesian_no_drill_rule",
+      "profit": 2031838.4108775253,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83033,
+      "method": "bayesian_drill_rule",
+      "profit": 2355826.5138231223,
+      "drilled": 18.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83033,
+      "method": "info_oracle_rule",
+      "profit": 4602153.11946621,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83034,
+      "method": "drill_rule",
+      "profit": 1980865.195462958,
+      "drilled": 23.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83034,
+      "method": "bayesian_no_drill_rule",
+      "profit": 3159355.4315041043,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83034,
+      "method": "bayesian_drill_rule",
+      "profit": 2538725.1978589715,
+      "drilled": 22.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83034,
+      "method": "info_oracle_rule",
+      "profit": 3605982.775826936,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83035,
+      "method": "drill_rule",
+      "profit": 488542.45967007865,
+      "drilled": 22.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83035,
+      "method": "bayesian_no_drill_rule",
+      "profit": -609987.628535778,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83035,
+      "method": "bayesian_drill_rule",
+      "profit": -535675.8384,
+      "drilled": 12.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83035,
+      "method": "info_oracle_rule",
+      "profit": 1154314.5921635309,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83036,
+      "method": "drill_rule",
+      "profit": 6243430.416134844,
+      "drilled": 16.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83036,
+      "method": "bayesian_no_drill_rule",
+      "profit": 478265.48568335205,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83036,
+      "method": "bayesian_drill_rule",
+      "profit": 7032464.364759327,
+      "drilled": 19.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83036,
+      "method": "info_oracle_rule",
+      "profit": 6978638.880069109,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83037,
+      "method": "drill_rule",
+      "profit": 1456937.231713933,
+      "drilled": 17.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83037,
+      "method": "bayesian_no_drill_rule",
+      "profit": 1824027.7751325674,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83037,
+      "method": "bayesian_drill_rule",
+      "profit": 1685812.2919884739,
+      "drilled": 18.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83037,
+      "method": "info_oracle_rule",
+      "profit": 2021267.2479379515,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83038,
+      "method": "drill_rule",
+      "profit": 2874701.784191461,
+      "drilled": 19.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83038,
+      "method": "bayesian_no_drill_rule",
+      "profit": 2783474.2464639046,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83038,
+      "method": "bayesian_drill_rule",
+      "profit": 3031573.4972334304,
+      "drilled": 18.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83038,
+      "method": "info_oracle_rule",
+      "profit": 3189552.076282084,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83039,
+      "method": "drill_rule",
+      "profit": 4229137.423253279,
+      "drilled": 12.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83039,
+      "method": "bayesian_no_drill_rule",
+      "profit": 4410217.742061739,
+      "drilled": 0.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83039,
+      "method": "bayesian_drill_rule",
+      "profit": 2483705.0742453896,
+      "drilled": 21.0
+    },
+    {
+      "sigma": 0.8,
+      "seed": 83039,
+      "method": "info_oracle_rule",
+      "profit": 3573486.618733721,
+      "drilled": 0.0
+    }
+  ],
+  "paired_stats": {
