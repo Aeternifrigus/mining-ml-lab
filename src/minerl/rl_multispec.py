@@ -4,8 +4,7 @@ import torch
 import torch.nn as nn
 import torch.optim as optim
 from dataclasses import dataclass
-from typing import Optional, Tuple, List, Dict
-from collections import deque
+from typing import Optional, Tuple, Dict
 
 from .multispec_config import MultiSpecParams, N_SPECS
 from .multispec import MultiSpecSim
@@ -32,9 +31,14 @@ class MultiSpecRLConfig:
     ppo_epochs: int = 4
     batch_size: int = 256
     minibatch_size: int = 64
+    episodes_per_update: int = 1
+    reward_scale: float = 1.0
     
     # Residual
     residual_scale: float = 1.0  # Scale of residual action
+    start_at_baseline: bool = False
+    initial_log_std: float = 0.0
+    bounded_exploration: bool = False
     
     # Observation
     history_len: int = 8
@@ -65,7 +69,7 @@ class MultiSpecActorCritic(nn.Module):
             nn.Linear(config.hidden_dim, config.hidden_dim),
             nn.ReLU(),
             nn.Linear(config.hidden_dim, action_dim),
-            nn.Tanh()  # Output in [-1, 1], scaled by residual_scale
+            nn.Identity() if config.bounded_exploration else nn.Tanh()
         )
         
         # Critic head
@@ -76,12 +80,17 @@ class MultiSpecActorCritic(nn.Module):
         )
         
         # Log std for exploration
-        self.log_std = nn.Parameter(torch.zeros(action_dim))
+        self.log_std = nn.Parameter(torch.full((action_dim,), config.initial_log_std, dtype=torch.float32))
+        if config.start_at_baseline:
+            nn.init.zeros_(self.actor[2].weight)
+            nn.init.zeros_(self.actor[2].bias)
     
     def forward(self, obs: torch.Tensor) -> Tuple[torch.Tensor, torch.Tensor, torch.Tensor]:
         features = self.trunk(obs)
-        action_mean = self.actor(features) * self.config.residual_scale
-        action_std = torch.exp(self.log_std).clamp(min=1e-3)
+        action_mean = self.actor(features)
+        if not self.config.bounded_exploration:
+            action_mean = action_mean * self.config.residual_scale
+        action_std = self.log_std.clamp(min=-6.0, max=2.0).exp()
         value = self.critic(features).squeeze(-1)
         return action_mean, action_std, value
     
@@ -104,6 +113,10 @@ class MultiSpecRLAgent:
                  baseline_rule: MultiSpecRule = None):
         self.p = p
         self.config = config or MultiSpecRLConfig()
+        if self.config.episodes_per_update < 1 or self.config.reward_scale <= 0:
+            raise ValueError("PPO episode count and reward scale must be positive")
+        if self.config.residual_scale <= 0:
+            raise ValueError("Residual scale must be positive")
         self.baseline_rule = baseline_rule or StockpileOptimizingRule(p)
         
         # Observation space: stockpile specs + tonnages + current face grades + price + time
@@ -133,9 +146,21 @@ class MultiSpecRLAgent:
         # Storage for PPO
         self.storage = {
             'obs': [], 'actions': [], 'log_probs': [], 'values': [],
-            'rewards': [], 'dones': [], 'baseline_phis': []
+            'rewards': [], 'dones': []
         }
     
+    def initialize_reclaim_offsets(self, offsets: np.ndarray) -> None:
+        """Initialize the deterministic policy to fixed per-pile corrections."""
+        if not self.config.start_at_baseline or not self.config.bounded_exploration:
+            raise ValueError("Fixed offsets require bounded exploration and baseline initialization")
+        offsets = np.asarray(offsets, dtype=np.float32)
+        scale = self.config.residual_scale
+        if offsets.shape != (self.action_dim,) or not np.all(np.abs(offsets) < scale):
+            raise ValueError("Offsets are outside the actor's deterministic range")
+        bias = np.arctanh(offsets / scale)
+        with torch.no_grad():
+            self.net.actor[2].bias.copy_(torch.as_tensor(bias, device=self.device))
+
     def _get_obs(self, sim: MultiSpecSim) -> np.ndarray:
         """Extract observation from simulator state."""
         p = self.p
@@ -179,17 +204,6 @@ class MultiSpecRLAgent:
         
         return np.array(obs_parts, dtype=np.float32)
     
-    def _baseline_phi(self, sim: MultiSpecSim) -> np.ndarray:
-        """Get baseline phi recommendation (for residual)."""
-        # Run baseline rule to get its phi
-        dig_frac, assign, phi, drill = self.baseline_rule.act(sim)
-        # Return phi for blending stockpiles only (skip stockpile 0)
-        if np.isscalar(phi):
-            phi_array = np.full(p.n_stockpiles, float(phi))
-        else:
-            phi_array = phi
-        return phi_array[1:]  # Skip waste stockpile
-    
     def act(self, sim: MultiSpecSim, deterministic: bool = False) -> Tuple[np.ndarray, np.ndarray, np.ndarray, Optional[int]]:
         """Act using baseline + residual."""
         # Get baseline action
@@ -210,14 +224,18 @@ class MultiSpecRLAgent:
             action_mean, action_std, value = self.net(obs_tensor)
             if deterministic:
                 residual = action_mean.cpu().numpy().squeeze(0)
-                log_prob = torch.zeros_like(action_mean).sum(-1).cpu().numpy()
+                log_prob = None
             else:
                 dist = torch.distributions.Normal(action_mean, action_std)
-                residual = dist.sample().cpu().numpy().squeeze(0)
-                log_prob = dist.log_prob(torch.FloatTensor(residual).to(self.device)).sum(-1).cpu().numpy()
+                sampled = dist.sample()
+                residual = sampled.squeeze(0).cpu().numpy()
+                log_prob = dist.log_prob(sampled).sum(-1).item()
         
         # Apply residual to baseline phi
-        final_phi_blend = np.clip(baseline_phi_blend + residual, 0.0, 1.0)
+        correction = residual
+        if self.config.bounded_exploration:
+            correction = self.config.residual_scale * np.tanh(residual)
+        final_phi_blend = np.clip(baseline_phi_blend + correction, 0.0, 1.0)
         
         # Reconstruct full phi array
         final_phi = np.zeros(self.p.n_stockpiles)
@@ -225,40 +243,35 @@ class MultiSpecRLAgent:
         final_phi[1:] = final_phi_blend
         
         # Store for training (only during training, not evaluation)
-        if not deterministic and hasattr(self, '_training') and self._training:
+        if not deterministic and getattr(self, '_training', False):
             self.storage['obs'].append(obs)
             self.storage['actions'].append(residual)
             self.storage['log_probs'].append(log_prob)
-            self.storage['baseline_phis'].append(baseline_phi_blend)
+            self.storage['values'].append(value.item())
         
         return dig_frac, stockpile_assign, final_phi, drill
     
     def store_reward(self, reward: float, done: bool):
         """Store reward and done flag."""
         if self.storage['obs']:  # Only if we stored an action
-            self.storage['rewards'].append(reward)
+            self.storage['rewards'].append(reward / self.config.reward_scale)
             self.storage['dones'].append(done)
     
     def compute_returns(self, next_value: float = 0.0) -> Tuple[np.ndarray, np.ndarray]:
         """Compute GAE returns and advantages."""
         rewards = np.array(self.storage['rewards'], dtype=np.float32)
         dones = np.array(self.storage['dones'], dtype=np.float32)
-        values = np.array(self.storage['values'], dtype=np.float32) if self.storage['values'] else np.zeros_like(rewards)
+        values = np.array(self.storage['values'], dtype=np.float32)
         
         returns = np.zeros_like(rewards)
         advantages = np.zeros_like(rewards)
         
         gae = 0.0
         for t in reversed(range(len(rewards))):
-            if t == len(rewards) - 1:
-                next_val = next_value
-                next_done = 0.0
-            else:
-                next_val = values[t + 1]
-                next_done = dones[t + 1]
-            
-            delta = rewards[t] + self.config.gamma * next_val * (1 - next_done) - values[t]
-            gae = delta + self.config.gamma * self.config.gae_lambda * (1 - next_done) * gae
+            next_val = next_value if t == len(rewards) - 1 else values[t + 1]
+            continuation = 1.0 - dones[t]
+            delta = rewards[t] + self.config.gamma * next_val * continuation - values[t]
+            gae = delta + self.config.gamma * self.config.gae_lambda * continuation * gae
             advantages[t] = gae
             returns[t] = advantages[t] + values[t]
         
@@ -269,13 +282,9 @@ class MultiSpecRLAgent:
         if len(self.storage['obs']) == 0:
             return {}
         
-        # Ensure all storage arrays have same length
         n = len(self.storage['obs'])
-        print(f'DEBUG UPDATE: n={n}, obs={len(self.storage["obs"])}, actions={len(self.storage["actions"])}, rewards={len(self.storage["rewards"])}, values={len(self.storage["values"])}, log_probs={len(self.storage["log_probs"])}')
-        for k in ['actions', 'rewards', 'dones', 'values', 'log_probs', 'baseline_phis']:
-            if len(self.storage[k]) != n:
-                print(f'  Trimming {k} from {len(self.storage[k])} to {n}')
-                self.storage[k] = self.storage[k][:n]
+        if any(len(values) != n for values in self.storage.values()):
+            raise RuntimeError("PPO rollout fields have different lengths")
         
         # Compute returns and advantages
         returns, advantages = self.compute_returns(next_value)
@@ -283,12 +292,12 @@ class MultiSpecRLAgent:
         # Convert to tensors
         obs = torch.FloatTensor(np.array(self.storage['obs'])).to(self.device)
         actions = torch.FloatTensor(np.array(self.storage['actions'])).to(self.device)
-        old_log_probs = torch.FloatTensor(np.array(self.storage['log_probs'])).to(self.device) if self.storage['log_probs'] else None
+        old_log_probs = torch.FloatTensor(np.array(self.storage['log_probs'])).to(self.device)
         returns_t = torch.FloatTensor(returns).to(self.device)
         advantages_t = torch.FloatTensor(advantages).to(self.device)
         
         # Normalize advantages
-        advantages_t = (advantages_t - advantages_t.mean()) / (advantages_t.std() + 1e-8)
+        advantages_t = (advantages_t - advantages_t.mean()) / (advantages_t.std(unbiased=False) + 1e-8)
         
         # PPO epochs
         total_loss = 0.0
@@ -297,10 +306,10 @@ class MultiSpecRLAgent:
         entropy_total = 0.0
         
         dataset_size = len(obs)
-        indices = np.arange(dataset_size)
+        n_updates = 0
         
         for _ in range(self.config.ppo_epochs):
-            np.random.shuffle(indices)
+            indices = torch.randperm(dataset_size, device=self.device)
             
             for start in range(0, dataset_size, self.config.minibatch_size):
                 end = min(start + self.config.minibatch_size, dataset_size)
@@ -319,19 +328,14 @@ class MultiSpecRLAgent:
                 new_log_probs = dist.log_prob(mb_actions).sum(-1)
                 entropy = dist.entropy().sum(-1).mean()
                 
-                # Ratio
-                if old_log_probs is not None:
-                    mb_old_log_probs = old_log_probs[mb_indices]
-                    ratio = torch.exp(new_log_probs - mb_old_log_probs)
-                else:
-                    ratio = torch.ones_like(new_log_probs)
+                ratio = torch.exp(new_log_probs - old_log_probs[mb_indices])
                 
                 # PPO losses
                 surr1 = ratio * mb_advantages
                 surr2 = torch.clamp(ratio, 1 - self.config.clip_eps, 1 + self.config.clip_eps) * mb_advantages
                 policy_loss = -torch.min(surr1, surr2).mean()
                 
-                value_loss = self.config.value_coef * ((values.squeeze(-1) - mb_returns) ** 2).mean()
+                value_loss = self.config.value_coef * ((values - mb_returns) ** 2).mean()
                 
                 loss = policy_loss + value_loss - self.config.entropy_coef * entropy
                 
@@ -345,16 +349,11 @@ class MultiSpecRLAgent:
                 policy_loss_total += policy_loss.item()
                 value_loss_total += value_loss.item()
                 entropy_total += entropy.item()
+                n_updates += 1
         
-        # Clear storage
-        for k in list(self.storage.keys()):
-            self.storage[k].clear()
-        # Re-initialize to ensure all keys exist
-        for k in ['obs', 'actions', 'log_probs', 'values', 'rewards', 'dones', 'baseline_phis']:
-            if k not in self.storage:
-                self.storage[k] = []
+        for values in self.storage.values():
+            values.clear()
         
-        n_updates = self.config.ppo_epochs * max(1, dataset_size // self.config.minibatch_size)
         return {
             'total_loss': total_loss / n_updates,
             'policy_loss': policy_loss_total / n_updates,
@@ -380,6 +379,8 @@ class MultiSpecRLAgent:
 def run_rl_episode(agent: MultiSpecRLAgent, sim: MultiSpecSim, 
                    deterministic: bool = False, train: bool = True) -> float:
     """Run one episode with RL agent."""
+    if train and deterministic:
+        raise ValueError("PPO rollouts require stochastic actions")
     agent._training = train
     sim.reset()
     total_reward = 0.0
@@ -391,18 +392,11 @@ def run_rl_episode(agent: MultiSpecRLAgent, sim: MultiSpecSim,
         
         if train:
             agent.store_reward(reward, terminal)
-            # Store value for GAE
-            with torch.no_grad():
-                obs = agent._get_obs(sim)
-                obs_tensor = torch.FloatTensor(obs).unsqueeze(0).to(agent.device)
-                _, _, value = agent.net(obs_tensor)
-                agent.storage['values'].append(value.item())
-        
         if terminal:
             break
     
-    if train:
-        # Final update with next_value=0
-        agent.update(next_value=0.0)
+    agent._training = False
+    if train and sum(agent.storage['dones']) >= agent.config.episodes_per_update:
+        agent.update()
     
     return total_reward

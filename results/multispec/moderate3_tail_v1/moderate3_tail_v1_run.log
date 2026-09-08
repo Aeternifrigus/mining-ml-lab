@@ -1,0 +1,294 @@
+CMA-ES generation 1/100, validation profit 3,035,533
+CMA-ES generation 2/100, validation profit 3,048,605
+CMA-ES generation 3/100, validation profit 3,028,158
+CMA-ES generation 4/100, validation profit 3,028,010
+CMA-ES generation 5/100, validation profit 3,050,397
+CMA-ES generation 6/100, validation profit 3,050,715
+CMA-ES generation 7/100, validation profit 3,030,526
+CMA-ES generation 8/100, validation profit 3,051,937
+CMA-ES generation 9/100, validation profit 3,050,500
+CMA-ES generation 10/100, validation profit 3,051,604
+CMA-ES generation 11/100, validation profit 3,040,853
+CMA-ES generation 12/100, validation profit 3,014,325
+CMA-ES generation 13/100, validation profit 3,050,908
+CMA-ES generation 14/100, validation profit 3,010,802
+CMA-ES generation 15/100, validation profit 3,051,117
+CMA-ES generation 16/100, validation profit 3,051,385
+CMA-ES generation 17/100, validation profit 3,050,514
+CMA-ES generation 18/100, validation profit 3,050,980
+CMA-ES generation 19/100, validation profit 3,050,568
+CMA-ES generation 20/100, validation profit 3,052,137
+CMA-ES generation 21/100, validation profit 3,051,639
+CMA-ES generation 22/100, validation profit 3,050,724
+CMA-ES generation 23/100, validation profit 3,034,989
+CMA-ES generation 24/100, validation profit 3,037,237
+CMA-ES generation 25/100, validation profit 3,051,607
+CMA-ES generation 26/100, validation profit 3,051,373
+CMA-ES generation 27/100, validation profit 3,050,826
+CMA-ES generation 28/100, validation profit 3,051,138
+CMA-ES generation 29/100, validation profit 3,050,525
+CMA-ES generation 30/100, validation profit 3,050,993
+CMA-ES generation 31/100, validation profit 3,050,874
+CMA-ES generation 32/100, validation profit 3,052,017
+CMA-ES generation 33/100, validation profit 3,031,010
+CMA-ES generation 34/100, validation profit 3,014,307
+CMA-ES generation 35/100, validation profit 3,050,688
+CMA-ES generation 36/100, validation profit 3,050,967
+CMA-ES generation 37/100, validation profit 3,050,500
+CMA-ES generation 38/100, validation profit 3,052,050
+CMA-ES generation 39/100, validation profit 3,050,546
+CMA-ES generation 40/100, validation profit 3,052,012
+CMA-ES generation 41/100, validation profit 3,051,573
+CMA-ES generation 42/100, validation profit 3,050,866
+CMA-ES generation 43/100, validation profit 3,051,941
+CMA-ES generation 44/100, validation profit 3,050,869
+CMA-ES generation 45/100, validation profit 3,050,967
+CMA-ES generation 46/100, validation profit 3,051,318
+CMA-ES generation 47/100, validation profit 3,050,498
+CMA-ES generation 48/100, validation profit 3,050,941
+CMA-ES generation 49/100, validation profit 3,050,505
+CMA-ES generation 50/100, validation profit 3,052,093
+CMA-ES generation 51/100, validation profit 3,051,170
+CMA-ES generation 52/100, validation profit 3,030,839
+CMA-ES generation 53/100, validation profit 3,051,989
+CMA-ES generation 54/100, validation profit 3,028,243
+CMA-ES generation 55/100, validation profit 3,050,641
+CMA-ES generation 56/100, validation profit 3,051,005
+CMA-ES generation 57/100, validation profit 3,050,498
+CMA-ES generation 58/100, validation profit 3,051,150
+CMA-ES generation 59/100, validation profit 3,050,529
+CMA-ES generation 60/100, validation profit 3,052,306
+CMA-ES generation 61/100, validation profit 3,051,137
+CMA-ES generation 62/100, validation profit 3,052,300
+CMA-ES generation 63/100, validation profit 3,051,843
+CMA-ES generation 64/100, validation profit 3,050,671
+CMA-ES generation 65/100, validation profit 3,050,503
+CMA-ES generation 66/100, validation profit 3,051,520
+CMA-ES generation 67/100, validation profit 3,050,498
+CMA-ES generation 68/100, validation profit 3,051,151
+CMA-ES generation 69/100, validation profit 3,050,521
+CMA-ES generation 70/100, validation profit 3,052,051
+CMA-ES generation 71/100, validation profit 3,051,500
+CMA-ES generation 72/100, validation profit 3,051,917
+CMA-ES generation 73/100, validation profit 3,050,828
+CMA-ES generation 74/100, validation profit 3,050,868
+CMA-ES generation 75/100, validation profit 3,051,137
+CMA-ES generation 76/100, validation profit 3,050,499
+CMA-ES generation 77/100, validation profit 3,050,506
+CMA-ES generation 78/100, validation profit 3,050,818
+CMA-ES generation 79/100, validation profit 3,050,527
+CMA-ES generation 80/100, validation profit 3,052,469
+CMA-ES generation 81/100, validation profit 3,051,665
+CMA-ES generation 82/100, validation profit 3,051,895
+CMA-ES generation 83/100, validation profit 3,033,233
+CMA-ES generation 84/100, validation profit 3,016,501
+CMA-ES generation 85/100, validation profit 3,051,083
+CMA-ES generation 86/100, validation profit 3,051,332
+CMA-ES generation 87/100, validation profit 3,050,513
+CMA-ES generation 88/100, validation profit 3,052,042
+CMA-ES generation 89/100, validation profit 3,050,815
+CMA-ES generation 90/100, validation profit 3,052,273
+CMA-ES generation 91/100, validation profit 3,020,875
+CMA-ES generation 92/100, validation profit 3,034,757
+CMA-ES generation 93/100, validation profit 3,028,013
+CMA-ES generation 94/100, validation profit 3,050,892
+CMA-ES generation 95/100, validation profit 3,050,754
+CMA-ES generation 96/100, validation profit 3,051,800
+CMA-ES generation 97/100, validation profit 3,050,542
+CMA-ES generation 98/100, validation profit 3,051,458
+CMA-ES generation 99/100, validation profit 3,050,587
+CMA-ES generation 100/100, validation profit 3,051,025
+Conventional validation gate: {'mean': 3052469.3291896163, 'median': 3042822.8984694183, 'mean_ci95': [2432908.39369778, 3679865.450064475], 'median_ci95': [2408033.528813857, 3718182.6765195113], 'loss_rate': 0.05, 'passed': True}
+Reclaim headroom: {'mean': 83592.70163924966, 'median': 6349.050919772242, 'mean_ci95': [25503.34308059802, 149355.96039395142], 'median_ci95': [-914.2929755765945, 27660.450501264073], 'loss_rate': 0.375}
+Seed 1, update 0, validation profit 3,052,469
+Seed 2, update 0, validation profit 3,052,469
+Seed 0, update 0, validation profit 3,052,469
+Seed 1, update 10, validation profit 3,052,551
+Seed 2, update 10, validation profit 3,052,366
+Seed 0, update 10, validation profit 3,052,387
+Seed 1, update 20, validation profit 3,052,508
+Seed 2, update 20, validation profit 3,052,270
+Seed 0, update 20, validation profit 3,052,268
+Seed 1, update 30, validation profit 3,052,249
+Seed 2, update 30, validation profit 3,052,562
+Seed 0, update 30, validation profit 3,052,359
+Seed 1, update 40, validation profit 3,052,211
+Seed 2, update 40, validation profit 3,052,553
+Seed 0, update 40, validation profit 3,052,640
+Seed 1, update 50, validation profit 3,052,258
+Seed 2, update 50, validation profit 3,052,649
+Seed 0, update 50, validation profit 3,052,409
+Seed 1, update 60, validation profit 3,052,275
+Seed 2, update 60, validation profit 3,052,275
+Seed 0, update 60, validation profit 3,052,376
+Seed 1, update 70, validation profit 3,052,310
+Seed 2, update 70, validation profit 3,052,298
+Seed 0, update 70, validation profit 3,052,385
+Seed 1, update 80, validation profit 3,052,230
+Seed 2, update 80, validation profit 3,052,284
+Seed 0, update 80, validation profit 3,052,342
+Seed 1, update 90, validation profit 3,052,469
+Seed 2, update 90, validation profit 3,052,291
+Seed 0, update 90, validation profit 3,052,368
+Seed 1, update 100, validation profit 3,052,309
+Seed 2, update 100, validation profit 3,052,261
+Seed 0, update 100, validation profit 3,052,550
+Seed 1, update 110, validation profit 3,052,368
+Seed 2, update 110, validation profit 3,052,237
+Seed 0, update 110, validation profit 3,052,381
+Seed 1, update 120, validation profit 3,052,345
+Seed 2, update 120, validation profit 3,052,266
+Seed 0, update 120, validation profit 3,052,170
+Seed 1, update 130, validation profit 3,052,352
+Seed 2, update 130, validation profit 3,052,332
+Seed 0, update 130, validation profit 3,052,063
+Seed 1, update 140, validation profit 3,052,188
+Seed 2, update 140, validation profit 3,052,190
+Seed 0, update 140, validation profit 3,051,844
+Seed 1, update 150, validation profit 3,052,270
+Seed 2, update 150, validation profit 3,052,076
+Seed 0, update 150, validation profit 3,051,926
+Seed 1, update 160, validation profit 3,052,206
+Seed 2, update 160, validation profit 3,052,209
+Seed 0, update 160, validation profit 3,051,480
+Seed 1, update 170, validation profit 3,052,164
+Seed 2, update 170, validation profit 3,052,189
+Seed 0, update 170, validation profit 3,051,226
+Seed 1, update 180, validation profit 3,052,222
+Seed 2, update 180, validation profit 3,052,230
+Seed 0, update 180, validation profit 3,051,274
+Seed 1, update 190, validation profit 3,052,139
+Seed 2, update 190, validation profit 3,052,341
+Seed 0, update 190, validation profit 3,051,449
+Seed 1, update 200, validation profit 3,052,016
+Seed 2, update 200, validation profit 3,052,344
+Seed 0, update 200, validation profit 3,051,160
+Seed 1, update 210, validation profit 3,052,017
+Seed 2, update 210, validation profit 3,052,183
+Seed 0, update 210, validation profit 3,051,400
+Seed 1, update 220, validation profit 3,052,204
+Seed 2, update 220, validation profit 3,052,282
+Seed 0, update 220, validation profit 3,051,458
+Seed 1, update 230, validation profit 3,052,167
+Seed 2, update 230, validation profit 3,052,297
+Seed 0, update 230, validation profit 3,051,740
+Seed 1, update 240, validation profit 3,052,192
+Seed 2, update 240, validation profit 3,052,317
+Seed 0, update 240, validation profit 3,051,618
+Seed 1, update 250, validation profit 3,052,276
+Seed 2, update 250, validation profit 3,052,168
+Seed 0, update 250, validation profit 3,051,677
+Seed 1, update 260, validation profit 3,052,263
+Seed 2, update 260, validation profit 3,052,189
+Seed 0, update 260, validation profit 3,051,898
+Seed 1, update 270, validation profit 3,052,394
+Seed 2, update 270, validation profit 3,052,080
+Seed 0, update 270, validation profit 3,051,667
+Seed 1, update 280, validation profit 3,052,309
+Seed 2, update 280, validation profit 3,051,997
+Seed 0, update 280, validation profit 3,051,762
+Seed 1, update 290, validation profit 3,052,154
+Seed 2, update 290, validation profit 3,052,259
+Seed 0, update 290, validation profit 3,051,748
+Seed 1, update 300, validation profit 3,052,198
+Seed 2, update 300, validation profit 3,052,204
+Seed 0, update 300, validation profit 3,051,893
+Seed 1, update 310, validation profit 3,052,286
+Seed 2, update 310, validation profit 3,052,091
+Seed 0, update 310, validation profit 3,051,812
+Seed 1, update 320, validation profit 3,052,290
+Seed 2, update 320, validation profit 3,052,211
+Seed 0, update 320, validation profit 3,051,610
+Seed 1, update 330, validation profit 3,052,329
+Seed 2, update 330, validation profit 3,052,037
+Seed 0, update 330, validation profit 3,051,422
+Seed 1, update 340, validation profit 3,052,227
+Seed 2, update 340, validation profit 3,052,053
+Seed 0, update 340, validation profit 3,051,303
+Seed 1, update 350, validation profit 3,052,212
+Seed 2, update 350, validation profit 3,052,124
+Seed 0, update 350, validation profit 3,051,601
+Seed 1, update 360, validation profit 3,052,144
+Seed 2, update 360, validation profit 3,052,158
+Seed 0, update 360, validation profit 3,051,790
+Seed 1, update 370, validation profit 3,052,177
+Seed 2, update 370, validation profit 3,052,223
+Seed 0, update 370, validation profit 3,051,770
+Seed 1, update 380, validation profit 3,052,199
+Seed 2, update 380, validation profit 3,052,192
+Seed 0, update 380, validation profit 3,051,596
+Seed 1, update 390, validation profit 3,052,198
+Seed 2, update 390, validation profit 3,052,137
+Seed 0, update 390, validation profit 3,051,695
+Seed 1, update 400, validation profit 3,052,163
+Seed 2, update 400, validation profit 3,052,538
+Seed 0, update 400, validation profit 3,051,803
+Seed 1, update 410, validation profit 3,052,147
+Seed 2, update 410, validation profit 3,052,461
+Seed 0, update 410, validation profit 3,051,801
+Seed 1, update 420, validation profit 3,052,112
+Seed 2, update 420, validation profit 3,052,518
+Seed 0, update 420, validation profit 3,051,777
+Seed 1, update 430, validation profit 3,052,039
+Seed 2, update 430, validation profit 3,052,564
+Seed 0, update 430, validation profit 3,051,849
+Seed 1, update 440, validation profit 3,052,085
+Seed 2, update 440, validation profit 3,052,288
+Seed 0, update 440, validation profit 3,051,467
+Seed 1, update 450, validation profit 3,052,130
+Seed 2, update 450, validation profit 3,052,029
+Seed 0, update 450, validation profit 3,051,466
+Seed 1, update 460, validation profit 3,052,084
+Seed 2, update 460, validation profit 3,052,013
+Seed 0, update 460, validation profit 3,051,283
+Seed 1, update 470, validation profit 3,051,736
+Seed 2, update 470, validation profit 3,052,030
+Seed 0, update 470, validation profit 3,051,068
+Seed 1, update 480, validation profit 3,051,825
+Seed 2, update 480, validation profit 3,052,459
+Seed 0, update 480, validation profit 3,051,076
+Seed 1, update 490, validation profit 3,051,769
+Seed 2, update 490, validation profit 3,052,125
+Seed 0, update 490, validation profit 3,051,332
+Seed 1, update 500, validation profit 3,051,716
+Seed 2, update 500, validation profit 3,052,030
+Seed 0, update 500, validation profit 3,051,689
+Seed 1, update 510, validation profit 3,051,728
+Seed 2, update 510, validation profit 3,052,069
+Seed 0, update 510, validation profit 3,051,499
+Seed 1, update 520, validation profit 3,051,666
+Seed 2, update 520, validation profit 3,052,035
+Seed 0, update 520, validation profit 3,051,604
+Seed 1, update 530, validation profit 3,051,760
+Seed 2, update 530, validation profit 3,052,066
+Seed 0, update 530, validation profit 3,051,256
+Seed 1, update 540, validation profit 3,051,612
+Seed 2, update 540, validation profit 3,051,957
+Seed 0, update 540, validation profit 3,051,343
+Seed 1, update 550, validation profit 3,051,609
+Seed 2, update 550, validation profit 3,051,960
+Seed 0, update 550, validation profit 3,051,511
+Seed 1, update 560, validation profit 3,051,546
+Seed 2, update 560, validation profit 3,051,973
+Seed 0, update 560, validation profit 3,051,500
+Seed 1, update 570, validation profit 3,051,483
+Seed 2, update 570, validation profit 3,051,861
+Seed 0, update 570, validation profit 3,051,728
+Seed 1, update 580, validation profit 3,051,362
+Seed 2, update 580, validation profit 3,051,851
+Seed 0, update 580, validation profit 3,051,699
+Seed 1, update 590, validation profit 3,051,424
+Seed 2, update 590, validation profit 3,051,777
+Seed 0, update 590, validation profit 3,051,819
+Seed 1, update 600, validation profit 3,051,703
+Seed 2, update 600, validation profit 3,051,845
+Seed 0, update 600, validation profit 3,051,733
+Seed 1, update 610, validation profit 3,051,789
+Seed 2, update 610, validation profit 3,051,872
+Seed 0, update 610, validation profit 3,051,704
+Seed 1, update 620, validation profit 3,051,761
+Seed 2, update 620, validation profit 3,051,755
+Seed 1, update 625, validation profit 3,051,768
+Seed 0, update 620, validation profit 3,051,776
+Seed 2, update 625, validation profit 3,051,773
+Seed 0, update 625, validation profit 3,051,840
