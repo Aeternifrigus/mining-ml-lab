@@ -1,0 +1,32 @@
+Planner H=4, tuning profit 2,807,079
+Traceback (most recent call last):
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_routes.py", line 123, in <module>
+    main()
+    ~~~~^^
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_routes.py", line 110, in main
+    result = json.loads(validation_file.read_text()) if validation_file.exists() else qualify(
+                                                                                      ~~~~~~~^
+        pool, ROOT, TRAIN, VALIDATION, best["adaptive"], best["informed"], "drift_v1",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        known_adaptive=historical["adaptive"]["profits"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_routes.py", line 34, in qualify
+    outcomes = list(pool.map(rolling_task, [(int(seed), horizon, adaptive, informed) for seed in train]))
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/concurrent/futures/process.py", line 713, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/concurrent/futures/_base.py", line 645, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/concurrent/futures/_base.py", line 312, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/concurrent/futures/_base.py", line 449, in result
+    self._condition.wait(timeout)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/threading.py", line 369, in wait
+    waiter.acquire()
+    ~~~~~~~~~~~~~~^^
+KeyboardInterrupt

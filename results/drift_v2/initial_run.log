@@ -1,0 +1,349 @@
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=5, pipe_handle=19)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 131, in _main
+    prepare(preparation_data)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 246, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 297, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+                                  run_name="__mp_main__")
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=5, pipe_handle=21)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 131, in _main
+    prepare(preparation_data)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 246, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_v2_experiment.py", line 11, in <module>
+    from drift_experiment import DIMENSIONS, Idle, fit_ppo, params, tune
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 14, in <module>
+    from train_multispec_rl_v3 import create_moderate3_params
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/train_multispec_rl_v3.py", line 7, in <module>
+    from minerl.multispec_config import MultiSpecParams, multispec_rl_hero
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/__init__.py", line 60, in <module>
+    from .rl_residual import (
+    ...<3 lines>...
+    )
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/rl_residual.py", line 7, in <module>
+    import torch
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/torch/__init__.py", line 2677, in <module>
+    from torch import _VF as _VF, functional as functional  # usort: skip
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/torch/functional.py", line 8, in <module>
+    import torch.nn.functional as F
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 297, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+                                  run_name="__mp_main__")
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_v2_experiment.py", line 11, in <module>
+    from drift_experiment import DIMENSIONS, Idle, fit_ppo, params, tune
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 14, in <module>
+    from train_multispec_rl_v3 import create_moderate3_params
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/train_multispec_rl_v3.py", line 7, in <module>
+    from minerl.multispec_config import MultiSpecParams, multispec_rl_hero
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/__init__.py", line 60, in <module>
+    from .rl_residual import (
+    ...<3 lines>...
+    )
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/rl_residual.py", line 7, in <module>
+    import torch
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/torch/__init__.py", line 505, in <module>
+    from torch._C import *  # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/torch/nn/__init__.py", line 8, in <module>
+    from torch.nn.modules import *  # usort: skip # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/torch/nn/modules/__init__.py", line 1, in <module>
+    from .module import Module  # usort: skip
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 17, in <module>
+    from torch.utils._python_dispatch import is_traceable_wrapper_subclass
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/torch/utils/__init__.py", line 8, in <module>
+    from torch.utils import (
+    ...<5 lines>...
+    )
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/torch/utils/data/__init__.py", line 1, in <module>
+    from torch.utils.data.dataloader import (
+    ...<5 lines>...
+    )
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/torch/utils/data/dataloader.py", line 27, in <module>
+    import torch.utils.data.graph_settings
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/torch/utils/data/graph_settings.py", line 8, in <module>
+    from torch.utils.data.datapipes.iter.sharding import (
+    ...<2 lines>...
+    )
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/torch/utils/data/datapipes/__init__.py", line 1, in <module>
+    from torch.utils.data.datapipes import dataframe as dataframe, iter as iter, map as map
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/torch/utils/data/datapipes/dataframe/__init__.py", line 1, in <module>
+    from torch.utils.data.datapipes.dataframe.dataframes import (
+    ...<2 lines>...
+    )
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/torch/utils/data/datapipes/dataframe/dataframes.py", line 4, in <module>
+    from torch.utils.data.datapipes._decorator import functional_datapipe
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/torch/utils/data/datapipes/_decorator.py", line 8, in <module>
+    from torch.utils.data.datapipes.datapipe import IterDataPipe, MapDataPipe
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/torch/utils/data/datapipes/datapipe.py", line 9, in <module>
+    from torch.utils.data.datapipes.utils.common import (
+    ...<3 lines>...
+    )
+  File "<frozen importlib._bootstrap>", line 1371, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1342, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 938, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 759, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 855, in get_code
+  File "<frozen importlib._bootstrap_external>", line 954, in get_data
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=5, pipe_handle=33)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 131, in _main
+    prepare(preparation_data)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 246, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 297, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+                                  run_name="__mp_main__")
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_v2_experiment.py", line 11, in <module>
+    from drift_experiment import DIMENSIONS, Idle, fit_ppo, params, tune
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 14, in <module>
+    from train_multispec_rl_v3 import create_moderate3_params
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/train_multispec_rl_v3.py", line 7, in <module>
+    from minerl.multispec_config import MultiSpecParams, multispec_rl_hero
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/__init__.py", line 60, in <module>
+    from .rl_residual import (
+    ...<3 lines>...
+    )
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/rl_residual.py", line 7, in <module>
+    import torch
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/torch/__init__.py", line 505, in <module>
+    from torch._C import *  # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=5, pipe_handle=23)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 131, in _main
+    prepare(preparation_data)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 246, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 297, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+                                  run_name="__mp_main__")
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_v2_experiment.py", line 11, in <module>
+    from drift_experiment import DIMENSIONS, Idle, fit_ppo, params, tune
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 14, in <module>
+    from train_multispec_rl_v3 import create_moderate3_params
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/train_multispec_rl_v3.py", line 7, in <module>
+    from minerl.multispec_config import MultiSpecParams, multispec_rl_hero
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/__init__.py", line 60, in <module>
+    from .rl_residual import (
+    ...<3 lines>...
+    )
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/rl_residual.py", line 7, in <module>
+    import torch
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/torch/__init__.py", line 505, in <module>
+    from torch._C import *  # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=5, pipe_handle=29)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 131, in _main
+    prepare(preparation_data)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 246, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 297, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+                                  run_name="__mp_main__")
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_v2_experiment.py", line 11, in <module>
+    from drift_experiment import DIMENSIONS, Idle, fit_ppo, params, tune
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 14, in <module>
+    from train_multispec_rl_v3 import create_moderate3_params
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/train_multispec_rl_v3.py", line 7, in <module>
+    from minerl.multispec_config import MultiSpecParams, multispec_rl_hero
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/__init__.py", line 60, in <module>
+    from .rl_residual import (
+    ...<3 lines>...
+    )
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/rl_residual.py", line 7, in <module>
+    import torch
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/torch/__init__.py", line 505, in <module>
+    from torch._C import *  # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=5, pipe_handle=25)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 131, in _main
+    prepare(preparation_data)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 246, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 297, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+                                  run_name="__mp_main__")
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_v2_experiment.py", line 11, in <module>
+    from drift_experiment import DIMENSIONS, Idle, fit_ppo, params, tune
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 14, in <module>
+    from train_multispec_rl_v3 import create_moderate3_params
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/train_multispec_rl_v3.py", line 7, in <module>
+    from minerl.multispec_config import MultiSpecParams, multispec_rl_hero
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/__init__.py", line 60, in <module>
+    from .rl_residual import (
+    ...<3 lines>...
+    )
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/rl_residual.py", line 7, in <module>
+    import torch
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/torch/__init__.py", line 505, in <module>
+    from torch._C import *  # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=5, pipe_handle=27)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 131, in _main
+    prepare(preparation_data)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 246, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 297, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+                                  run_name="__mp_main__")
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_v2_experiment.py", line 11, in <module>
+    from drift_experiment import DIMENSIONS, Idle, fit_ppo, params, tune
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 14, in <module>
+    from train_multispec_rl_v3 import create_moderate3_params
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/train_multispec_rl_v3.py", line 7, in <module>
+    from minerl.multispec_config import MultiSpecParams, multispec_rl_hero
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/__init__.py", line 60, in <module>
+    from .rl_residual import (
+    ...<3 lines>...
+    )
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/rl_residual.py", line 7, in <module>
+    import torch
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/torch/__init__.py", line 505, in <module>
+    from torch._C import *  # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 466, in _lock_unlock_module
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=5, pipe_handle=31)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 131, in _main
+    prepare(preparation_data)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 246, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/multiprocessing/spawn.py", line 297, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+                                  run_name="__mp_main__")
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_v2_experiment.py", line 11, in <module>
+    from drift_experiment import DIMENSIONS, Idle, fit_ppo, params, tune
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 14, in <module>
+    from train_multispec_rl_v3 import create_moderate3_params
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/train_multispec_rl_v3.py", line 7, in <module>
+    from minerl.multispec_config import MultiSpecParams, multispec_rl_hero
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/__init__.py", line 60, in <module>
+    from .rl_residual import (
+    ...<3 lines>...
+    )
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/rl_residual.py", line 7, in <module>
+    import torch
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/torch/__init__.py", line 505, in <module>
+    from torch._C import *  # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_v2_experiment.py", line 103, in <module>
+    main()
+    ~~~~^^
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_v2_experiment.py", line 80, in main
+    historical = json.loads(tuned.read_text())["policies"] if tuned.exists() else tune(
+                                                                                  ~~~~^
+        pool, dimensions={**DIMENSIONS, "informed": 9}, training=TRAIN, validation_seeds=VALIDATION,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        task=episode, output=OUT, scenario=ID,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 140, in tune
+    outcomes = np.array(list(pool.map(task, tasks, chunksize=4))).reshape(len(dimensions), 12, 10)
+                        ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/concurrent/futures/process.py", line 713, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/concurrent/futures/_base.py", line 645, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/concurrent/futures/_base.py", line 312, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/concurrent/futures/_base.py", line 449, in result
+    self._condition.wait(timeout)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/threading.py", line 369, in wait
+    waiter.acquire()
+    ~~~~~~~~~~~~~~^^
+KeyboardInterrupt

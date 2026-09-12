@@ -77,10 +77,13 @@ class DriftSim(MultiSpecSim):
     def pad_factor(self, deposited):
         return 1.0 - min(0.04, 0.001 * (self.t - deposited) / 2)
 
+    def _plant_recovery(self, feed, hardness, partings, mean_age_days):
+        return recoveries(feed, hardness, partings)[self._drift.regime[self.t]]
+
     def _reclaim(self, fractions):
         feed = 0.0
         specs = np.zeros(self.S)
-        hardness = partings = aged = 0.0
+        hardness = partings = aged = age_days = 0.0
         capacity = min(self.p.crusher_cap, self.p.mill_cap)
         for pile, fraction in enumerate(fractions):
             requested = min(fraction * self.pile_T[pile], max(0.0, capacity - feed))
@@ -97,6 +100,7 @@ class DriftSim(MultiSpecSim):
                 hardness += tonnes * layer["hardness"]
                 partings += tonnes * layer["partings"]
                 aged += tonnes * self.pad_factor(layer["deposited"])
+                age_days += tonnes * (self.t - layer["deposited"]) / 2
                 contribution = tonnes * layer["specs"]
                 specs += contribution
                 self.pile_T[pile] -= tonnes
@@ -106,7 +110,7 @@ class DriftSim(MultiSpecSim):
             self.pile_layers[pile] = [layer for layer in self.pile_layers[pile] if layer["tonnes"] > 0]
         if feed > 0:
             hard, waste = hardness / feed, partings / feed
-            recovery = recoveries(feed, hard, waste)[self._drift.regime[self.t]]
+            recovery = self._plant_recovery(feed, hard, waste, age_days / feed)
             self.sales_factor = recovery * aged / feed
             noisy = np.clip(recovery + self._drift.recovery_noise[self.t], 0, 1)
             self.feedback.append((self.t, feed, float(noisy)))

@@ -1,0 +1,705 @@
+{
+  "scenario": "drift_v1",
+  "episodes": [
+    {
+      "seed": 1000,
+      "horizon": 5,
+      "adaptive": 2660577.7031116164,
+      "planner": 2796971.359356618,
+      "accepted_changes": 44
+    },
+    {
+      "seed": 1001,
+      "horizon": 5,
+      "adaptive": 2911375.6367841857,
+      "planner": 2960154.6395642115,
+      "accepted_changes": 55
+    },
+    {
+      "seed": 1002,
+      "horizon": 5,
+      "adaptive": 4265605.261454224,
+      "planner": 4492734.6079116035,
+      "accepted_changes": 61
+    },
+    {
+      "seed": 1003,
+      "horizon": 5,
+      "adaptive": 3386971.067355915,
+      "planner": 3647980.557429285,
+      "accepted_changes": 82
+    },
+    {
+      "seed": 1004,
+      "horizon": 5,
+      "adaptive": 1159960.2242008438,
+      "planner": 1295060.9679042418,
+      "accepted_changes": 64
+    },
+    {
+      "seed": 1005,
+      "horizon": 5,
+      "adaptive": 1373985.7737312024,
+      "planner": 1460095.0628240209,
+      "accepted_changes": 57
+    },
+    {
+      "seed": 1006,
+      "horizon": 5,
+      "adaptive": 1098649.687694167,
+      "planner": 1167545.7189961465,
+      "accepted_changes": 47
+    },
+    {
+      "seed": 1007,
+      "horizon": 5,
+      "adaptive": 2731924.1243952326,
+      "planner": 2754383.779963159,
+      "accepted_changes": 21
+    },
+    {
+      "seed": 1008,
+      "horizon": 5,
+      "adaptive": 3397669.8669992653,
+      "planner": 3417014.327450782,
+      "accepted_changes": 8
+    },
+    {
+      "seed": 1009,
+      "horizon": 5,
+      "adaptive": 2670140.895339432,
+      "planner": 2986498.470261905,
+      "accepted_changes": 40
+    },
+    {
+      "seed": 1010,
+      "horizon": 5,
+      "adaptive": 1141111.7671795571,
+      "planner": 1178331.1859129588,
+      "accepted_changes": 41
+    },
+    {
+      "seed": 1011,
+      "horizon": 5,
+      "adaptive": 1629135.793853045,
+      "planner": 1652859.4457669822,
+      "accepted_changes": 35
+    },
+    {
+      "seed": 1012,
+      "horizon": 5,
+      "adaptive": -525274.9566593661,
+      "planner": -483609.0611374108,
+      "accepted_changes": 13
+    },
+    {
+      "seed": 1013,
+      "horizon": 5,
+      "adaptive": 1291504.1309460255,
+      "planner": 1314308.4893206707,
+      "accepted_changes": 11
+    },
+    {
+      "seed": 1014,
+      "horizon": 5,
+      "adaptive": 2678327.2934665205,
+      "planner": 2824382.8026979007,
+      "accepted_changes": 39
+    },
+    {
+      "seed": 1015,
+      "horizon": 5,
+      "adaptive": 988248.895860173,
+      "planner": 1019834.4899772932,
+      "accepted_changes": 44
+    },
+    {
+      "seed": 1016,
+      "horizon": 5,
+      "adaptive": 3415347.643037193,
+      "planner": 3420179.632895464,
+      "accepted_changes": 8
+    },
+    {
+      "seed": 1017,
+      "horizon": 5,
+      "adaptive": 4317651.1282375995,
+      "planner": 4368536.037658228,
+      "accepted_changes": 17
+    },
+    {
+      "seed": 1018,
+      "horizon": 5,
+      "adaptive": 2061065.1863026659,
+      "planner": 2098934.9415647755,
+      "accepted_changes": 54
+    },
+    {
+      "seed": 1019,
+      "horizon": 5,
+      "adaptive": 1292156.837534975,
+      "planner": 1357384.1553460318,
+      "accepted_changes": 78
+    },
+    {
+      "seed": 1020,
+      "horizon": 5,
+      "adaptive": 3830715.745249909,
+      "planner": 3965024.414723536,
+      "accepted_changes": 35
+    },
+    {
+      "seed": 1021,
+      "horizon": 5,
+      "adaptive": 4174269.341859725,
+      "planner": 4258958.557678016,
+      "accepted_changes": 49
+    },
+    {
+      "seed": 1022,
+      "horizon": 5,
+      "adaptive": 5465764.247864858,
+      "planner": 5503439.093663503,
+      "accepted_changes": 21
+    },
+    {
+      "seed": 1023,
+      "horizon": 5,
+      "adaptive": 5793785.400727385,
+      "planner": 6369495.434204521,
+      "accepted_changes": 65
+    },
+    {
+      "seed": 1024,
+      "horizon": 5,
+      "adaptive": 5243977.40779711,
+      "planner": 5322307.044370271,
+      "accepted_changes": 32
+    },
+    {
+      "seed": 1025,
+      "horizon": 5,
+      "adaptive": 116019.50394326013,
+      "planner": 142041.60038379708,
+      "accepted_changes": 40
+    },
+    {
+      "seed": 1026,
+      "horizon": 5,
+      "adaptive": 2259521.152842825,
+      "planner": 2288946.442296363,
+      "accepted_changes": 21
+    },
+    {
+      "seed": 1027,
+      "horizon": 5,
+      "adaptive": 2173504.8970676907,
+      "planner": 2219805.2051625485,
+      "accepted_changes": 28
+    },
+    {
+      "seed": 1028,
+      "horizon": 5,
+      "adaptive": 2005706.0996827525,
+      "planner": 2012084.3858517776,
+      "accepted_changes": 9
+    },
+    {
+      "seed": 1029,
+      "horizon": 5,
+      "adaptive": 1848092.5350419572,
+      "planner": 1884425.1706949763,
+      "accepted_changes": 61
+    },
+    {
+      "seed": 1030,
+      "horizon": 5,
+      "adaptive": 744731.4265331326,
+      "planner": 755272.4190264496,
+      "accepted_changes": 15
+    },
+    {
+      "seed": 1031,
+      "horizon": 5,
+      "adaptive": -58944.95807246448,
+      "planner": -47281.93664404767,
+      "accepted_changes": 32
+    },
+    {
+      "seed": 1032,
+      "horizon": 5,
+      "adaptive": 2526680.54581302,
+      "planner": 2575314.8259807345,
+      "accepted_changes": 30
+    },
+    {
+      "seed": 1033,
+      "horizon": 5,
+      "adaptive": 4088152.8366638892,
+      "planner": 4156765.612682339,
+      "accepted_changes": 40
+    },
+    {
+      "seed": 1034,
+      "horizon": 5,
+      "adaptive": 733884.3115762597,
+      "planner": 980720.2528024773,
+      "accepted_changes": 16
+    },
+    {
+      "seed": 1035,
+      "horizon": 5,
+      "adaptive": 4269649.422312738,
+      "planner": 4308502.941791935,
+      "accepted_changes": 12
+    },
+    {
+      "seed": 1036,
+      "horizon": 5,
+      "adaptive": 4279379.300174108,
+      "planner": 4610457.057118019,
+      "accepted_changes": 60
+    },
+    {
+      "seed": 1037,
+      "horizon": 5,
+      "adaptive": 3119415.663000436,
+      "planner": 3154496.3787909774,
+      "accepted_changes": 12
+    },
+    {
+      "seed": 1038,
+      "horizon": 5,
+      "adaptive": 1417391.908067183,
+      "planner": 1500966.4539969494,
+      "accepted_changes": 33
+    },
+    {
+      "seed": 1039,
+      "horizon": 5,
+      "adaptive": 2658085.283010922,
+      "planner": 2704422.618793378,
+      "accepted_changes": 26
+    },
+    {
+      "seed": 1040,
+      "horizon": 5,
+      "adaptive": 220110.29340231034,
+      "planner": 282832.37539063336,
+      "accepted_changes": 25
+    },
+    {
+      "seed": 1041,
+      "horizon": 5,
+      "adaptive": 3578683.009126116,
+      "planner": 3813805.2202175898,
+      "accepted_changes": 82
+    },
+    {
+      "seed": 1042,
+      "horizon": 5,
+      "adaptive": 1317183.6226624679,
+      "planner": 1393994.212203769,
+      "accepted_changes": 27
+    },
+    {
+      "seed": 1043,
+      "horizon": 5,
+      "adaptive": 1055471.6636499222,
+      "planner": 1075333.1648863538,
+      "accepted_changes": 34
+    },
+    {
+      "seed": 1044,
+      "horizon": 5,
+      "adaptive": 1435598.709039304,
+      "planner": 1494267.932141439,
+      "accepted_changes": 57
+    },
+    {
+      "seed": 1045,
+      "horizon": 5,
+      "adaptive": 3431652.3856695625,
+      "planner": 3467338.863799145,
+      "accepted_changes": 19
+    },
+    {
+      "seed": 1046,
+      "horizon": 5,
+      "adaptive": 1458610.6862075322,
+      "planner": 1493513.8902879977,
+      "accepted_changes": 23
+    },
+    {
+      "seed": 1047,
+      "horizon": 5,
+      "adaptive": 927325.4201153921,
+      "planner": 953045.297875234,
+      "accepted_changes": 35
+    },
+    {
+      "seed": 1048,
+      "horizon": 5,
+      "adaptive": 2947195.2606919818,
+      "planner": 3094340.587881075,
+      "accepted_changes": 67
+    },
+    {
+      "seed": 1049,
+      "horizon": 5,
+      "adaptive": 3107239.2441333933,
+      "planner": 3157786.6217486626,
+      "accepted_changes": 16
+    },
+    {
+      "seed": 1050,
+      "horizon": 5,
+      "adaptive": 4505267.678064072,
+      "planner": 4778951.426076844,
+      "accepted_changes": 75
+    },
+    {
+      "seed": 1051,
+      "horizon": 5,
+      "adaptive": 1353014.1291720758,
+      "planner": 1364530.5947305849,
+      "accepted_changes": 9
+    },
+    {
+      "seed": 1052,
+      "horizon": 5,
+      "adaptive": 3147032.458322677,
+      "planner": 3233021.6843550117,
+      "accepted_changes": 80
+    },
+    {
+      "seed": 1053,
+      "horizon": 5,
+      "adaptive": 4251508.141977852,
+      "planner": 4341747.758827741,
+      "accepted_changes": 70
+    },
+    {
+      "seed": 1054,
+      "horizon": 5,
+      "adaptive": 5172190.15782228,
+      "planner": 5252763.953184202,
+      "accepted_changes": 32
+    },
+    {
+      "seed": 1055,
+      "horizon": 5,
+      "adaptive": 2724218.0335573363,
+      "planner": 2818030.2762317136,
+      "accepted_changes": 29
+    },
+    {
+      "seed": 1056,
+      "horizon": 5,
+      "adaptive": 5031661.284267371,
+      "planner": 5180803.165190294,
+      "accepted_changes": 34
+    },
+    {
+      "seed": 1057,
+      "horizon": 5,
+      "adaptive": 3077807.5587132904,
+      "planner": 3134087.433182521,
+      "accepted_changes": 26
+    },
+    {
+      "seed": 1058,
+      "horizon": 5,
+      "adaptive": 573399.8531524709,
+      "planner": 696510.485226136,
+      "accepted_changes": 59
+    },
+    {
+      "seed": 1059,
+      "horizon": 5,
+      "adaptive": 3585630.184919529,
+      "planner": 3646929.02907674,
+      "accepted_changes": 49
+    },
+    {
+      "seed": 1060,
+      "horizon": 5,
+      "adaptive": 2818574.2142354785,
+      "planner": 2982715.749099967,
+      "accepted_changes": 61
+    },
+    {
+      "seed": 1061,
+      "horizon": 5,
+      "adaptive": 6610583.549108605,
+      "planner": 6893628.075048331,
+      "accepted_changes": 56
+    },
+    {
+      "seed": 1062,
+      "horizon": 5,
+      "adaptive": 3417691.115079226,
+      "planner": 3593235.781265639,
+      "accepted_changes": 64
+    },
+    {
+      "seed": 1063,
+      "horizon": 5,
+      "adaptive": 1582818.7921200385,
+      "planner": 1608643.2614540325,
+      "accepted_changes": 21
+    },
+    {
+      "seed": 1064,
+      "horizon": 5,
+      "adaptive": 320711.0710768193,
+      "planner": 339612.6530693174,
+      "accepted_changes": 18
+    },
+    {
+      "seed": 1065,
+      "horizon": 5,
+      "adaptive": 3802569.952344784,
+      "planner": 4204584.376197045,
+      "accepted_changes": 98
+    },
+    {
+      "seed": 1066,
+      "horizon": 5,
+      "adaptive": 1576296.803660442,
+      "planner": 1594280.6720784036,
+      "accepted_changes": 33
+    },
+    {
+      "seed": 1067,
+      "horizon": 5,
+      "adaptive": 3098852.2052048566,
+      "planner": 3123508.001638455,
+      "accepted_changes": 18
+    },
+    {
+      "seed": 1068,
+      "horizon": 5,
+      "adaptive": 1126873.7382981246,
+      "planner": 1143973.431542738,
+      "accepted_changes": 39
+    },
+    {
+      "seed": 1069,
+      "horizon": 5,
+      "adaptive": 6241292.971485205,
+      "planner": 6329579.052582268,
+      "accepted_changes": 40
+    },
+    {
+      "seed": 1070,
+      "horizon": 5,
+      "adaptive": 3213881.340515639,
+      "planner": 3266697.401127737,
+      "accepted_changes": 29
+    },
+    {
+      "seed": 1071,
+      "horizon": 5,
+      "adaptive": 2623798.00231296,
+      "planner": 2801213.533139224,
+      "accepted_changes": 32
+    },
+    {
+      "seed": 1072,
+      "horizon": 5,
+      "adaptive": 3734461.35739111,
+      "planner": 3877233.3610176854,
+      "accepted_changes": 29
+    },
+    {
+      "seed": 1073,
+      "horizon": 5,
+      "adaptive": -653324.2374869792,
+      "planner": -637831.4897396951,
+      "accepted_changes": 14
+    },
+    {
+      "seed": 1074,
+      "horizon": 5,
+      "adaptive": 5230842.212965671,
+      "planner": 5238076.581898475,
+      "accepted_changes": 5
+    },
+    {
+      "seed": 1075,
+      "horizon": 5,
+      "adaptive": 5861133.379975943,
+      "planner": 5902140.034241955,
+      "accepted_changes": 47
+    },
+    {
+      "seed": 1076,
+      "horizon": 5,
+      "adaptive": 4689832.894789521,
+      "planner": 5259607.499489477,
+      "accepted_changes": 88
+    },
+    {
+      "seed": 1077,
+      "horizon": 5,
+      "adaptive": -371681.4432491257,
+      "planner": -364459.76727870834,
+      "accepted_changes": 17
+    },
+    {
+      "seed": 1078,
+      "horizon": 5,
+      "adaptive": 1230184.214519186,
+      "planner": 1240738.875350472,
+      "accepted_changes": 13
+    },
+    {
+      "seed": 1079,
+      "horizon": 5,
+      "adaptive": 3203331.317207123,
+      "planner": 3300269.4165433226,
+      "accepted_changes": 60
+    },
+    {
+      "seed": 1080,
+      "horizon": 5,
+      "adaptive": 719850.1090730497,
+      "planner": 755493.262257416,
+      "accepted_changes": 31
+    },
+    {
+      "seed": 1081,
+      "horizon": 5,
+      "adaptive": 4178403.099630795,
+      "planner": 5127423.768359606,
+      "accepted_changes": 55
+    },
+    {
+      "seed": 1082,
+      "horizon": 5,
+      "adaptive": 1050718.3621338063,
+      "planner": 1061198.217719824,
+      "accepted_changes": 22
+    },
+    {
+      "seed": 1083,
+      "horizon": 5,
+      "adaptive": 2045782.4979139285,
+      "planner": 2066816.670049067,
+      "accepted_changes": 8
+    },
+    {
+      "seed": 1084,
+      "horizon": 5,
+      "adaptive": 2579139.381298573,
+      "planner": 2637327.778777998,
+      "accepted_changes": 30
+    },
+    {
+      "seed": 1085,
+      "horizon": 5,
+      "adaptive": 4112308.1799799483,
+      "planner": 4469107.79860931,
+      "accepted_changes": 75
+    },
+    {
+      "seed": 1086,
+      "horizon": 5,
+      "adaptive": 5671478.984235622,
+      "planner": 6114681.772172196,
+      "accepted_changes": 53
+    },
+    {
+      "seed": 1087,
+      "horizon": 5,
+      "adaptive": 5408392.498558728,
+      "planner": 5502565.89434701,
+      "accepted_changes": 33
+    },
+    {
+      "seed": 1088,
+      "horizon": 5,
+      "adaptive": 2634176.327426654,
+      "planner": 2661710.0338398833,
+      "accepted_changes": 20
+    },
+    {
+      "seed": 1089,
+      "horizon": 5,
+      "adaptive": 833272.9412283464,
+      "planner": 880386.7381236482,
+      "accepted_changes": 11
+    },
+    {
+      "seed": 1090,
+      "horizon": 5,
+      "adaptive": 2309287.922345149,
+      "planner": 2318134.9405951663,
+      "accepted_changes": 45
+    },
+    {
+      "seed": 1091,
+      "horizon": 5,
+      "adaptive": 1748816.4347451983,
+      "planner": 1777757.5081915196,
+      "accepted_changes": 45
+    },
+    {
+      "seed": 1092,
+      "horizon": 5,
+      "adaptive": 1438101.7303554113,
+      "planner": 1511646.8062622398,
+      "accepted_changes": 34
+    },
+    {
+      "seed": 1093,
+      "horizon": 5,
+      "adaptive": 4151532.13806159,
+      "planner": 4217590.362672512,
+      "accepted_changes": 20
+    },
+    {
+      "seed": 1094,
+      "horizon": 5,
+      "adaptive": 796113.6740387523,
+      "planner": 857810.2681261391,
+      "accepted_changes": 52
+    },
+    {
+      "seed": 1095,
+      "horizon": 5,
+      "adaptive": 5743700.601579025,
+      "planner": 6346036.376066957,
+      "accepted_changes": 97
+    },
+    {
+      "seed": 1096,
+      "horizon": 5,
+      "adaptive": 2500369.118395178,
+      "planner": 2658077.7551360894,
+      "accepted_changes": 28
+    },
+    {
+      "seed": 1097,
+      "horizon": 5,
+      "adaptive": 1885946.6194625662,
+      "planner": 1921304.0751241995,
+      "accepted_changes": 8
+    },
+    {
+      "seed": 1098,
+      "horizon": 5,
+      "adaptive": 3657349.2728234394,
+      "planner": 3785801.454271544,
+      "accepted_changes": 42
+    },
+    {
+      "seed": 1099,
+      "horizon": 5,
+      "adaptive": 3232882.5476820483,
+      "planner": 3294766.015810447,
+      "accepted_changes": 49
+    }
+  ]
+}

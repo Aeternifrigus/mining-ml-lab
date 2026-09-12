@@ -1,0 +1,7 @@
+Planner H=4, tuning profit 2,807,079
+Planner H=5, tuning profit 2,807,325
+Planner H=6, tuning profit 2,806,302
+Planner H=7, tuning profit 2,806,642
+Planner H=8, tuning profit 2,810,807
+Validation gate: False, valid: True, horizon: 8, paired: {'mean': 75158.78514556582, 'median': 45933.86693389178, 'mean_ci95': [52506.52269040263, 100269.579870816], 'median_ci95': [26574.41777753993, 74031.7765500797], 'loss_rate': 0.025}
+Route 1 failed. Final seeds 1200 to 1279 remain unopened.

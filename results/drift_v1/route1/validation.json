@@ -1,0 +1,383 @@
+{
+  "scenario": "drift_v1",
+  "seeds": [
+    1100,
+    1101,
+    1102,
+    1103,
+    1104,
+    1105,
+    1106,
+    1107,
+    1108,
+    1109,
+    1110,
+    1111,
+    1112,
+    1113,
+    1114,
+    1115,
+    1116,
+    1117,
+    1118,
+    1119,
+    1120,
+    1121,
+    1122,
+    1123,
+    1124,
+    1125,
+    1126,
+    1127,
+    1128,
+    1129,
+    1130,
+    1131,
+    1132,
+    1133,
+    1134,
+    1135,
+    1136,
+    1137,
+    1138,
+    1139
+  ],
+  "horizon": 8,
+  "tuning_means": [
+    [
+      4,
+      2807078.987319851
+    ],
+    [
+      5,
+      2807324.6355382595
+    ],
+    [
+      6,
+      2806302.377251567
+    ],
+    [
+      7,
+      2806642.2512409627
+    ],
+    [
+      8,
+      2810806.9255311284
+    ]
+  ],
+  "valid": true,
+  "passed": false,
+  "relative_mean": 0.0284363893801424,
+  "relative_median": 0.019723706406319888,
+  "planner_minus_adaptive": {
+    "mean": 75158.78514556582,
+    "median": 45933.86693389178,
+    "mean_ci95": [
+      52506.52269040263,
+      100269.579870816
+    ],
+    "median_ci95": [
+      26574.41777753993,
+      74031.7765500797
+    ],
+    "loss_rate": 0.025
+  },
+  "planner": {
+    "mean": 2718208.2996542696,
+    "median": 2431984.2934686714,
+    "trimmed_mean_10pct": 2612922.919467059,
+    "worst_seed": 1112,
+    "worst_profit": 646172.1735511328,
+    "loss_rate": 0.0
+  },
+  "adaptive": {
+    "mean": 2643049.5145087037,
+    "median": 2328865.8828937756,
+    "trimmed_mean_10pct": 2531327.009165987,
+    "worst_seed": 1112,
+    "worst_profit": 614924.1114418231,
+    "loss_rate": 0.0
+  },
+  "episodes": [
+    {
+      "seed": 1100,
+      "horizon": 8,
+      "adaptive": 1891968.260784124,
+      "planner": 1911004.2295414028,
+      "accepted_changes": 20
+    },
+    {
+      "seed": 1101,
+      "horizon": 8,
+      "adaptive": 2088610.7339097534,
+      "planner": 2150486.554869259,
+      "accepted_changes": 54
+    },
+    {
+      "seed": 1102,
+      "horizon": 8,
+      "adaptive": 4726653.882342035,
+      "planner": 4797350.275976136,
+      "accepted_changes": 30
+    },
+    {
+      "seed": 1103,
+      "horizon": 8,
+      "adaptive": 3811344.9242628487,
+      "planner": 3854122.2043434326,
+      "accepted_changes": 20
+    },
+    {
+      "seed": 1104,
+      "horizon": 8,
+      "adaptive": 3038955.0658383984,
+      "planner": 3064670.5192019497,
+      "accepted_changes": 15
+    },
+    {
+      "seed": 1105,
+      "horizon": 8,
+      "adaptive": 623800.394278549,
+      "planner": 714385.9192818755,
+      "accepted_changes": 52
+    },
+    {
+      "seed": 1106,
+      "horizon": 8,
+      "adaptive": 2926226.4507151595,
+      "planner": 3065874.0810386697,
+      "accepted_changes": 40
+    },
+    {
+      "seed": 1107,
+      "horizon": 8,
+      "adaptive": 1613320.024939336,
+      "planner": 1625427.3413171503,
+      "accepted_changes": 21
+    },
+    {
+      "seed": 1108,
+      "horizon": 8,
+      "adaptive": 6195373.872501021,
+      "planner": 6328823.80875363,
+      "accepted_changes": 60
+    },
+    {
+      "seed": 1109,
+      "horizon": 8,
+      "adaptive": 2331170.5698605343,
+      "planner": 2349165.0497890543,
+      "accepted_changes": 27
+    },
+    {
+      "seed": 1110,
+      "horizon": 8,
+      "adaptive": 4849824.968851933,
+      "planner": 4885104.924504159,
+      "accepted_changes": 13
+    },
+    {
+      "seed": 1111,
+      "horizon": 8,
+      "adaptive": 4424045.642021153,
+      "planner": 4743686.225964608,
+      "accepted_changes": 87
+    },
+    {
+      "seed": 1112,
+      "horizon": 8,
+      "adaptive": 614924.1114418231,
+      "planner": 646172.1735511328,
+      "accepted_changes": 43
+    },
+    {
+      "seed": 1113,
+      "horizon": 8,
+      "adaptive": 1719295.8630774964,
+      "planner": 1779947.572329225,
+      "accepted_changes": 23
+    },
+    {
+      "seed": 1114,
+      "horizon": 8,
+      "adaptive": 3776089.923062273,
+      "planner": 3851179.314273011,
+      "accepted_changes": 32
+    },
+    {
+      "seed": 1115,
+      "horizon": 8,
+      "adaptive": 3040635.641288545,
+      "planner": 3045625.3270441866,
+      "accepted_changes": 3
+    },
+    {
+      "seed": 1116,
+      "horizon": 8,
+      "adaptive": 2045782.0967040232,
+      "planner": 2052547.3982338817,
+      "accepted_changes": 18
+    },
+    {
+      "seed": 1117,
+      "horizon": 8,
+      "adaptive": 1584342.2382319034,
+      "planner": 1769356.4182459551,
+      "accepted_changes": 67
+    },
+    {
+      "seed": 1118,
+      "horizon": 8,
+      "adaptive": 3470811.995298809,
+      "planner": 3488716.5175281772,
+      "accepted_changes": 44
+    },
+    {
+      "seed": 1119,
+      "horizon": 8,
+      "adaptive": 1788448.0956812052,
+      "planner": 1837538.5494684048,
+      "accepted_changes": 51
+    },
+    {
+      "seed": 1120,
+      "horizon": 8,
+      "adaptive": 3838070.7726118118,
+      "planner": 3838070.772611811,
+      "accepted_changes": 0
+    },
+    {
+      "seed": 1121,
+      "horizon": 8,
+      "adaptive": 5378879.085813204,
+      "planner": 5399827.346216513,
+      "accepted_changes": 19
+    },
+    {
+      "seed": 1122,
+      "horizon": 8,
+      "adaptive": 2046187.0080997199,
+      "planner": 2112424.647221848,
+      "accepted_changes": 20
+    },
+    {
+      "seed": 1123,
+      "horizon": 8,
+      "adaptive": 2311011.3847404188,
+      "planner": 2441527.3214617185,
+      "accepted_changes": 46
+    },
+    {
+      "seed": 1124,
+      "horizon": 8,
+      "adaptive": 2754013.0653858613,
+      "planner": 3017815.2340615923,
+      "accepted_changes": 47
+    },
+    {
+      "seed": 1125,
+      "horizon": 8,
+      "adaptive": 2605977.8715803465,
+      "planner": 2623930.256060038,
+      "accepted_changes": 15
+    },
+    {
+      "seed": 1126,
+      "horizon": 8,
+      "adaptive": 2177810.385860289,
+      "planner": 2193875.358196521,
+      "accepted_changes": 23
+    },
+    {
+      "seed": 1127,
+      "horizon": 8,
+      "adaptive": 2874944.102922361,
+      "planner": 2947918.264811782,
+      "accepted_changes": 22
+    },
+    {
+      "seed": 1128,
+      "horizon": 8,
+      "adaptive": 1340591.3703776372,
+      "planner": 1352649.6593551573,
+      "accepted_changes": 26
+    },
+    {
+      "seed": 1129,
+      "horizon": 8,
+      "adaptive": 2265898.59656604,
+      "planner": 2293795.131203805,
+      "accepted_changes": 34
+    },
+    {
+      "seed": 1130,
+      "horizon": 8,
+      "adaptive": 2823382.57166303,
+      "planner": 2850815.9538545585,
+      "accepted_changes": 19
+    },
+    {
+      "seed": 1131,
+      "horizon": 8,
+      "adaptive": 989468.6014303666,
+      "planner": 990484.4555862907,
+      "accepted_changes": 6
+    },
+    {
+      "seed": 1132,
+      "horizon": 8,
+      "adaptive": 1352523.8462234507,
+      "planner": 1480366.3972138285,
+      "accepted_changes": 91
+    },
+    {
+      "seed": 1133,
+      "horizon": 8,
+      "adaptive": 3010941.946363944,
+      "planner": 3038421.7930382104,
+      "accepted_changes": 30
+    },
+    {
+      "seed": 1134,
+      "horizon": 8,
+      "adaptive": 1713072.3908924998,
+      "planner": 1717654.5574612687,
+      "accepted_changes": 5
+    },
+    {
+      "seed": 1135,
+      "horizon": 8,
+      "adaptive": 3544227.6116809337,
+      "planner": 3774027.615189557,
+      "accepted_changes": 89
+    },
+    {
+      "seed": 1136,
+      "horizon": 8,
+      "adaptive": 1422832.3699521497,
+      "planner": 1616539.4878183324,
+      "accepted_changes": 33
+    },
+    {
+      "seed": 1137,
+      "horizon": 8,
+      "adaptive": 2326561.1959270164,
+      "planner": 2422441.2654756242,
+      "accepted_changes": 39
+    },
+    {
+      "seed": 1138,
+      "horizon": 8,
+      "adaptive": 2353787.9724113573,
+      "planner": 2462574.716208913,
+      "accepted_changes": 61
+    },
+    {
+      "seed": 1139,
+      "horizon": 8,
+      "adaptive": 2030173.6747547882,
+      "planner": 2191987.347868112,
+      "accepted_changes": 59
+    }
+  ]
+}

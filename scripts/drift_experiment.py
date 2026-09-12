@@ -64,9 +64,9 @@ def evaluate(pool, kind, theta, seeds):
     return list(pool.map(episode, [(kind, theta, seed) for seed in seeds], chunksize=4))
 
 
-def save(name, value, mode="x"):
-    with (OUT / f"{ID}_{name}.json").open(mode) as file:
-        json.dump({"scenario": ID, **value}, file, indent=2, allow_nan=False)
+def save(name, value, mode="x", output=OUT, scenario=ID):
+    with (output / f"{scenario}_{name}.json").open(mode) as file:
+        json.dump({"scenario": scenario, **value}, file, indent=2, allow_nan=False)
         file.write("\n")
 
 
@@ -87,7 +87,8 @@ def summary(profits, seeds):
                 worst_profit=profits[worst], loss_rate=float(np.mean(np.asarray(profits) < 0)))
 
 
-def tune(pool):
+def tune(pool, *, dimensions=DIMENSIONS, training=TRAIN, validation_seeds=VALIDATION,
+         task=episode, output=OUT, scenario=ID):
     import cma
 
     class OneDimensionalCMA(cma.CMAEvolutionStrategy):
@@ -111,55 +112,55 @@ def tune(pool):
             [0.5] * dimension, 0.25,
             {"bounds": [0.0, 1.0], "popsize": 12, "seed": 1, "verbose": -9},
         )
-        for kind, dimension in DIMENSIONS.items()
+        for kind, dimension in dimensions.items()
     }
-    order = np.random.default_rng(1).permutation(TRAIN).tolist()
+    order = np.random.default_rng(1).permutation(training).tolist()
     best = {}
-    path = OUT / f"{ID}_cmaes.jsonl"
+    path = output / f"{scenario}_cmaes.jsonl"
     previous = {}
     if path.exists():
         for line in path.read_text().splitlines():
             row = json.loads(line)
             previous[row["generation"], row["policy"]] = row
-        if len(previous) % len(DIMENSIONS):
+        if len(previous) % len(dimensions):
             raise RuntimeError("CMA log ends inside a generation")
     with path.open("a", buffering=1) as log:
         for generation in range(100):
             start = generation % 10 * 10
             mines = order[start:start + 10]
             candidates = {kind: strategy.ask() for kind, strategy in strategies.items()}
-            replay = generation * len(DIMENSIONS) < len(previous)
+            replay = generation * len(dimensions) < len(previous)
             if replay:
                 for kind, group in candidates.items():
                     np.testing.assert_array_equal(group, previous[generation, kind]["candidates"])
-                outcomes = np.array([previous[generation, kind]["training_profits"] for kind in DIMENSIONS])
+                outcomes = np.array([previous[generation, kind]["training_profits"] for kind in dimensions])
             else:
                 tasks = [(kind, theta, seed) for kind, group in candidates.items()
                          for theta in group for seed in mines]
-                outcomes = np.array(list(pool.map(episode, tasks, chunksize=4))).reshape(3, 12, 10)
+                outcomes = np.array(list(pool.map(task, tasks, chunksize=4))).reshape(len(dimensions), 12, 10)
             winners = {}
             for (kind, group), scores in zip(candidates.items(), outcomes):
                 objectives = -scores.mean(axis=1)
                 strategies[kind].tell(group, objectives.tolist())
                 winners[kind] = int(np.argmin(objectives))
             if replay:
-                validation = np.array([previous[generation, kind]["validation_profits"] for kind in DIMENSIONS])
+                validation = np.array([previous[generation, kind]["validation_profits"] for kind in dimensions])
             else:
                 tasks = [(kind, candidates[kind][winner], seed)
-                         for kind, winner in winners.items() for seed in VALIDATION]
-                validation = np.array(list(pool.map(episode, tasks, chunksize=4))).reshape(3, 40)
+                         for kind, winner in winners.items() for seed in validation_seeds]
+                validation = np.array(list(pool.map(task, tasks, chunksize=4))).reshape(len(dimensions), len(validation_seeds))
             for (kind, winner), scores, values in zip(winners.items(), outcomes, validation):
                 theta = candidates[kind][winner].tolist()
                 if kind not in best or values.mean() > np.mean(best[kind]["profits"]):
                     best[kind] = dict(theta=theta, profits=values.tolist(), generation=generation)
                 if not replay:
-                    log.write(json.dumps(dict(scenario=ID, generation=generation, policy=kind, seeds=mines,
+                    log.write(json.dumps(dict(scenario=scenario, generation=generation, policy=kind, seeds=mines,
                                               candidates=np.array(candidates[kind]).tolist(),
                                               training_profits=scores.tolist(), winner=winner,
                                               validation_profits=values.tolist())) + "\n")
             print(f"Generation {generation + 1}/100, validation best: "
                   + ", ".join(f"{kind} {np.mean(row['profits']):,.0f}" for kind, row in best.items()), flush=True)
-    save("tuned", {"policies": best, "validation_seeds": VALIDATION})
+    save("tuned", {"policies": best, "validation_seeds": validation_seeds}, output=output, scenario=scenario)
     return best
 
 
@@ -197,24 +198,23 @@ def make_agent(theta):
     return build(params(), theta)
 
 
-def ppo_worker(task):
+def fit_ppo(theta, seed, *, train, validation, output, scenario, sim_factory, build_agent):
     import torch
 
     from minerl.rl_multispec import run_rl_episode
 
-    theta, seed = task
     torch.set_num_threads(1)
     torch.manual_seed(seed)
     rng = np.random.default_rng(seed)
-    agent = make_agent(theta)
-    checkpoint = OUT / f"{ID}_ppo_seed_{seed}.pt"
+    agent = build_agent(theta)
+    checkpoint = output / f"{scenario}_ppo_seed_{seed}.pt"
     best = -np.inf
-    with (OUT / f"{ID}_ppo_seed_{seed}.jsonl").open("x", buffering=1) as log:
+    with (output / f"{scenario}_ppo_seed_{seed}.jsonl").open("x", buffering=1) as log:
         for update in range(626):
             if update % 10 == 0 or update == 625:
-                scores = [run_rl_episode(agent, simulator(mine), deterministic=True, train=False)
-                          for mine in VALIDATION]
-                log.write(json.dumps(dict(scenario=ID, training_seed=seed, update=update,
+                scores = [run_rl_episode(agent, sim_factory(mine), deterministic=True, train=False)
+                          for mine in validation]
+                log.write(json.dumps(dict(scenario=scenario, training_seed=seed, update=update,
                                           validation_profits=scores)) + "\n")
                 value = np.mean(scores)
                 print(f"PPO seed {seed}, update {update}/625, validation mean {value:,.0f}", flush=True)
@@ -224,9 +224,14 @@ def ppo_worker(task):
             if update == 625:
                 break
             agent.config.entropy_coef = 0.01 * (1 - update / 624)
-            for mine in rng.choice(TRAIN, 16, replace=False):
-                run_rl_episode(agent, simulator(int(mine)), train=True)
+            for mine in rng.choice(train, 16, replace=False):
+                run_rl_episode(agent, sim_factory(int(mine)), train=True)
     return str(checkpoint)
+
+
+def ppo_worker(task):
+    return fit_ppo(*task, train=TRAIN, validation=VALIDATION, output=OUT, scenario=ID,
+                   sim_factory=simulator, build_agent=make_agent)
 
 
 def final_test(pool, best, checkpoints):

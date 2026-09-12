@@ -1,0 +1,38 @@
+Generation 1/100, validation best: static 2,492,431, adaptive 2,554,594, constant 2,369,939, informed 2,445,565
+Generation 2/100, validation best: static 2,628,790, adaptive 2,831,548, constant 2,539,337, informed 2,553,243
+Generation 3/100, validation best: static 2,720,001, adaptive 2,936,621, constant 2,880,841, informed 2,580,475
+Generation 4/100, validation best: static 2,948,376, adaptive 2,939,233, constant 2,885,315, informed 2,580,475
+Generation 5/100, validation best: static 2,948,376, adaptive 2,967,042, constant 2,885,733, informed 2,580,475
+Generation 6/100, validation best: static 2,948,376, adaptive 2,995,678, constant 2,885,733, informed 2,631,801
+Generation 7/100, validation best: static 2,948,376, adaptive 3,030,660, constant 2,885,733, informed 2,631,801
+Generation 8/100, validation best: static 2,948,376, adaptive 3,030,660, constant 2,885,733, informed 2,631,801
+Generation 9/100, validation best: static 2,949,008, adaptive 3,030,660, constant 2,886,106, informed 2,631,801
+Traceback (most recent call last):
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_v2_experiment.py", line 103, in <module>
+    checkpoints = list(pool.map(ppo_worker, [(best["adaptive"], seed) for seed in range(3)]))
+    ^^
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_v2_experiment.py", line 80, in main
+        raise SystemExit("Drift V2 requires a valid, failed Route 1 gate")
+    
+    ...<2 lines>...
+    OUT.mkdir(parents=True, exist_ok=True)
+    ^^^^^
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 140, in tune
+    outcomes = np.array(list(pool.map(task, tasks, chunksize=4))).reshape(len(dimensions), 12, 10)
+                        ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/concurrent/futures/process.py", line 713, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/concurrent/futures/_base.py", line 645, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/concurrent/futures/_base.py", line 312, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/concurrent/futures/_base.py", line 449, in result
+    self._condition.wait(timeout)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/threading.py", line 369, in wait
+    waiter.acquire()
+    ~~~~~~~~~~~~~~^^
+KeyboardInterrupt
