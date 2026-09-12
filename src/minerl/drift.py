@@ -169,21 +169,36 @@ class DriftRule(StockpileOptimizingRule):
         self.seen = len(sim.feedback)
         return float(self.weights @ np.asarray(KNEES))
 
+    def _load_parameters(self, sim):
+        return self._estimate(sim), self.theta[:3]
+
     def act(self, sim):
         dig, assignment, drill = self.plan_mining(sim)
         phi = np.zeros(self.p.n_stockpiles)
         if self.kind == "constant":
             phi[1:] = 0.02 + 0.93 * self.theta[0]
         else:
-            knee = self._estimate(sim)
+            knee, (load, pressure, price_response) = self._load_parameters(sim)
             inventory = sim.pile_T[1:].sum()
-            target = knee * (0.50 + 1.30 * self.theta[0])
-            target += 0.50 * self.theta[1] * max(0, inventory - 2 * knee)
-            target += 1.50 * self.theta[2] * knee * (sim.price[sim.t] - 1)
+            target = knee * (0.50 + 1.30 * load)
+            target += 0.50 * pressure * max(0, inventory - 2 * knee)
+            target += 1.50 * price_response * knee * (sim.price[sim.t] - 1)
             incoming = self._incoming_blending_tonnes(sim, dig, assignment)
             if inventory + incoming > 0:
                 phi[1:] = np.clip(target / (inventory + incoming), 0.0, 1.0)
         return dig, assignment, phi, drill
+
+
+class RegimeInformedRule(DriftRule):
+    """Use the true regime with its own load-target parameters."""
+
+    def __init__(self, p, theta):
+        super().__init__(p, "informed", theta)
+        self.theta = self.theta.reshape(len(KNEES), 3)
+
+    def _load_parameters(self, sim):
+        regime = sim._drift.regime[sim.t]
+        return KNEES[regime], self.theta[regime]
 
 
 class DriftOracle:

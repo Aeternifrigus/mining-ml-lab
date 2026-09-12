@@ -12,7 +12,7 @@ from scipy.stats import trim_mean
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from train_multispec_rl_v3 import create_moderate3_params
-from minerl.drift import DriftOracle, DriftRule, DriftSim, drift_inputs
+from minerl.drift import DriftOracle, DriftRule, DriftSim, RegimeInformedRule, drift_inputs
 from minerl.multispec_rules import run_episode
 
 ID = "drift_v1"
@@ -49,6 +49,8 @@ def episode(task):
     p = params()
     if kind in DIMENSIONS:
         rule = DriftRule(p, kind, theta)
+    elif kind == "ceiling":
+        rule = RegimeInformedRule(p, theta)
     elif kind in ("oracle", "blind"):
         rule = DriftOracle(p, theta, blind=kind == "blind")
     elif kind == "idle":
@@ -234,7 +236,9 @@ def final_test(pool, best, checkpoints):
 
     save("final_opened", {"seeds": FINAL, "checkpoints": checkpoints})
     profits = {kind: evaluate(pool, kind, row["theta"], FINAL) for kind, row in best.items()}
-    profits["oracle"] = evaluate(pool, "oracle", best["static"]["theta"], FINAL)
+    reference = "ceiling" if "ceiling" in best else "oracle"
+    if reference == "oracle":
+        profits["oracle"] = evaluate(pool, "oracle", best["static"]["theta"], FINAL)
     profits["idle"] = evaluate(pool, "idle", None, FINAL)
     torch.set_num_threads(1)
     for seed, checkpoint in enumerate(checkpoints):
@@ -245,9 +249,9 @@ def final_test(pool, best, checkpoints):
             run_rl_episode(agent, simulator(mine), deterministic=True, train=False) for mine in FINAL
         ]
     results = {kind: summary(values, FINAL) for kind, values in profits.items()}
-    gap = results["oracle"]["mean"] - results["static"]["mean"]
+    gap = results[reference]["mean"] - results["static"]["mean"]
     for row in results.values():
-        row["fraction_oracle_gap_closed"] = (row["mean"] - results["static"]["mean"]) / gap if gap > 0 else None
+        row[f"fraction_{reference}_gap_closed"] = (row["mean"] - results["static"]["mean"]) / gap if gap > 0 else None
     comparisons = {f"ppo_{seed}": {reference: paired(profits[f"ppo_{seed}"], profits[reference])
                    for reference in ("static", "adaptive", "constant", "idle")} for seed in range(3)}
     tiers = {name: {

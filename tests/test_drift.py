@@ -50,3 +50,22 @@ def test_load_target_responds_to_knob_when_trucks_deliver_more_than_one_load():
     assert low.act(sim)[2][1] < high.act(sim)[2][1]
     assert sim.face_queue[0] == list(range(8))
     assert not sim.truck_state.any()
+
+
+def test_informed_reclaim_uses_true_regime_and_its_own_knobs():
+    from minerl.drift import RegimeInformedRule
+
+    p = MultiSpecParams(T=3, K=2, N=2, n_trucks=8)
+    mine, scenario, drift = drift_inputs(1000, p)
+    drift = DriftInputs(np.arange(3), drift.partings, drift.recovery_noise, drift.lab_delay)
+    sim = DriftSim(mine, scenario, drift, p)
+    rule = RegimeInformedRule(p, [[0.0, 0.0, 0.0], [0.25, 0.0, 0.0], [0.5, 0.0, 0.0]])
+    rule.plan_mining = lambda state: (np.zeros(p.K), np.zeros(p.K, dtype=int), None)
+    sim.pile_T[1] = 3000
+    draws = []
+    for shift in range(p.T):
+        sim.t = shift
+        draws.append(rule.act(sim)[2][1])
+    np.testing.assert_allclose(draws, [
+        650 * 0.5 / 3000, 1100 * (0.5 + 1.3 * 0.25) / 3000, 1750 * (0.5 + 1.3 * 0.5) / 3000,
+    ])
