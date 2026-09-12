@@ -1,0 +1,25 @@
+# Drift V1 preregistration
+
+Scenario ID: `drift_v1`. Freeze this new scenario and its parameters before any evaluation. Moderate 3 artifacts are historical references. Scenario inputs and source notes will be recorded before the first run.
+
+## Splits and references
+
+CMA-ES and PPO mine seeds: 1000 to 1099. Validation and the gate: 1100 to 1139. One final evaluation: 1200 to 1279. PPO algorithm seeds: 0, 1, 2. CMA-ES algorithm seed: 1 for each opponent. Common episode inputs are paired by mine seed. No selection uses the final split.
+
+Use the same stockpile dig, assignment and drilling rule for the three references. Static and adaptive policies expose the same target-load multiplier, pad-pressure coefficient, and public price sensitivity. The static rule substitutes the stationary expected regime. The adaptive rule uses an EWMA of noisy completed plant results and can tune its EWMA rate. The constant rule uses one fixed reclaim fraction for all eligible piles. Idle uses zero dig and reclaim and no drill. Each of the three active references gets 12,000 tuning episodes: 100 CMA-ES generations, population 12, 10 shared training mines per generation in a seeded cycling permutation. Score each generation's training winner on validation and retain the greatest validation mean, breaking ties in favor of the earlier winner. Ties within a generation favor the first candidate. The oracle uses the static reference's conventional action as a fallback and exhaustively considers a fixed discrete reclaim grid for the active blending pile each shift, simulating each action on a cloned exact state with the true regime. It maximizes exact current-shift profit, including terminal accounting on the last shift. This is a true-regime, one-step ceiling benchmark, with no claim of an upper bound on episode profit.
+
+The frozen scenario values, knob bounds and oracle grid are recorded in [Drift V1 scenario](DRIFT_V1_SCENARIO.md). An otherwise identical blind search, scored over the three possible regimes, is diagnostic only.
+
+## Gate
+
+Compare paired validation profits. The oracle must exceed static profit by more than 5% on mean and median, and both paired 95% bootstrap lower endpoints must be positive. Compute percentages relative to the positive static mean and positive static median respectively, using mean and median of paired differences. Require a positive paired mean lower endpoint for static minus idle. Stop before training and leave the final split unopened if any requirement fails. Report all quantities.
+
+## PPO and final evaluation
+
+Train only after the gate passes. Initialize deterministic reclaim to the selected adaptive policy by starting with zero PPO corrections. Use current observations plus the last four completed observable plant results. Add bounded per-pile corrections of magnitude at most 0.20. Train for at least 1,000,000 shifts, using 16 complete episodes per update, 625 updates at 100 shifts per episode, and 16 distinct mines per update sampled from the tuning split. Use a two-layer 128-unit policy and value trunk, learning rate 0.0003, discount 0.99, GAE lambda 0.95, clip 0.2, value coefficient 0.5, maximum gradient norm 0.5, four PPO epochs, minibatches of 64, reward scale 100,000, learned state-independent log standard deviation initialized at -2, and linear entropy annealing from 0.01 to 0. Save the largest validation mean at update zero, every 10 updates, and at update 625, with ties selecting the earlier checkpoint.
+
+Run final evaluation once for the selected policies, the oracle and all three selected PPO checkpoints. Report profit mean, median, 10% symmetric trimmed mean, worst seed and its profit, loss rate, and paired mean and median differences with 95% intervals against static, adaptive, constant and idle. For each policy report the fraction of the oracle gap closed as (policy mean minus static mean) divided by (oracle mean minus static mean), with an undefined result if the oracle gap is nonpositive. Use 20,000 percentile bootstrap samples with seed 20261203, pairing mine seeds, and take the median of within-mine differences. Tier A requires both paired lower endpoints versus static above zero for at least two PPO seeds. Tier B independently requires both versus adaptive above zero for at least two. Report failure as failure. No post-test tuning.
+
+## Development correction before qualification
+
+The initial tuning attempt revealed an implementation error in the conventional controllers. Dividing the target by current inventory plus a fixed single truckload made both policies select full reclaim and empty the blending pile, regardless of their knobs. The corrected policies forecast the incoming blending tonnes from a clone of the observable truck dispatch state, using the existing plan and no hidden ore properties. This affects the action implementation only. The scenario, knob bounds, seed splits, equal budgets and criteria are fixed. The invalid tuning logs are preserved separately. The complete equal-budget tuning restarts for all three opponents. No final seed was opened and no PPO was trained before this correction.

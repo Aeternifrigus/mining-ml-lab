@@ -1,0 +1,57 @@
+Generation 1/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,239,444
+Generation 2/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,391,883
+Generation 3/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,489,736
+Generation 4/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,489,736
+Generation 5/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,500,709
+Generation 6/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,539,385
+Generation 7/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 8/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 9/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 10/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 11/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 12/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 13/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 14/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 15/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 16/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 17/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 18/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 19/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 20/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 21/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 22/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 23/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 24/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 25/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 26/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 27/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 28/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 29/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 30/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Generation 31/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,540,962
+Traceback (most recent call last):
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 283, in <module>
+    main()
+    ~~~~^^
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 272, in main
+    best = json.loads(tuned.read_text())["policies"] if tuned.exists() else tune(pool)
+                                                                            ~~~~^^^^^^
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 137, in tune
+    outcomes = np.array(list(pool.map(episode, tasks, chunksize=4))).reshape(3, 12, 10)
+                        ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/concurrent/futures/process.py", line 713, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/concurrent/futures/_base.py", line 645, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/concurrent/futures/_base.py", line 312, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/concurrent/futures/_base.py", line 449, in result
+    self._condition.wait(timeout)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Users/kumarkaustuvdas/.local/share/uv/python/cpython-3.14.9-macos-aarch64-none/lib/python3.14/threading.py", line 369, in wait
+    waiter.acquire()
+    ~~~~~~~~~~~~~~^^
+KeyboardInterrupt

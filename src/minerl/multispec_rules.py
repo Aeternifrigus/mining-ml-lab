@@ -939,63 +939,45 @@ class StockpileOptimizingRule(MultiSpecRule):
         proc_cost = p.proc_cost * total_draw
         return revenue - proc_cost - mining_cost - p.band_penalty * total_penalty
     
-    def act(self, sim: MultiSpecSim) -> Tuple[np.ndarray, np.ndarray, np.ndarray, Optional[int]]:
+    def plan_mining(self, sim: MultiSpecSim):
+        """Return the dig, routing and drilling plan shared by every reclaim option."""
         K, N = self.p.K, self.p.N
-        best_reward = -np.inf
-        best_dig = np.zeros(K)
-        best_assign = np.zeros(K, dtype=int)
-        best_phi = np.full(self.p.n_stockpiles, self.phi_levels[3])
-        
-        # Choose best phi level for digging
-        for phi_idx in [2, 3, 4]:
-            base_phi = self.phi_levels[phi_idx]
-            dig_frac = np.zeros(K)
-            assign = np.zeros(K, dtype=int)
-            
-            face_scores = np.zeros(K)
-            for f in range(K):
-                face_scores[f] = self._face_value(sim, f)
-            
-            order = np.argsort(-face_scores)
-            cap = sim.capacity(sim.t)
-            remaining = cap
-            
-            for f in order:
-                if remaining <= 0 or face_scores[f] <= 0:
-                    break
-                max_dig = sim.max_dig(f)
-                if max_dig <= 0:
-                    continue
-                dig_amt = min(max_dig, remaining)
-                dig_frac[f] = dig_amt / max_dig
-                remaining -= dig_amt
-                
-                s = sim.seg[f]
-                fe = self.belief_fe(sim, f, s)
-                if fe >= self.p.band_lo * 0.9:
-                    best_sp = 1
-                    best_score = -1
-                    for sp in range(1, self.p.n_stockpiles):
-                        current_fe = sim.pile_specs[sp, 0] / max(sim.pile_T[sp], 1)
-                        score = -abs(current_fe - 62.0)
-                        if score > best_score:
-                            best_score = score
-                            best_sp = sp
-                    assign[f] = best_sp
-                else:
-                    assign[f] = 0
-            
-            # Optimize phi array for stockpile draws
-            phi_array = self._optimize_phi_array(sim)
-            phi_array = phi_array * (base_phi / self.phi_levels[3])
-            
-            r = self._eval_action(sim, dig_frac, assign, phi_array)
-            if r > best_reward:
-                best_reward = r
-                best_dig = dig_frac.copy()
-                best_assign = assign.copy()
-                best_phi = phi_array
-        
+        dig_frac = np.zeros(K)
+        assign = np.zeros(K, dtype=int)
+
+        face_scores = np.zeros(K)
+        for f in range(K):
+            face_scores[f] = self._face_value(sim, f)
+
+        order = np.argsort(-face_scores)
+        cap = sim.capacity(sim.t)
+        remaining = cap
+
+        for f in order:
+            if remaining <= 0 or face_scores[f] <= 0:
+                break
+            max_dig = sim.max_dig(f)
+            if max_dig <= 0:
+                continue
+            dig_amt = min(max_dig, remaining)
+            dig_frac[f] = dig_amt / max_dig
+            remaining -= dig_amt
+
+            s = sim.seg[f]
+            fe = self.belief_fe(sim, f, s)
+            if fe >= self.p.band_lo * 0.9:
+                best_sp = 1
+                best_score = -1
+                for sp in range(1, self.p.n_stockpiles):
+                    current_fe = sim.pile_specs[sp, 0] / max(sim.pile_T[sp], 1)
+                    score = -abs(current_fe - 62.0)
+                    if score > best_score:
+                        best_score = score
+                        best_sp = sp
+                assign[f] = best_sp
+            else:
+                assign[f] = 0
+
         drill = None
         if self.p.drill:
             best_voi = -1
@@ -1007,8 +989,23 @@ class StockpileOptimizingRule(MultiSpecRule):
                     if voi > best_voi:
                         best_voi = voi
                         drill = f
-        
-        return best_dig, best_assign, best_phi, drill
+
+        return dig_frac, assign, drill
+
+    def act(self, sim: MultiSpecSim) -> Tuple[np.ndarray, np.ndarray, np.ndarray, Optional[int]]:
+        dig, assignment, drill = self.plan_mining(sim)
+        optimal_phi = self._optimize_phi_array(sim)
+        best_reward = -np.inf
+        best_dig = np.zeros(self.p.K)
+        best_assignment = np.zeros(self.p.K, dtype=int)
+        best_phi = np.full(self.p.n_stockpiles, self.phi_levels[3])
+        for phi_idx in (2, 3, 4):
+            phi = optimal_phi * (self.phi_levels[phi_idx] / self.phi_levels[3])
+            reward = self._eval_action(sim, dig, assignment, phi)
+            if reward > best_reward:
+                best_reward = reward
+                best_dig, best_assignment, best_phi = dig, assignment, phi
+        return best_dig, best_assignment, best_phi, drill
 
 
 class MILPBlendingRule(MultiSpecRule):

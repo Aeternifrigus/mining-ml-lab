@@ -254,6 +254,61 @@ class MultiSpecSim:
         
         return actual_dug
     
+    def _reclaim(self, phi_array):
+        p, S = self.p, self.S
+        total_ore_T = 0.0
+        total_ore_specs = np.zeros(S)
+        total_ore_H = 0.0
+
+        for sp in range(p.n_stockpiles):
+            Tp = self.pile_T[sp]
+            if Tp > 1.0:
+                phi = phi_array[sp] if sp < len(phi_array) else 0.0
+                process_T = phi * Tp
+
+                # Draw from layers FIFO
+                remaining = process_T
+                drawn_specs = np.zeros(S)
+                drawn_H = 0.0
+
+                for layer in self.pile_layers[sp]:
+                    if remaining <= 0:
+                        break
+                    take = min(layer['tonnes'], remaining)
+                    if layer['tonnes'] > 1e-6:
+                        drawn_specs += (take / layer['tonnes']) * layer['specs'] * layer['tonnes']
+                        drawn_H += take * layer['hardness']
+                    layer['tonnes'] -= take
+                    remaining -= take
+
+                # Remove empty layers
+                self.pile_layers[sp] = [l for l in self.pile_layers[sp] if l['tonnes'] > 0.1]
+
+                if process_T > 0:
+                    # Process through crusher-mill
+                    proc_T, proc_H = self._crush_mill_step(process_T, drawn_H)
+
+                    if proc_T > 0:
+                        total_ore_T += proc_T
+                        total_ore_specs += drawn_specs * (proc_T / process_T)
+                        total_ore_H += proc_H
+
+                    # Update stockpile totals
+                    self.pile_T[sp] -= process_T
+                    self.pile_specs[sp] -= drawn_specs
+                    self.pile_H[sp] -= drawn_H
+                    self.pile_face[sp] *= (1 - phi)
+        return total_ore_T, total_ore_specs, total_ore_H
+
+    def _ore_layer(self, tonnes, specs, hardness, face):
+        return dict(tonnes=tonnes, specs=specs.copy(), hardness=hardness, face=face)
+
+    def _sales_payable(self, feed_specs):
+        return self._compute_smelter_payable(feed_specs)
+
+    def _salvage_payable(self, stockpile, feed_specs):
+        return self._compute_smelter_payable(feed_specs)
+
     def step(self, 
              dig_frac: np.ndarray,           # (K,) fraction of max to dig per face
              stockpile_assign: np.ndarray,   # (K,) which stockpile to send ore to (0..n_stockpiles-1)
@@ -323,12 +378,9 @@ class MultiSpecSim:
                 in_face[sp, f] += actual_dug[f]
                 
                 # Add layer to stockpile (FIFO)
-                self.pile_layers[sp].append({
-                    'tonnes': actual_dug[f],
-                    'specs': true_specs.copy(),
-                    'hardness': true_hardness,
-                    'face': f
-                })
+                self.pile_layers[sp].append(
+                    self._ore_layer(actual_dug[f], true_specs, true_hardness, f)
+                )
             
             self.dug[f] += actual_dug[f]
             if m.tonn[f, s] - self.dug[f] <= 0.5:
@@ -361,53 +413,12 @@ class MultiSpecSim:
             phi_array = np.asarray(phi_level, dtype=float)
             phi_array = np.clip(phi_array, 0.0, 1.0)
         
-        total_ore_T = 0.0
-        total_ore_specs = np.zeros(S)
-        total_ore_H = 0.0
-        
-        for sp in range(p.n_stockpiles):
-            Tp = self.pile_T[sp]
-            if Tp > 1.0:
-                phi = phi_array[sp] if sp < len(phi_array) else 0.0
-                process_T = phi * Tp
-                
-                # Draw from layers FIFO
-                remaining = process_T
-                drawn_specs = np.zeros(S)
-                drawn_H = 0.0
-                
-                for layer in self.pile_layers[sp]:
-                    if remaining <= 0:
-                        break
-                    take = min(layer['tonnes'], remaining)
-                    if layer['tonnes'] > 1e-6:
-                        drawn_specs += (take / layer['tonnes']) * layer['specs'] * layer['tonnes']
-                        drawn_H += take * layer['hardness']
-                    layer['tonnes'] -= take
-                    remaining -= take
-                
-                # Remove empty layers
-                self.pile_layers[sp] = [l for l in self.pile_layers[sp] if l['tonnes'] > 0.1]
-                
-                if process_T > 0:
-                    # Process through crusher-mill
-                    proc_T, proc_H = self._crush_mill_step(process_T, drawn_H)
-                    
-                    if proc_T > 0:
-                        total_ore_T += proc_T
-                        total_ore_specs += drawn_specs * (proc_T / process_T)
-                        total_ore_H += proc_H
-                    
-                    # Update stockpile totals
-                    self.pile_T[sp] -= process_T
-                    self.pile_specs[sp] -= drawn_specs
-                    self.pile_H[sp] -= drawn_H
-                    self.pile_face[sp] *= (1 - phi)
+        total_ore_T, total_ore_specs, total_ore_H = self._reclaim(phi_array)
         
         # Revenue from smelter payable
         if total_ore_T > 0:
             feed_specs = total_ore_specs / total_ore_T
-            payable = self._compute_smelter_payable(feed_specs)
+            payable = self._sales_payable(feed_specs)
             revenue = payable * total_ore_T * sc.price[self.t]
         else:
             revenue = 0.0
@@ -423,7 +434,7 @@ class MultiSpecSim:
             for sp in range(p.n_stockpiles):
                 if self.pile_T[sp] > 0:
                     feed_specs = self.pile_specs[sp] / self.pile_T[sp]
-                    payable = self._compute_smelter_payable(feed_specs)
+                    payable = self._salvage_payable(sp, feed_specs)
                     salvage_value += payable * self.pile_T[sp] * sc.price[self.t]
             reward += p.salvage_factor * (salvage_value - p.proc_cost * self.pile_T.sum())
         

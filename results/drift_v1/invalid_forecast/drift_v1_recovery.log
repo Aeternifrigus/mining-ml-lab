@@ -1,0 +1,30 @@
+Generation 1/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,239,444
+Generation 2/100, validation best: static 1,103,363, adaptive 1,103,363, constant 2,391,883
+Traceback (most recent call last):
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 248, in <module>
+    main()
+    ~~~~^^
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 237, in main
+    best = json.loads(tuned.read_text())["policies"] if tuned.exists() else tune(pool)
+                                                                            ~~~~^^^^^^
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 110, in tune
+    strategies[kind].tell(group, objectives.tolist())
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/cma/evolution_strategy.py", line 2787, in tell
+    return self.tell2(solutions, function_values,
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                      constraints_values=constraints_values,
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                      check_points=check_points,
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+                      copy=copy)
+                      ^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/cma/evolution_strategy.py", line 3283, in tell2
+    self._stds_into_limits()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/cma/evolution_strategy.py", line 1797, in _stds_into_limits
+    self.sigma_vec.set_i(i, self.sigma_vec.scaling[i] * sb / s)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/.venv/lib/python3.14/site-packages/cma/transformations.py", line 804, in set_i
+    raise ValueError("not yet initialized (dimension needed)")
+ValueError: not yet initialized (dimension needed)
