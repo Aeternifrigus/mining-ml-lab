@@ -86,3 +86,9 @@ Tier A requires positive mean and median lower endpoints against the static weig
 ## Downside and reliability reporting
 
 For every evaluated size, split and policy, report its five lowest-profit mines in ascending order, with seed, profit and ties ordered by seed. On validation and any final split also show the reference profit and paired difference for those mines. Report the share of evaluated mines with at least one truck or shovel failure that starts during the episode and has a realized repair duration strictly greater than six hours. Distinguish starts whose repairs extend beyond the episode, and also report the share with six hours actually exceeded within the observed window. Exclude blast and relocation closures and use the full size, split and policy sample as the denominator.
+
+## Pre-run amendment: relative gate and execution order
+
+This amendment supersedes the earlier rule for nonpositive mine-level denominators. Compute and bootstrap relative uplift only on validation mines where the selected best opponent earns strictly positive profit. Report the excluded seed IDs and count, and qualify a size only when fewer than 10% of its full validation mines are excluded. Report paired raw currency differences for every mine, including exclusions. All other gate thresholds and the secondary raw-currency gate remain in force.
+
+Run the four fixed sizes in this order: 2, 4, 6, 1. Every stage must write resumable checkpoints with its world, stage, size, seed and configuration identity. Never reduce opponent budgets after any result. For this execution, only run the 20-mine nearest-truck plausibility check at each size and stop for confirmation before any opponent tuning or gate. PPO and final seeds remain closed.
