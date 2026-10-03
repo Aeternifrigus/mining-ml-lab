@@ -5,9 +5,10 @@ import math
 import numpy as np
 from .dispatch import grade_cholesky
 
-WORLD = "dispatch_v3"
+WORLD = "dispatch_v3_1"
 SIZES = (4, 6, 8)
-STEP = 5.0
+STEP = 1.0
+ACTION_INTERVAL = 5.0
 HOURS = 50.0
 STEPS = int(HOURS * 60 / STEP)
 DESTINATIONS = ("crusher_0", "crusher_1", "rom_0", "rom_1")
@@ -375,10 +376,11 @@ class DispatchV3Sim:
                         self.iron[plant] += amount * grade
                         self.rom_cost += amount * 2.5
                         self.profit -= amount * 2.5
-            assignments = policy.assignments(self)
-            for index, face in assignments:
-                if self.trucks[index].phase == "idle":
-                    self.assign(index, face)
+            if step % int(ACTION_INTERVAL / STEP) == 0:
+                assignments = policy.assignments(self)
+                for index, face in assignments:
+                    if self.trucks[index].phase == "idle":
+                        self.assign(index, face)
             self.truck_queue += STEP * sum(t.phase == "queue_load" for t in self.trucks)
         return self.metrics()
 

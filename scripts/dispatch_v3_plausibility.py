@@ -8,7 +8,8 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
-from minerl.dispatch_v3 import DispatchV3Sim, DispatchV3World, NearestTruckRule, SIZES, WORLD
+from minerl.dispatch_v3 import (ACTION_INTERVAL, STEP, DispatchV3Sim, DispatchV3World,
+                                NearestTruckRule, SIZES, WORLD)
 
 OUT = ROOT / "results" / WORLD / "plausibility"
 SEEDS = range(5000, 5020)
@@ -28,10 +29,12 @@ def atomic_json(path, data):
 
 
 def fingerprint():
-    names = ("PREREGISTRATION_DISPATCH_V3.md", "DISPATCH_V3_SCENARIO.md",
+    names = ("PREREGISTRATION_DISPATCH_V3.md", "PREREGISTRATION_DISPATCH_V3_AMENDMENT.md",
+             "DISPATCH_V3_SCENARIO.md",
              "src/minerl/dispatch_v3.py", "scripts/dispatch_v3_plausibility.py")
     files = {name: sha256((ROOT / name).read_bytes()).hexdigest() for name in names}
-    return dict(files=files, seeds=list(SEEDS), sizes=list(SIZES), step_minutes=5,
+    return dict(files=files, seeds=list(SEEDS), sizes=list(SIZES), integration_step_minutes=STEP,
+                action_interval_minutes=ACTION_INTERVAL,
                 hours=50, nearest_policy={"queue_cap": 3, "reserve": .75, "rom_threshold": .6})
 
 
@@ -87,8 +90,10 @@ def report(summary, rows):
                 "crusher_starvation_share", "tonnes_per_hour", "plant_capacity_tph",
                 "rated_fraction", "profit", "long_outage", "long_outage_observed")
     lookup = {(r["shovels"], r["metric"]): r for r in summary}
-    lines = ["# Dispatch V3 plausibility", "",
-             "World `dispatch_v3`, scenario version `dispatch_v3`, nearest truck / most undersupplied shovel. ",
+    lines = ["# Dispatch V3.1 plausibility", "",
+             "World `dispatch_v3_1`, corrected one-minute event resolution with five-minute decisions. ",
+             "It repeats the failed V3 implementation check; see `results/dispatch_v3/plausibility`.",
+             "Policy: nearest truck / most undersupplied shovel. ",
              "This stage ran 20 tuning mines per fixed size in order 4, 6, 8. It did not tune opponents, ",
              "run a validation gate, train RL, or open final seeds.", "",
              "| Shovels | Metric | Mean | Median | Min | Max |", "|---:|---|---:|---:|---:|---:|"]

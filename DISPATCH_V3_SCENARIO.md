@@ -1,6 +1,6 @@
 # Dispatch V3 scenario specification
 
-Status: implementation specification for the separately preregistered `dispatch_v3` world. No V3 mine has been simulated yet.
+Status: implementation specification for the separately preregistered `dispatch_v3` world. The one-minute event-resolution correction is `dispatch_v3_1` and is documented in `PREREGISTRATION_DISPATCH_V3_AMENDMENT.md`.
 
 ## Real operation represented
 
@@ -48,4 +48,4 @@ Random innovations are keyed by mine seed, source type, physical source ID, and 
 
 ## Versioning
 
-World ID: `dispatch_v3`. Scenario code, this document, the frozen preregistration, and dependency versions define the world hash. Any change to physics, costs, action space, observations, seed generation, or parameter ranges creates a new registered version. Do not alter Dispatch V1, V2 ROM, or their result files.
+World ID: `dispatch_v3`, corrected implementation subversion `dispatch_v3_1`. Scenario code, this document, the frozen preregistration, amendment, and dependency versions define the world hash. Any change to physics, costs, action space, observations, seed generation, or parameter ranges creates a new registered version. Do not alter Dispatch V1, V2 ROM, or their result files.
