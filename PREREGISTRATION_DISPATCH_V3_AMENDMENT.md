@@ -1,0 +1,11 @@
+# Dispatch V3 implementation amendment: event resolution
+
+This amendment is registered after the first plausibility-only run and before any opponent tuning, validation gate, or final-seed access. Preserve the first run at `results/dispatch_v3/plausibility` as a failed implementation check.
+
+The first simulator used a five-minute integration step for both decisions and service events. The frozen dump service is 1.75 minutes direct and 2.01 minutes to ROM. Rounding either service to a full five-minute tick cut the modeled receiving service rate by about 2.5 to 2.9 times. The failed run showed mean dump queues of 3.72, 14.94, and 31.37 trucks at 4, 6, and 8 shovels, respectively, alongside observed mean truck cycles of 55.62, 73.53, and 95.83 minutes. This is a time-discretization defect, not a policy result.
+
+Corrected simulator subversion: `dispatch_v3_1`. Keep all physical distributions, economic terms, action definitions, observations, seed ranges, policy spaces, budgets, and statistical thresholds unchanged. Use a one-minute simulator integration step to represent loading, travel, failure, repair, dumping, and processing. Keep assignment decisions on the registered five-minute cadence. A destination decision after loading may occur at the service-completion event using only legal public observations and the permitted parcel estimate.
+
+Repeat only the 20-mine-per-size nearest-truck plausibility stage on the same tuning seed IDs 5000-5019, in order 4, 6, 8, under the corrected subversion. Save its checkpoint and outputs separately under `results/dispatch_v3_1/plausibility`. Do not overwrite or delete the failed `dispatch_v3` files. The repeated seeds are diagnostic reuse within the tuning split and are not validation or final outcomes. If the corrected check still exposes a physical or numerical defect, preserve it and register a justified implementation correction before any further run.
+
+No opponent tuning, validation gate, PPO training, or final-seed access is authorized by this amendment alone. After the corrected plausibility report, continue the unchanged V3 protocol only if its simulator checks are defensible. All later results must identify `dispatch_v3_1` as their scenario version. No other world feature or threshold changes.
