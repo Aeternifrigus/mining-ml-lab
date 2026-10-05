@@ -179,6 +179,8 @@ class DispatchV3Sim:
         self.starved = self.truck_queue = self.shovel_busy = 0.0
         self.dump_queue = 0.0
         self.truck_busy = 0.0
+        self.truck_available = self.truck_calendar_busy = 0.0
+        self.shovel_available = self.shovel_calendar_busy = 0.0
         self.policy = None
         self.cycles = 0
         self.cycle_minutes = 0.0
@@ -340,9 +342,15 @@ class DispatchV3Sim:
                               for i, t in enumerate(self.trucks)]
             healthy_shovels = [self._failure_clock(1, i, s, s.truck >= 0)
                                for i, s in enumerate(self.shovels)]
-            for face, shovel in enumerate(self.shovels):
-                if shovel.truck >= 0:
-                    self.shovel_busy += STEP
+            self.truck_available += STEP * sum(t.down <= 0 for t in self.trucks)
+            self.truck_busy += STEP * sum(t.phase != "idle" and t.down <= 0 for t in self.trucks)
+            self.truck_calendar_busy += STEP * sum(t.phase != "idle" for t in self.trucks)
+            self.shovel_available += STEP * sum(
+                s.down <= 0 and not self.closed(face) for face, s in enumerate(self.shovels))
+            self.shovel_busy += STEP * sum(
+                s.truck >= 0 and s.down <= 0 and not self.closed(face)
+                for face, s in enumerate(self.shovels))
+            self.shovel_calendar_busy += STEP * sum(s.truck >= 0 for s in self.shovels)
             for i, truck in enumerate(self.trucks):
                 if truck.phase in ("to_face", "to_dest") and healthy_trucks[i]:
                     truck.left -= STEP
@@ -362,7 +370,6 @@ class DispatchV3Sim:
                         self._finish_dump(i)
             self._start_loading()
             self._start_dumping()
-            self.truck_busy += STEP * sum(t.phase != "idle" for t in self.trucks)
             self.dump_queue += STEP * sum(t.phase == "queue_dump" for t in self.trucks)
             for plant in range(2):
                 if self.rom[plant] > 0 and policy.reclaim(self, plant):
@@ -393,8 +400,10 @@ class DispatchV3Sim:
                                                     + self.world.empty_route.mean(axis=0) + 1.75)),
                     observed_cycle_min=float(self.cycle_minutes / self.cycles) if self.cycles else None,
                     plant_capacity_tph=total_rate, rated_fraction=float(self.processed / max(1, total_rate * HOURS)),
-                    truck_utilisation=float(self.truck_busy / max(1, self.world.trucks * HOURS * 60)),
-                    shovel_utilisation=float(self.shovel_busy / max(1, self.world.shovels * HOURS * 60)),
+                    truck_utilisation=float(self.truck_busy / max(1, self.truck_available)),
+                    truck_calendar_utilisation=float(self.truck_calendar_busy / max(1, self.world.trucks * HOURS * 60)),
+                    shovel_utilisation=float(self.shovel_busy / max(1, self.shovel_available)),
+                    shovel_calendar_utilisation=float(self.shovel_busy / max(1, self.world.shovels * HOURS * 60)),
                     mean_shovel_queue=float(self.truck_queue / max(1, self.world.shovels * HOURS * 60)),
                     crusher_starvation_share=float(self.starved / (2 * HOURS * 60)),
                     dump_queue=float(self.dump_queue / max(1, HOURS * 60)), cycles=int(self.cycles),
