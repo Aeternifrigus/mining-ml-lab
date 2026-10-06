@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from minerl.dispatch_v3 import (ACTION_INTERVAL, STEP, DispatchV3Sim, DispatchV3World,
                                 NearestTruckRule, SIZES, WORLD)
 
-OUT = ROOT / "results" / WORLD / "plausibility_accounting"
+OUT = ROOT / "results" / WORLD / "plausibility"
 SEEDS = range(5000, 5020)
 METRICS = (
     "nominal_cycle_min", "observed_cycle_min", "truck_utilisation", "shovel_utilisation",
@@ -31,6 +31,7 @@ def atomic_json(path, data):
 
 def fingerprint():
     names = ("PREREGISTRATION_DISPATCH_V3.md", "PREREGISTRATION_DISPATCH_V3_AMENDMENT.md",
+             "PREREGISTRATION_DISPATCH_V3_AMENDMENT2.md",
              "DISPATCH_V3_SCENARIO.md",
              "src/minerl/dispatch_v3.py", "scripts/dispatch_v3_plausibility.py")
     files = {name: sha256((ROOT / name).read_bytes()).hexdigest() for name in names}
@@ -93,11 +94,12 @@ def report(summary, rows):
                 "crusher_starvation_share", "tonnes_per_hour", "plant_capacity_tph",
                 "rated_fraction", "profit", "long_outage", "long_outage_observed")
     lookup = {(r["shovels"], r["metric"]): r for r in summary}
-    lines = ["# Dispatch V3.1 plausibility with availability-adjusted utilization", "",
-             "World `dispatch_v3_1`, corrected one-minute event resolution with five-minute decisions. ",
+    lines = ["# Dispatch V3.2 plausibility with availability-adjusted utilization", "",
+             "World `dispatch_v3_2`, one-minute event resolution with five-minute decisions and corrected ",
+             "observation boundaries. ",
              "This report preserves the initial V3 failed timing check and the original V3.1 run at ",
-             "`results/dispatch_v3/plausibility` and `results/dispatch_v3_1/plausibility` respectively. ",
-             "This rerun changes utilization accounting only and uses the same V3.1 simulator dynamics.",
+             "`results/dispatch_v3/plausibility`, `results/dispatch_v3_1/plausibility`, and ",
+             "`results/dispatch_v3_1/plausibility_accounting`. This rerun fixes policy-visible inputs.",
              "Policy: nearest truck / most undersupplied shovel. ",
              "This stage ran 20 tuning mines per fixed size in order 4, 6, 8. It did not tune opponents, ",
              "run a validation gate, train RL, or open final seeds.", "",

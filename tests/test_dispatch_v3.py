@@ -1,7 +1,7 @@
 import numpy as np
 
 from minerl.dispatch_v3 import (DispatchV3Sim, DispatchV3World, NearestTruckRule, SIZES,
-                                IdlePolicy, Streams)
+                                IdlePolicy, Streams, DispatchRule)
 
 
 def test_v3_random_inputs_are_keyed_by_physical_source():
@@ -12,7 +12,9 @@ def test_v3_random_inputs_are_keyed_by_physical_source():
     np.testing.assert_array_equal(left.payload, right.payload)
     np.testing.assert_array_equal(left.truck_speed, right.truck_speed)
     np.testing.assert_array_equal(left.face_grade, right.face_grade)
+    np.testing.assert_array_equal(left.true_face_grade, right.true_face_grade)
     np.testing.assert_array_equal(left.block_offsets, right.block_offsets)
+    assert not np.array_equal(left.face_grade, left.true_face_grade)
     assert left.route(3, 2, 1, 150.0, True, 7) == right.route(3, 2, 1, 150.0, True, 7)
     assert left.grade(2, 19) == right.grade(2, 19)
     assert left.contract(1, 1800) == right.contract(1, 1800)
@@ -55,3 +57,13 @@ def test_v3_utilization_is_bounded_and_separates_calendar_from_availability():
                    "shovel_utilisation", "shovel_calendar_utilisation"):
         assert 0.0 <= result[metric] <= 1.0
     assert result["truck_utilisation"] != result["truck_calendar_utilisation"]
+
+
+def test_static_rule_does_not_read_hidden_grade_or_productivity():
+    a = DispatchV3World(10029, 4)
+    b = DispatchV3World(10029, 4)
+    sim_a, sim_b = DispatchV3Sim(a), DispatchV3Sim(b)
+    b.true_face_grade += 5
+    b.shovel_rate *= 2
+    rule = DispatchRule()
+    assert rule.assignments(sim_a) == rule.assignments(sim_b)

@@ -5,7 +5,7 @@ import math
 import numpy as np
 from .dispatch import grade_cholesky
 
-WORLD = "dispatch_v3_1"
+WORLD = "dispatch_v3_2"
 SIZES = (4, 6, 8)
 STEP = 1.0
 ACTION_INTERVAL = 5.0
@@ -18,7 +18,7 @@ class Streams:
     KEYS = {name: index for index, name in enumerate((
         "fleet", "truck", "shovel", "route", "road", "truck_failure", "shovel_failure",
         "truck_repair", "shovel_repair", "blast", "move", "grade", "grade_noise",
-        "crew", "shift", "contract", "crusher"))}
+        "crew", "shift", "contract", "crusher", "face_estimate"))}
 
     def __init__(self, seed):
         self.seed = int(seed)
@@ -49,7 +49,10 @@ class DispatchV3World:
         self.shovel_rate = np.array([self.streams.rng("shovel", f, 1).uniform(.8, 1.2)
                                      for f in range(shovels)])
         self.face_zone = np.arange(shovels) % 3
-        self.face_grade = np.array([self.streams.rng("grade", f, 0).uniform(54, 65)
+        self.true_face_grade = np.array([self.streams.rng("grade", f, 0).uniform(54, 65)
+                                         for f in range(shovels)])
+        self.face_grade = np.array([np.clip(self.true_face_grade[f] +
+                                            self.streams.rng("face_estimate", f).normal(0, 1.5), 50, 69)
                                     for f in range(shovels)])
         blocks = 256
         white = np.array([self.streams.rng("grade", f, b + 10000).normal()
@@ -116,7 +119,7 @@ class DispatchV3World:
 
     def grade(self, face, parcel):
         block = (parcel // 12) % len(self.block_offsets)
-        truth = float(np.clip(self.face_grade[face] + self.block_offsets[block, face], 45, 70))
+        truth = float(np.clip(self.true_face_grade[face] + self.block_offsets[block, face], 45, 70))
         estimate = float(np.clip(truth + self.streams.rng("grade_noise", face, block).normal(0, 1), 45, 70))
         return estimate, truth
 
@@ -276,7 +279,6 @@ class DispatchV3Sim:
         shovel.parcel += 1
         truck.payload = self.world.payload[index]
         truck.estimate, truck.grade = self.world.grade(face, truck.parcel)
-        truck.estimate += self.grade_bias[face]
         self.mined += truck.payload
         self.profit -= truck.payload * 40
         truck.destination = int(policy.destination(self, index))
@@ -439,7 +441,7 @@ class NearestTruckRule:
                 if shovel.down > 0 or sim.closed(face) or preload[face] >= self.queue_cap:
                     continue
                 travel = world.nominal_route(truck, face, sim.trucks[truck].origin)
-                load = world.load_time[face] / world.shovel_rate[face]
+                load = world.load_time[face]
                 deficit = (travel + world.loaded_route[face].mean() + load + 1.75) / max(.1, load) - queue
                 choices.append((-deficit, travel, face))
             if choices:
@@ -485,7 +487,7 @@ class DispatchRule:
                 if preload[face] >= self.queue_cap:
                     continue
                 travel = world.nominal_route(truck, face, sim.trucks[truck].origin)
-                load = world.load_time[face] / world.shovel_rate[face]
+                load = world.load_time[face]
                 cycle = travel + world.loaded_route[face].mean() + load + 1.75
                 deficit = cycle / max(.1, load) - queue
                 grade = world.face_grade[face] + (sim.grade_bias[face] if self.use_feedback else 0)
@@ -514,7 +516,8 @@ class DispatchRule:
         _, plant = min(options)
         yard = sim.yard(plant)
         band = yard["band"]
-        off = max(0.0, band[0] - t.estimate, t.estimate - band[1])
+        estimate = t.estimate + (sim.grade_bias[t.face] if self.use_feedback else 0)
+        off = max(0.0, band[0] - estimate, estimate - band[1])
         if off > 0 and yard["rom"] + yard["rom_committed"] + t.payload <= yard["rom_capacity"]:
             if yard["buffer"] + yard["direct_committed"] >= self.rom_threshold * yard["capacity"]:
                 return plant + 2
