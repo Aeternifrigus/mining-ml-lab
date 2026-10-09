@@ -1,7 +1,7 @@
 import numpy as np
 
 from minerl.dispatch_v3 import (DispatchV3Sim, DispatchV3World, NearestTruckRule, SIZES,
-                                IdlePolicy, Streams, DispatchRule)
+                                IdlePolicy, Streams, DispatchRule, CyclicDispatchRule)
 
 
 def test_v3_random_inputs_are_keyed_by_physical_source():
@@ -67,3 +67,10 @@ def test_static_rule_does_not_read_hidden_grade_or_productivity():
     b.shovel_rate *= 2
     rule = DispatchRule()
     assert rule.assignments(sim_a) == rule.assignments(sim_b)
+
+
+def test_cyclic_rule_returns_feasible_shovel_assignments():
+    sim = DispatchV3Sim(DispatchV3World(10030, 4))
+    assignments = CyclicDispatchRule().assignments(sim)
+    assert len({truck for truck, _ in assignments}) == len(assignments)
+    assert all(0 <= face < sim.world.shovels for _, face in assignments)

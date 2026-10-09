@@ -18,7 +18,8 @@ METRICS = (
     "truck_calendar_utilisation", "shovel_calendar_utilisation",
     "mean_shovel_queue", "dump_queue", "crusher_starvation_share", "tonnes_per_hour",
     "plant_capacity_tph", "rated_fraction", "rom_deposited", "rom_terminal",
-    "rom_rehandle_cost", "truck_failures", "shovel_failures", "long_outage",
+    "rom_rehandle_cost", "mean_dispatch_seconds", "max_dispatch_seconds", "dispatch_timeout_rate",
+    "truck_failures", "shovel_failures", "long_outage",
     "long_outage_observed", "repair_censored", "profit",
 )
 
@@ -92,7 +93,8 @@ def report(summary, rows):
                 "truck_calendar_utilisation", "shovel_utilisation", "shovel_calendar_utilisation",
                 "mean_shovel_queue", "dump_queue",
                 "crusher_starvation_share", "tonnes_per_hour", "plant_capacity_tph",
-                "rated_fraction", "profit", "long_outage", "long_outage_observed")
+                "rated_fraction", "profit", "mean_dispatch_seconds", "max_dispatch_seconds",
+                "dispatch_timeout_rate", "long_outage", "long_outage_observed")
     lookup = {(r["shovels"], r["metric"]): r for r in summary}
     lines = ["# Dispatch V3.2 plausibility with availability-adjusted utilization", "",
              "World `dispatch_v3_2`, one-minute event resolution with five-minute decisions and corrected ",

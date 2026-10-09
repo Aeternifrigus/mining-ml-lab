@@ -1,6 +1,7 @@
 """Independent multi-pit, multi-destination dispatch simulator for Dispatch V3."""
 from dataclasses import dataclass
 import math
+import time
 
 import numpy as np
 from .dispatch import grade_cholesky
@@ -188,6 +189,9 @@ class DispatchV3Sim:
         self.cycles = 0
         self.cycle_minutes = 0.0
         self.failure_events = []
+        self.dispatch_seconds = 0.0
+        self.dispatch_decisions = 0
+        self.dispatch_timeouts = 0
 
     def closed(self, face):
         t = self.minute
@@ -386,7 +390,15 @@ class DispatchV3Sim:
                         self.rom_cost += amount * 2.5
                         self.profit -= amount * 2.5
             if step % int(ACTION_INTERVAL / STEP) == 0:
+                started = time.perf_counter()
                 assignments = policy.assignments(self)
+                elapsed = time.perf_counter() - started
+                self.dispatch_seconds += elapsed
+                self.dispatch_decisions += 1
+                self.max_dispatch_seconds_seen = max(
+                    getattr(self, "max_dispatch_seconds_seen", 0.0), elapsed)
+                if getattr(policy, "last_timeout", False) or elapsed > 1.0:
+                    self.dispatch_timeouts += 1
                 for index, face in assignments:
                     if self.trucks[index].phase == "idle":
                         self.assign(index, face)
@@ -413,6 +425,9 @@ class DispatchV3Sim:
                     rom_rehandle_cost=float(self.rom_cost),
                     truck_failures=sum(kind == 0 for kind, *_ in self.failure_events),
                     shovel_failures=sum(kind == 1 for kind, *_ in self.failure_events),
+                    mean_dispatch_seconds=float(self.dispatch_seconds / max(1, self.dispatch_decisions)),
+                    max_dispatch_seconds=float(getattr(self, "max_dispatch_seconds_seen", 0.0)),
+                    dispatch_timeout_rate=float(self.dispatch_timeouts / max(1, self.dispatch_decisions)),
                     long_outage=any(duration > 360 for _, _, _, duration in self.failure_events),
                     long_outage_observed=any(min(HOURS * 60 - start, duration) > 360
                                              for _, _, start, duration in self.failure_events),
@@ -538,6 +553,13 @@ class AdaptiveDispatchRule(DispatchRule):
 class RollingAssignmentRule(DispatchRule):
     def assignments(self, sim):
         from scipy.optimize import linear_sum_assignment
+        started = time.perf_counter()
+        self.last_timeout = False
+        incumbent = NearestTruckRule(queue_cap=self.queue_cap, reserve=self.reserve,
+                                     rom_threshold=self.rom_threshold).assignments(sim)
+        if time.perf_counter() - started > .9:
+            self.last_timeout = True
+            return incumbent
         idle = [i for i, t in enumerate(sim.trucks) if t.phase == "idle" and t.down <= 0]
         open_faces = [f for f, s in enumerate(sim.shovels) if s.down <= 0 and not sim.closed(f)]
         if not idle or not open_faces:
@@ -550,7 +572,49 @@ class RollingAssignmentRule(DispatchRule):
                     travel = sim.world.nominal_route(truck, face, sim.trucks[truck].origin)
                     costs[row, col] = self.distance_weight * travel - self.need_weight / (1 + q) + self.queue_weight * q
         rows, cols = linear_sum_assignment(costs)
+        if time.perf_counter() - started > 1.0:
+            self.last_timeout = True
+            return incumbent
         return [(idle[r], open_faces[c]) for r, c in zip(rows, cols) if costs[r, c] < 1e5]
+
+
+@dataclass
+class CyclicDispatchRule:
+    queue_cap: int = 3
+    reserve: float = .75
+    cursor: int = 0
+
+    def assignments(self, sim):
+        decisions = []
+        queued = [sum(t.face == face and t.phase in ("to_face", "queue_load")
+                      for t in sim.trucks) for face in range(sim.world.shovels)]
+        for truck, state in enumerate(sim.trucks):
+            if state.phase != "idle" or state.down > 0:
+                continue
+            for offset in range(sim.world.shovels):
+                face = (self.cursor + offset) % sim.world.shovels
+                if queued[face] < self.queue_cap and sim.shovels[face].down <= 0 and not sim.closed(face):
+                    decisions.append((truck, face))
+                    queued[face] += 1
+                    self.cursor = (face + 1) % sim.world.shovels
+                    break
+        return decisions
+
+    def destination(self, sim, index):
+        truck = sim.trucks[index]
+        plants = sorted(range(2), key=lambda p: sim.world.loaded_route[truck.face, p])
+        for plant in plants:
+            yard = sim.yard(plant)
+            if yard["buffer"] + yard["direct_committed"] + truck.payload <= yard["capacity"]:
+                return plant
+        for plant in plants:
+            yard = sim.yard(plant)
+            if yard["rom"] + yard["rom_committed"] + truck.payload <= yard["rom_capacity"]:
+                return plant + 2
+        return plants[0]
+
+    def reclaim(self, sim, plant):
+        return sim.buffer[plant] < .5 * sim.world.plant_rate[plant] * 60
 
 
 class IdlePolicy:
