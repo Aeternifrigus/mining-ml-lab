@@ -1,6 +1,6 @@
 """Run the preregistered, resumable V3.2 CMA-ES opponent searches."""
 import argparse
-import base64
+from concurrent.futures import ProcessPoolExecutor, as_completed
 import json
 import os
 from pathlib import Path
@@ -222,9 +222,17 @@ def main():
     parser.add_argument("--policies", nargs="+", choices=POLICIES, default=list(POLICIES))
     args = parser.parse_args()
     for size in args.sizes:
-        for name in args.policies:
+        if len(args.policies) == 1:
+            name = args.policies[0]
             selected = tune_one(size, name)
             print(f"Selected {WORLD} size={size} policy={name}: {selected['mean_profit']:,.0f}", flush=True)
+            continue
+        with ProcessPoolExecutor(max_workers=min(4, len(args.policies))) as pool:
+            futures = {pool.submit(tune_one, size, name): name for name in args.policies}
+            for future in as_completed(futures):
+                name = futures[future]
+                selected = future.result()
+                print(f"Selected {WORLD} size={size} policy={name}: {selected['mean_profit']:,.0f}", flush=True)
 
 
 if __name__ == "__main__":
