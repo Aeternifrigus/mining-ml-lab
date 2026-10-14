@@ -1,0 +1,101 @@
+{
+  "world": "dispatch_v3_2",
+  "size": 8,
+  "policy": "weighted",
+  "best": {
+    "generation": 71,
+    "candidate": 6,
+    "theta": [
+      0.999427570573522,
+      0.21528428227719484,
+      0.3645715775458611,
+      0.5910267207726059,
+      0.5283208967874036,
+      0.5256135963298078,
+      0.9295287282143989
+    ],
+    "parameters": {
+      "queue_cap": 5,
+      "reserve": 0.46528428227719487,
+      "distance_weight": 0.7291431550917222,
+      "need_weight": 1.1820534415452117,
+      "queue_weight": 1.0566417935748071,
+      "grade_weight": 1.0512271926596155,
+      "rom_threshold": 0.9295287282143989
+    },
+    "mean_profit": 24558540.91492351,
+    "seeds": [
+      {
+        "seed": 5020,
+        "profit": 30183862.027078476,
+        "tonnes_per_hour": 18794.734051094674,
+        "dispatch_timeout_rate": 0.0,
+        "runtime_seconds": 1.2756983749568462
+      },
+      {
+        "seed": 5067,
+        "profit": 31485463.141029403,
+        "tonnes_per_hour": 21275.610485077887,
+        "dispatch_timeout_rate": 0.0,
+        "runtime_seconds": 1.4550594156607985
+      },
+      {
+        "seed": 5056,
+        "profit": 20277643.93649697,
+        "tonnes_per_hour": 17967.78024083794,
+        "dispatch_timeout_rate": 0.0,
+        "runtime_seconds": 1.171476417221129
+      },
+      {
+        "seed": 5085,
+        "profit": 24908702.668432634,
+        "tonnes_per_hour": 18997.192517628577,
+        "dispatch_timeout_rate": 0.0,
+        "runtime_seconds": 1.2019037920981646
+      },
+      {
+        "seed": 5087,
+        "profit": 21964230.54755801,
+        "tonnes_per_hour": 15879.635680355299,
+        "dispatch_timeout_rate": 0.0,
+        "runtime_seconds": 1.134345124475658
+      },
+      {
+        "seed": 5017,
+        "profit": 21166403.624418154,
+        "tonnes_per_hour": 18881.053495470245,
+        "dispatch_timeout_rate": 0.0,
+        "runtime_seconds": 1.2316317493095994
+      },
+      {
+        "seed": 5060,
+        "profit": 20874130.761774056,
+        "tonnes_per_hour": 16873.500898645714,
+        "dispatch_timeout_rate": 0.0,
+        "runtime_seconds": 1.0928029175847769
+      },
+      {
+        "seed": 5043,
+        "profit": 15851409.367797574,
+        "tonnes_per_hour": 16981.130248039102,
+        "dispatch_timeout_rate": 0.0,
+        "runtime_seconds": 1.150783209130168
+      },
+      {
+        "seed": 5019,
+        "profit": 31355974.092942536,
+        "tonnes_per_hour": 19772.75782601504,
+        "dispatch_timeout_rate": 0.0,
+        "runtime_seconds": 1.2349925823509693
+      },
+      {
+        "seed": 5080,
+        "profit": 27517588.981707305,
+        "tonnes_per_hour": 18651.172508141844,
+        "dispatch_timeout_rate": 0.0,
+        "runtime_seconds": 1.202281290665269
+      }
+    ]
+  },
+  "configuration_id": "bb159e14bc9900c36375cfde47fe7b42810d552cb886f7c1a051c962bd494faa"
+}
