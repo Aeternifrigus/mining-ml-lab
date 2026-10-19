@@ -50,6 +50,10 @@ def main():
         "# ROM control confirmation", "",
         f"**Primary gate {'PASS' if data['gate'] else 'FAIL'}.** 40 fresh seeds at each of "
         "4, 6 and 8 shovels in each condition. Each pooled comparison includes 120 paired outcomes.", "",
+        "Dispatch V3.2 previously failed its adaptive-versus-static opportunity condition at "
+        "4, 6 and 8 shovels. Dispatch V1, V2 ROM, V3 and V3.1 reached only plausibility. "
+        "The exploratory six-shovel ROM pilot passed its own gate. "
+        "[Protocol history](../../PREREGISTRATION_ROM_CONFIRM.md)", "",
         "## Public-information replay", "",
         "| Condition | Pilot reference | Mean lift | Below 3% | Exact planner profit parity |",
         "|---|---|---:|---|---|",

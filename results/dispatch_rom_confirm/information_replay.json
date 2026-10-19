@@ -1,0 +1,30 @@
+[
+  {
+    "stress": false,
+    "reference": "weighted",
+    "lift": 0.07531929528445365,
+    "under_3pct": false,
+    "exact_parity": true
+  },
+  {
+    "stress": false,
+    "reference": "inventory",
+    "lift": 0.07349412306490462,
+    "under_3pct": false,
+    "exact_parity": true
+  },
+  {
+    "stress": true,
+    "reference": "weighted",
+    "lift": 0.05227402855945063,
+    "under_3pct": false,
+    "exact_parity": true
+  },
+  {
+    "stress": true,
+    "reference": "inventory",
+    "lift": 0.06077570219661164,
+    "under_3pct": false,
+    "exact_parity": true
+  }
+]
