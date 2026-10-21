@@ -103,6 +103,9 @@ def main():
                 losses.append(f"| {label(stress)} | {name} | {r['seed']} | {r['planner']:,.0f} | "
                               f"{r['reference']:,.0f} | {r['delta']:+,.0f} |")
     lines += ["", "Mean profit components versus weighted, signed by contribution.", "", *economics, "",
+              "Both planners processed more tonnes in both conditions. Additional blend penalties, "
+              "followed by additional mining costs, outweighed the value of the extra tonnes. "
+              "Roughly 15% of candidate direct-lane nominal ETAs reached or exceeded the selected horizon.", "",
               "The old forecast clipped overflow commitments, could admit arrivals outside a partial "
               "terminal bucket, and projected a different reserve from actual weighted reclaim. "
               "Loads beyond the horizon had zero projected processing value. The cost accounting "

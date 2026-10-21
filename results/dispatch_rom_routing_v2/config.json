@@ -1,0 +1,43 @@
+{
+  "weighted": {
+    "4": {
+      "queue_cap": 5,
+      "reserve": 0.2701454746531192,
+      "distance_weight": 1.0630452198027638,
+      "need_weight": 1.990162836832209,
+      "queue_weight": 0.5941585730187573,
+      "grade_weight": 1.1168822464236656,
+      "rom_threshold": 0.9896210506365749
+    },
+    "6": {
+      "queue_cap": 5,
+      "reserve": 0.32864784287156673,
+      "distance_weight": 1.736461025465425,
+      "need_weight": 1.9395029858687747,
+      "queue_weight": 0.6025417774365721,
+      "grade_weight": 0.5002323763521802,
+      "rom_threshold": 0.8169331869079465
+    },
+    "8": {
+      "queue_cap": 5,
+      "reserve": 0.46528428227719487,
+      "distance_weight": 0.7291431550917222,
+      "need_weight": 1.1820534415452117,
+      "queue_weight": 1.0566417935748071,
+      "grade_weight": 1.0512271926596155,
+      "rom_threshold": 0.9295287282143989
+    }
+  },
+  "files": {
+    "PREREGISTRATION_ROM_ROUTING_V2.md": "5da171d2693fc6828a6174575706a56c5c5f65048fcbf90fb20fa48bcc95c3bb",
+    "scripts/dispatch_rom_routing_v2.py": "a4e0fae99b02eef410fcdf2b2518353877816e05026dab331a2da71fa575a627",
+    "src/minerl/dispatch_rom_routing_v2.py": "76ed7614c1e1e1ba383ec13e346d9b67a42d681bec95e577c200b6d93bba7b2a",
+    "src/minerl/dispatch_rom_confirm.py": "d4af5775df08bf8eda8dcc43b01ef674acee5a74adab61c1cfd1e42fdcd660a3",
+    "src/minerl/dispatch_rom_control.py": "8d594ad325f7357a28bdabc2ed6605c45aae403f275955a676b1c730d692048e",
+    "src/minerl/dispatch_v3.py": "56d5bc46a29fc6d9512798732ae22c22b67775290417a3951a5aaee29a7e66d7",
+    "scripts/dispatch_rom_confirm.py": "803d021066828191a6a80794eeffeee320963424dd72298fd29c6ea5379c17ab",
+    "scripts/tune_dispatch_v3.py": "ee4fcebaefc5fe48d0754561b504fe7ffe30db677337b0d81d45f26ad1d4eae8",
+    "results/dispatch_rom_confirm/confirmation.json": "b327b2f1eaa3352c547fe7cf38324f19c6a1b972e54d301e7a640b594c10392d",
+    "results/dispatch_rom_confirm/selected.json": "6035c355b6dfde5adb6e5a71767b02742d3fdfd684b9a81ff83acdbe81891ad3"
+  }
+}
