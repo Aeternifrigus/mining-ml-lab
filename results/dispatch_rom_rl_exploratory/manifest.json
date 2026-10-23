@@ -1,0 +1,133 @@
+{
+  "config": {
+    "params": {
+      "4": {
+        "queue_cap": 5,
+        "reserve": 0.2701454746531192,
+        "distance_weight": 1.0630452198027638,
+        "need_weight": 1.990162836832209,
+        "queue_weight": 0.5941585730187573,
+        "grade_weight": 1.1168822464236656,
+        "rom_threshold": 0.9896210506365749
+      },
+      "6": {
+        "queue_cap": 5,
+        "reserve": 0.32864784287156673,
+        "distance_weight": 1.736461025465425,
+        "need_weight": 1.9395029858687747,
+        "queue_weight": 0.6025417774365721,
+        "grade_weight": 0.5002323763521802,
+        "rom_threshold": 0.8169331869079465
+      }
+    },
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "files": {
+      "PREREGISTRATION_ROM_RL_EXPLORATORY.md": "ce58eae8d9d8f4fc6a3e9140c3d7996c8a1fbd8500d64b511b1d68ea495e98f1",
+      "scripts/dispatch_rom_rl_exploratory.py": "56c53a5d8e9f491f0ba212701d25aff4fc0af59d172aab152c435827487b4527",
+      "src/minerl/dispatch_v3.py": "56d5bc46a29fc6d9512798732ae22c22b67775290417a3951a5aaee29a7e66d7",
+      "src/minerl/dispatch_rom_confirm.py": "d4af5775df08bf8eda8dcc43b01ef674acee5a74adab61c1cfd1e42fdcd660a3",
+      "src/minerl/dispatch_rom_control.py": "8d594ad325f7357a28bdabc2ed6605c45aae403f275955a676b1c730d692048e",
+      "src/minerl/dispatch_rom_routing_v2.py": "76ed7614c1e1e1ba383ec13e346d9b67a42d681bec95e577c200b6d93bba7b2a",
+      "scripts/dispatch_rom_routing_v2.py": "a4e0fae99b02eef410fcdf2b2518353877816e05026dab331a2da71fa575a627",
+      "scripts/dispatch_rom_confirm.py": "803d021066828191a6a80794eeffeee320963424dd72298fd29c6ea5379c17ab",
+      "scripts/tune_dispatch_v3.py": "ee4fcebaefc5fe48d0754561b504fe7ffe30db677337b0d81d45f26ad1d4eae8",
+      "scripts/evaluate_dispatch_v3_validation.py": "c7610fffda192bd209286427dd758b09aaa1930a750fd71565785231718cf6d4",
+      "results/dispatch_rom_routing_v2/selected.json": "9300c8c8da225961beeeb56947d568e5b955ef37177841a24e4aa4ad3e6b3d03"
+    }
+  },
+  "selected": {
+    "4": {
+      "best": "rule",
+      "setting": [
+        30,
+        5
+      ],
+      "scores": [
+        10216112.700860377,
+        11084121.91687001,
+        11436351.812139599,
+        11578104.771958519,
+        11343190.1229913
+      ]
+    },
+    "6": {
+      "best": "rule",
+      "setting": [
+        30,
+        5
+      ],
+      "scores": [
+        16131907.604739795,
+        17212490.843755636,
+        17091705.30240229,
+        17554879.415706348,
+        17253615.95372432
+      ]
+    }
+  },
+  "policies": [
+    {
+      "size": 4,
+      "seed": 0,
+      "steps": 1034104,
+      "selected_update": 0,
+      "validation_profit": 12714425.33171974,
+      "path": "size4_seed0_selected.pt",
+      "sha256": "0b31d8dc989ffb343fd9ca8c4a071a94ebc9cc6d3bca11caf28c1a169ccdb395"
+    },
+    {
+      "size": 4,
+      "seed": 1,
+      "steps": 1007654,
+      "selected_update": 0,
+      "validation_profit": 12714425.33171974,
+      "path": "size4_seed1_selected.pt",
+      "sha256": "7c7cc0fa6cbd11bf2ad3554def53ce5d71286166aab523e5cdf00a81ca5355be"
+    },
+    {
+      "size": 4,
+      "seed": 2,
+      "steps": 1010182,
+      "selected_update": 0,
+      "validation_profit": 12714425.33171974,
+      "path": "size4_seed2_selected.pt",
+      "sha256": "1f84f132a4023680b5c452b766652619c86bd9a04818190f48750e0e92d6da4c"
+    },
+    {
+      "size": 6,
+      "seed": 0,
+      "steps": 1015044,
+      "selected_update": 0,
+      "validation_profit": 19155586.977540307,
+      "path": "size6_seed0_selected.pt",
+      "sha256": "06566ffad3ba1967beb78b424d26d48a0559a12c7cf1177b050f7f64f625ecfb"
+    },
+    {
+      "size": 6,
+      "seed": 1,
+      "steps": 1009326,
+      "selected_update": 0,
+      "validation_profit": 19155586.977540307,
+      "path": "size6_seed1_selected.pt",
+      "sha256": "93f0ea667e04a3cfcc8b2d5ab5f10893a056ca68ceb9aef085e97f9557cc685f"
+    },
+    {
+      "size": 6,
+      "seed": 2,
+      "steps": 1015130,
+      "selected_update": 0,
+      "validation_profit": 19155586.977540307,
+      "path": "size6_seed2_selected.pt",
+      "sha256": "81c8d0cc24947fdb8ab4c5cd30d342a982c63cb0f131c191b4db3bf65350af53"
+    }
+  ],
+  "horizons": {
+    "4": [
+      40
+    ],
+    "6": [
+      40
+    ]
+  }
+}

@@ -25,8 +25,8 @@ def main():
         "# Post-closure exploratory ROM routing PPO", "",
         "The Dispatch planner gate failed in d0f8301 and Dispatch was closed. "
         "This exploratory attempt used normal conditions only at four and six shovels. "
-        "All six PPO seeds started at the weighted rule with zero deterministic residual. "
-        "Neither imitation nor previous final results entered policy selection.", "",
+        "All six PPO runs started at the weighted rule with zero deterministic residual and learned from "
+        "simulator returns. Checkpoint selection used fresh validation mines only.", "",
         "## Frozen selection", "",
         "| Shovels | Training seed | Routing steps | Selected update | Validation mean profit | Best rule |",
         "|---:|---:|---:|---:|---:|---|",
