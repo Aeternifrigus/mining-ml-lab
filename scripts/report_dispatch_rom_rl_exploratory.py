@@ -18,6 +18,11 @@ def interval(stats, key):
     return f"{stats[key]:+.2%} [{low:+.2%}, {high:+.2%}]"
 
 
+def currency_interval(stats, key):
+    low, high = stats[key + "_ci"]
+    return f"{stats[key]:+,.0f} [{low:+,.0f}, {high:+,.0f}]"
+
+
 def main():
     result = read("final")
     frozen = read("manifest")
@@ -37,6 +42,9 @@ def main():
         baseline = pick["best"] + (f" {pick['setting']}" if pick["setting"] else "")
         lines.append(f"| {size} | {row['seed']} | {row['steps']:,} | {row['selected_update']} | "
                      f"{row['validation_profit']:,.0f} | {baseline} |")
+    if all(row["selected_update"] == 0 for row in frozen["policies"]):
+        lines += ["", "Validation selected update zero in all six runs. The frozen PPO policies "
+                  "therefore use the original weighted routing decisions."]
     lines += ["", "## Final gate", "",
               "Each cell uses the same 60 final mines at its size. Percentages are paired per-mine "
               "profit lifts versus the best rule selected on tuning. Brackets show 95% bootstrap intervals.", "",
@@ -63,6 +71,13 @@ def main():
         winners = result["winners"][size]
         lines += ["", f"**{size} shovels {'PASS' if success else 'FAIL'}.** "
                   f"Passing training seeds: {winners}."]
+    lines += ["", "### Raw paired profit differences against the tuned rule", "",
+              "The currency results include all final mines, including any nonpositive reference outcomes.", "",
+              "| Shovels | Training seed | Mean difference (95% CI) | Median difference (95% CI) |",
+              "|---:|---:|---:|---:|"]
+    for cell in result["cells"]:
+        average, middle = (currency_interval(cell["currency"], key) for key in ("mean", "median"))
+        lines.append(f"| {cell['size']} | {cell['seed']} | {average} | {middle} |")
     lines += ["", "## Final profit and routing latency", "",
               "Decision timings include feature extraction and public state copying. "
               "Times are weighted by calls and reflect concurrent episode execution.", "",
