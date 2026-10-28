@@ -60,6 +60,15 @@ def report():
         ref = baseline["name"] + (f" {baseline['setting']}" if baseline["setting"] else "")
         lines.append(f"| {size} | {p['seed']} | {ref} | {c['update']} | {c['gain']:+,.0f} | "
                      f"{c['se']:,.0f} | {'Tuned rule' if c['fallback'] else 'Learned checkpoint'} |")
+    reference = {r["seed"]: r["profit"] for r in read("validation_rule")["rows"]}
+    lines += ["", "Paired currency mean versus the tuned rule at each scheduled checkpoint.", "",
+              "| Shovels | Seed | Imitation | Update 100 | Update 200 | Update 300 |",
+              "|---:|---:|---:|---:|---:|---:|"]
+    for seed, size in product(SEEDS, (4, 6)):
+        log = read(f"seed{seed}_log")
+        means = [mean(r["profit"] - reference[r["seed"]] for r in log["validation"][str(update)]
+                      if r["shovels"] == size) for update in (0, 100, 200, 300)]
+        lines.append(f"| {size} | {seed} | " + " | ".join(f"{value:+,.0f}" for value in means) + " |")
     lines += ["", "## Final tiers", "",
               "Each cell uses the same 100 final mines across all policies. The relative metric "
               "divides each paired difference by the absolute rule profit. Brackets give paired 95% intervals.", "",
@@ -91,6 +100,10 @@ def report():
               "Loss rate | Worst profit | Tonnes/h | Routing µs |",
               "|---:|---|---|---:|---:|---:|---:|---:|---:|---:|"]
     business = []
+    worst_realized = [
+        "| Size | Condition | Policy | Five worst mines, seed and realized profit |",
+        "|---:|---|---|---|",
+    ]
     for size, stress in CELLS:
         def group(name):
             return [r for r in result["rows"] if r["shovels"] == size
@@ -111,7 +124,11 @@ def report():
                                  measured_profit_per_50h_delta=delta_profit,
                                  illustrative_tonnes_per_year_delta=delta_tonnes * hours,
                                  illustrative_currency_per_year_delta=delta_profit / 50 * hours * factor))
-    lines += ["", "## Worst five paired differences per cell", "",
+            tail = sorted(rows, key=lambda r: (r["profit"], r["seed"]))[:5]
+            mines = " · ".join(f"{r['seed']} ({r['profit']:,.0f})" for r in tail)
+            worst_realized.append(f"| {size} | {condition(stress)} | {name} | {mines} |")
+    lines += ["", "## Worst five realized profits per policy and cell", "", *worst_realized, "",
+              "## Worst five paired differences per cell", "",
               "| Size | Condition | Seed | Mine | Deployed profit | Tuned rule profit | Difference |",
               "|---:|---|---:|---:|---:|---:|---:|"]
     for row in result["records"]:
@@ -120,7 +137,7 @@ def report():
                          f"{pair['planner']:,.0f} | {pair['reference']:,.0f} | {pair['delta']:+,.0f} |")
     lines += [
         "", "## Illustrative annual business values", "",
-        f"These are synthetic illustrations rather than real mine estimates. The example uses {hours:,.0f} "
+        f"These synthetic illustrations use {hours:,.0f} "
         f"operating hours/year and {factor:g} illustrative currency units per simulator currency unit. "
         "Edit the JSON assumptions and rerun the report generator to recalculate the table. "
         "[Editable assumptions](business_assumptions.json) · [Business data CSV](business_value.csv)", "",

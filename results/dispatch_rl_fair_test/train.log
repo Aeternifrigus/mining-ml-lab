@@ -1,0 +1,114 @@
+validation 1 4 0 -504464 226285
+validation 1 6 0 -804127 281964
+validation 0 4 0 -791737 236905
+validation 0 6 0 -627812 366536
+validation 2 4 0 -545580 234978
+validation 2 6 0 -956064 414469
+trained 1 10
+trained 0 10
+trained 2 10
+trained 1 20
+trained 0 20
+trained 2 20
+trained 1 30
+trained 2 30
+trained 0 30
+trained 1 40
+trained 2 40
+trained 0 40
+trained 1 50
+trained 0 50
+trained 2 50
+trained 1 60
+trained 0 60
+trained 2 60
+trained 1 70
+trained 0 70
+trained 2 70
+trained 1 80
+trained 0 80
+trained 2 80
+trained 1 90
+trained 0 90
+trained 2 90
+validation 1 4 100 57193 95025
+validation 1 6 100 241236 187812
+trained 1 100
+validation 0 4 100 14950 107908
+validation 0 6 100 167685 163769
+trained 0 100
+validation 2 4 100 -267 96629
+validation 2 6 100 161793 172088
+trained 2 100
+trained 1 110
+trained 0 110
+trained 2 110
+trained 1 120
+trained 0 120
+trained 2 120
+trained 1 130
+trained 0 130
+trained 2 130
+trained 1 140
+trained 0 140
+trained 2 140
+trained 1 150
+trained 0 150
+trained 2 150
+trained 1 160
+trained 0 160
+trained 2 160
+trained 1 170
+trained 0 170
+trained 2 170
+trained 1 180
+trained 0 180
+trained 2 180
+trained 1 190
+trained 0 190
+trained 2 190
+validation 0 4 200 -3234576 346916
+validation 0 6 200 -6329325 532847
+trained 0 200
+trained 0 210
+trained 0 220
+trained 0 230
+trained 0 240
+trained 0 250
+trained 0 260
+trained 0 270
+validation 1 4 200 28736 91016
+validation 1 6 200 123805 181390
+trained 1 200
+validation 2 4 200 -13781 90487
+validation 2 6 200 90308 209426
+trained 2 200
+trained 0 280
+trained 1 210
+trained 2 210
+trained 0 290
+trained 1 220
+trained 2 220
+trained 1 230
+trained 2 230
+trained 1 240
+trained 2 240
+trained 1 250
+trained 2 250
+trained 1 260
+trained 2 260
+trained 1 270
+trained 2 270
+trained 1 280
+trained 2 280
+trained 1 290
+trained 2 290
+validation 0 4 300 81109 96874
+validation 0 6 300 292145 193363
+trained 0 300
+validation 1 4 300 705 145132
+validation 1 6 300 -632834 285550
+trained 1 300
+validation 2 4 300 156581 152153
+validation 2 6 300 -881757 281107
+trained 2 300
