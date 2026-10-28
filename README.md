@@ -7,6 +7,37 @@ yardstick.
 
 Author: Aeternifrigus. Plain-language background documents are in [`docs/`](docs).
 
+## RL case studies
+
+The historical [RL Hero claim](RL_HERO_RESULTS.md) is withdrawn. The newer comparisons below distinguish exploratory findings, opportunity gates and held-out RL results. [Phase 5 chronology](PREREGISTRATION_RL_FAIR_TEST.md)
+
+| World or attempt | Opponent | Gate or comparison | Result | Lesson |
+|---|---|---|---|---|
+| Stockpile V1 | Blend-aware rule | Held-out profit | Small low-uncertainty PPO gain and ties at higher uncertainty | The comparison used a rule designed after early results. |
+| Stockpile V2 | Tuned rule | Preregistered PPO criteria | Failed all criteria | Hidden hardness and nonlinear processing were insufficient for PPO to beat the tuned rule. |
+| Stockpile V3 | Per-parameter rules | Parameter information opportunity | Failed, −0.2% | Knowing the hidden parameters yielded little value in that setting. |
+| Stockpile V4 | Tuned drilling and no-drilling rules | Information gates and final RL criteria | Opportunity gates passed, final criteria failed | Information was valuable, and the drilling rule was weak at low uncertainty. |
+| Stockpile V5 | Frozen rules | Validation of learned grade correction | Selected zero correction | Better prediction error did not yield higher simulated profit. |
+| Stockpile V5b | Corrected Bayesian rule | Held-out PPO uplift | Intervals included zero | Correcting the baseline recovered most of the available gain. |
+| Multi-spec Moderate 3 original comparison | Untuned stockpile rule | Exploratory curriculum claim | RL Hero claim withdrawn | A weak reference inflated apparent headroom. |
+| Moderate 3 checkpoint audit | Retuned rule, constant draw, idle | Paired profit | +0.361M versus retuned rule, failed constant-draw and idle checks | Multiple credible references changed the result. |
+| Moderate 3 bounded costs | Transferred tuned rule versus idle | Loss size and per-mine idle | Loss size passed, idle gate failed | Bounding penalties still left negative mines. |
+| Moderate 3 tail calibration | Tuned rule and constant draw | Validation and final RL | Validation passed, 0 of 3 final seeds passed | Small oracle gains offered little material margin. |
+| Drift V1 oracle | Static rule | Relative mean and median | Failed, −33.45% and −33.54% | The oracle policy underperformed the baseline. |
+| Drift V1 regime-informed amendment | Static rule | Relative mean and median | Failed, +2.65% and +1.85% | Extra regime information yielded limited profit. |
+| Drift V1 Route 1 | Adaptive rule | Paired 5% opportunity | Failed, +2.84% mean and +1.97% median | Positive intervals alone left the gain below threshold. |
+| Drift V2 Route 2 | Adaptive rule | Planner opportunity | Failed, +2.96% mean and +1.53% median | A longer-horizon planner yielded modest gains. |
+| Dispatch V1 | Nearest-truck heuristic | Simulator plausibility | Receiving bottleneck identified | One dump slot throttled the crusher. |
+| Dispatch V2 ROM | Nearest-truck heuristic | Simulator plausibility | Plausibility only | Extra receiving positions and ROM changed the simulated bottleneck. |
+| Dispatch V3 | Nearest-truck heuristic | Simulator plausibility | Service-step defect identified | A five-minute integration step distorted dump service. |
+| Dispatch V3.1 | Nearest-truck heuristic | Corrected plausibility | Plausibility only | One-minute events supported separate availability diagnostics. |
+| Dispatch V3.2 | Tuned weighted rule | Adaptive opportunity | Failed at all sizes | The observed adaptive gains did not justify old-protocol PPO. |
+| Dispatch ROM pilot | Weighted and inventory rules | Six-shovel exploratory opportunity | Passed | The pilot isolated a tractable routing and reclaim question. |
+| Dispatch ROM confirmation | Tuning-selected weighted rule | Public planner mean and median | Normal passed, slowdown failed | Public replay matched exactly. Routing explained most of the pilot lift. |
+| Dispatch routing V2 | Tuned forecast or weighted rule | Two conditions per size | Every size failed | Stronger forecast rules and slowdown tests narrowed apparent gains. |
+| Dispatch exploratory PPO | Best tuned forecast rule | Final relative mean and median | 0 of 3 at each size, with update zero selected throughout | A million routing actions yielded only 19 to 29 updates. |
+| [Dispatch Phase 5 fair test](results/dispatch_rl_fair_test/report.md) | Tuned forecast rule and public planner | Final Tier A profit and Tier B lift/latency | Both tiers failed at both sizes | After 300 updates, two six-shovel policies gained on mean in both conditions. Their median gains and decision times fell short of the gates. |
+
 ## What the results say (read this first)
 
 * **The PPO agent ties a good hand-built rule; it does not beat it.** Over 100 unseen scenarios per
