@@ -152,7 +152,7 @@ def report():
                      f"{row['illustrative_tonnes_per_year_delta']:+,.0f} | "
                      f"{row['illustrative_currency_per_year_delta']:+,.0f} |")
     with (OUT / "business_value.csv").open("w", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=list(business[0]))
+        writer = csv.DictWriter(stream, fieldnames=list(business[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(business)
     lines += ["", "Regenerate with `python scripts/report_dispatch_rl_fair_test.py`.", "",
