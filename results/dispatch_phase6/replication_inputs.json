@@ -1,0 +1,159 @@
+{
+  "config": {
+    "files": {
+      "PREREGISTRATION_PHASE6.md": "d191c9e4aa46964e808c18f0bde1ad0dbea83baf23714c5e45a8ad70b27319c3",
+      "scripts/dispatch_phase6.py": "027b456f804bc7a123aae79c5699fde56cff504c4b531dd2823cd00e8270b543",
+      "scripts/report_dispatch_phase6.py": "d41c0c4067b67fc839ee0a36e8e856fff2d22cc7e97b80e8a67e6b8153fce566",
+      "scripts/dispatch_rl_fair_test.py": "839bb11532bc5d2050ac1701306bccd67c333520c0c76ffa05189211862a7777",
+      "scripts/dispatch_rom_routing_v2.py": "a4e0fae99b02eef410fcdf2b2518353877816e05026dab331a2da71fa575a627",
+      "src/minerl/dispatch_v3.py": "56d5bc46a29fc6d9512798732ae22c22b67775290417a3951a5aaee29a7e66d7",
+      "src/minerl/dispatch_rom_control.py": "8d594ad325f7357a28bdabc2ed6605c45aae403f275955a676b1c730d692048e",
+      "src/minerl/dispatch_rom_confirm.py": "d4af5775df08bf8eda8dcc43b01ef674acee5a74adab61c1cfd1e42fdcd660a3",
+      "src/minerl/dispatch_rom_routing_v2.py": "76ed7614c1e1e1ba383ec13e346d9b67a42d681bec95e577c200b6d93bba7b2a",
+      "scripts/tune_dispatch_v3.py": "ee4fcebaefc5fe48d0754561b504fe7ffe30db677337b0d81d45f26ad1d4eae8",
+      "scripts/evaluate_dispatch_v3_validation.py": "c7610fffda192bd209286427dd758b09aaa1930a750fd71565785231718cf6d4",
+      "scripts/dispatch_rom_rl_exploratory.py": "56c53a5d8e9f491f0ba212701d25aff4fc0af59d172aab152c435827487b4527",
+      "scripts/dispatch_rom_confirm.py": "803d021066828191a6a80794eeffeee320963424dd72298fd29c6ea5379c17ab"
+    },
+    "numpy": "2.5.5",
+    "torch": "2.15.0"
+  },
+  "manifest": {
+    "config": {
+      "params": {
+        "4": {
+          "queue_cap": 5,
+          "reserve": 0.2701454746531192,
+          "distance_weight": 1.0630452198027638,
+          "need_weight": 1.990162836832209,
+          "queue_weight": 0.5941585730187573,
+          "grade_weight": 1.1168822464236656,
+          "rom_threshold": 0.9896210506365749
+        },
+        "6": {
+          "queue_cap": 5,
+          "reserve": 0.32864784287156673,
+          "distance_weight": 1.736461025465425,
+          "need_weight": 1.9395029858687747,
+          "queue_weight": 0.6025417774365721,
+          "grade_weight": 0.5002323763521802,
+          "rom_threshold": 0.8169331869079465
+        }
+      },
+      "files": {
+        "PREREGISTRATION_RL_FAIR_TEST.md": "29a31bbdb7b34c3718f8f09cb53b46276b573dfb9e671f7d88523079bdb1f54b",
+        "scripts/dispatch_rl_fair_test.py": "839bb11532bc5d2050ac1701306bccd67c333520c0c76ffa05189211862a7777",
+        "scripts/dispatch_rl_fair_sim.py": "6b7826f168da636c5e376e73a07bc951e4a1c73a33cdfc6e39867e2ce1a6fe09",
+        "src/minerl/dispatch_v3.py": "56d5bc46a29fc6d9512798732ae22c22b67775290417a3951a5aaee29a7e66d7",
+        "src/minerl/dispatch_rom_control.py": "8d594ad325f7357a28bdabc2ed6605c45aae403f275955a676b1c730d692048e",
+        "src/minerl/dispatch_rom_confirm.py": "d4af5775df08bf8eda8dcc43b01ef674acee5a74adab61c1cfd1e42fdcd660a3",
+        "src/minerl/dispatch_rom_routing_v2.py": "76ed7614c1e1e1ba383ec13e346d9b67a42d681bec95e577c200b6d93bba7b2a",
+        "scripts/dispatch_rom_routing_v2.py": "a4e0fae99b02eef410fcdf2b2518353877816e05026dab331a2da71fa575a627",
+        "scripts/dispatch_rom_rl_exploratory.py": "56c53a5d8e9f491f0ba212701d25aff4fc0af59d172aab152c435827487b4527",
+        "scripts/dispatch_rom_confirm.py": "803d021066828191a6a80794eeffeee320963424dd72298fd29c6ea5379c17ab",
+        "scripts/tune_dispatch_v3.py": "ee4fcebaefc5fe48d0754561b504fe7ffe30db677337b0d81d45f26ad1d4eae8"
+      },
+      "torch": "2.15.0",
+      "numpy": "2.5.5"
+    },
+    "selected": {
+      "4": {
+        "name": "rule",
+        "setting": [
+          30,
+          5
+        ],
+        "scores": [
+          8689244.851577401,
+          9711400.310400363,
+          9371888.163706277,
+          9780007.966894414,
+          9645380.798323829
+        ]
+      },
+      "6": {
+        "name": "rule",
+        "setting": [
+          30,
+          5
+        ],
+        "scores": [
+          16879497.49164519,
+          16825582.640174862,
+          16113660.226758227,
+          17415311.323369816,
+          16419738.563798573
+        ]
+      }
+    },
+    "policies": [
+      {
+        "seed": 0,
+        "sizes": {
+          "4": {
+            "update": 300,
+            "gain": 81108.5421495463,
+            "se": 96873.80245622595,
+            "fallback": true,
+            "path": "seed0_size4.pt",
+            "sha256": "318948163b9f5617bafb99a65bcceb57c55dfcba47926845c07464f43462f451"
+          },
+          "6": {
+            "update": 300,
+            "gain": 292144.5646913892,
+            "se": 193362.75142678423,
+            "fallback": false,
+            "path": "seed0_size6.pt",
+            "sha256": "20315f659ff841ac83071d4b90338346adc65dd8e6bd81f05f5a96a621a4be9a"
+          }
+        },
+        "updates": 300
+      },
+      {
+        "seed": 1,
+        "sizes": {
+          "4": {
+            "update": 100,
+            "gain": 57192.51788125007,
+            "se": 95024.88584183337,
+            "fallback": true,
+            "path": "seed1_size4.pt",
+            "sha256": "4ef1b07bd9cfdcfb4785d5559aa7ed37614b4a6421748d6d84c9cb23dac7f0b7"
+          },
+          "6": {
+            "update": 100,
+            "gain": 241236.49077448624,
+            "se": 187811.8929012248,
+            "fallback": false,
+            "path": "seed1_size6.pt",
+            "sha256": "3fd4bbc89fde6d7fe81c23b0d46501ec877ebffb62235eb7f1acdc87c2eaa3f8"
+          }
+        },
+        "updates": 300
+      },
+      {
+        "seed": 2,
+        "sizes": {
+          "4": {
+            "update": 300,
+            "gain": 156580.60836412734,
+            "se": 152152.53755862275,
+            "fallback": false,
+            "path": "seed2_size4.pt",
+            "sha256": "e790673ccb026a20bb08aadc69bbd93b6c90a58a1d8de72599a0d644f1b05c64"
+          },
+          "6": {
+            "update": 100,
+            "gain": 161792.75646059346,
+            "se": 172088.4086158894,
+            "fallback": true,
+            "path": "seed2_size6.pt",
+            "sha256": "d0db900d692ec921348504c7f4110c0c78343762144019c87fb818737e74ccbc"
+          }
+        },
+        "updates": 300
+      }
+    ]
+  },
+  "commit": "5612517"
+}
