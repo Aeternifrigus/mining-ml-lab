@@ -37,6 +37,8 @@ The historical [RL Hero claim](RL_HERO_RESULTS.md) is withdrawn. The newer compa
 | Dispatch routing V2 | Tuned forecast or weighted rule | Two conditions per size | Every size failed | Stronger forecast rules and slowdown tests narrowed apparent gains. |
 | Dispatch exploratory PPO | Best tuned forecast rule | Final relative mean and median | 0 of 3 at each size, with update zero selected throughout | A million routing actions yielded only 19 to 29 updates. |
 | [Dispatch Phase 5 fair test](results/dispatch_rl_fair_test/report.md) | Tuned forecast rule and public planner | Final Tier A profit and Tier B lift/latency | Both tiers failed at both sizes | After 300 updates, two six-shovel policies gained on mean in both conditions. Their median gains and decision times fell short of the gates. |
+| [Phase 6 six-shovel replication](results/dispatch_phase6/report.md#part-a-six-shovel-replication) | Frozen tuned forecast rule and public planner | Frozen-policy Tier A and Tier B on 200 fresh mines per condition | Both tiers failed | Mean gains remained positive. All medians fell below 2%, and learned routing took 34.6% to 37.9% of planner time. |
+| [Phase 6 eight-shovel gate](results/dispatch_phase6/report.md#part-b-eight-shovel-gate) | Tuning-selected forecast rule and weighted rule | Public planner or forecast rule above the 3% mean and median gate in both conditions | Failed. Eight-shovel RL stayed closed. | The planner lost on mean to the selected forecast rule in both conditions. |
 
 ## What the results say (read this first)
 
