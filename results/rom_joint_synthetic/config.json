@@ -1,0 +1,24 @@
+{
+  "weighted": {
+    "queue_cap": 5,
+    "reserve": 0.32864784287156673,
+    "distance_weight": 1.736461025465425,
+    "need_weight": 1.9395029858687747,
+    "queue_weight": 0.6025417774365721,
+    "grade_weight": 0.5002323763521802,
+    "rom_threshold": 0.8169331869079465
+  },
+  "numpy": "2.5.5",
+  "files": {
+    "PREREGISTRATION_ROM_JOINT_SYNTHETIC.md": "63bf2d5d86412c49050901d527086a2382a2ed298b37ac526fed617ded6f1945",
+    "scripts/dispatch_rom_joint_synthetic.py": "000f3f4662c2f15d8efa3646659bd16026d075b5e4ee77e3acc356e39de24208",
+    "src/minerl/rom_joint_synthetic.py": "5dd49da75fe5dff159cd48851d03381980774f28636f6cf468dd64360fe3d9a9",
+    "src/minerl/dispatch_v3.py": "56d5bc46a29fc6d9512798732ae22c22b67775290417a3951a5aaee29a7e66d7",
+    "src/minerl/dispatch_rom_control.py": "8d594ad325f7357a28bdabc2ed6605c45aae403f275955a676b1c730d692048e",
+    "src/minerl/dispatch_rom_confirm.py": "d4af5775df08bf8eda8dcc43b01ef674acee5a74adab61c1cfd1e42fdcd660a3",
+    "scripts/dispatch_rom_routing_v2.py": "a4e0fae99b02eef410fcdf2b2518353877816e05026dab331a2da71fa575a627",
+    "scripts/dispatch_rom_confirm.py": "803d021066828191a6a80794eeffeee320963424dd72298fd29c6ea5379c17ab",
+    "scripts/tune_dispatch_v3.py": "ee4fcebaefc5fe48d0754561b504fe7ffe30db677337b0d81d45f26ad1d4eae8",
+    "scripts/evaluate_dispatch_v3_validation.py": "c7610fffda192bd209286427dd758b09aaa1930a750fd71565785231718cf6d4"
+  }
+}
