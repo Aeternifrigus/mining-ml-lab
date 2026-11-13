@@ -43,6 +43,13 @@ def main():
         log = read(f"seed{p['seed']}_log")
         lines.append(f"| {p['seed']} | {log['demonstrations']:,} | {len(log['updates'])} | "
                      f"{p['update']} | {p['gain']:+,.0f} |")
+    lines += ["", "Paired currency mean versus the tuned rule at each validation checkpoint.", "",
+              "| Seed | Imitation | Update 100 | Update 200 | Update 300 |",
+              "|---:|---:|---:|---:|---:|"]
+    for seed in SEEDS:
+        log = read(f"seed{seed}_log")
+        means = " | ".join(f"{r['gain']:+,.0f}" for r in log["validation"])
+        lines.append(f"| {seed} | {means} |")
     lines += ["", "## Final paired comparisons", "",
               "Each relative difference uses the absolute paired reference profit. The severe "
               "gate requires mean and median strictly above 2%, both 95% lower bounds above zero, "
