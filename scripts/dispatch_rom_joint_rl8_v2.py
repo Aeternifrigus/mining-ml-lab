@@ -19,7 +19,7 @@ from dispatch_rom_rl_exploratory import yard_features
 from dispatch_rom_routing_v2 import ROOT, differences, outcome
 from evaluate_dispatch_v3_validation import atomic_json, selected_parameters
 from minerl.dispatch_v3 import DispatchV3World, STEPS
-from minerl.rom_joint_synthetic import RegimeSim, RegimeWorld, ReportingState, PublicJointPolicy, controller
+from minerl.rom_joint_synthetic import RegimeSim, RegimeWorld, ReportingState, PublicJointPolicy, BlendRule, controller
 from tune_dispatch_v3 import make_policy
 
 
@@ -173,7 +173,8 @@ def sha(path):
 
 
 def config():
-    files = ("PREREGISTRATION_ROM_JOINT_RL8_V2.md", "scripts/dispatch_rom_joint_rl8_v2.py",
+    files = ("PREREGISTRATION_ROM_JOINT_RL8_V2.md", "PREREGISTRATION_ROM_JOINT_RL8_V2_AMENDMENT.md",
+             "scripts/dispatch_rom_joint_rl8_v2.py",
              "src/minerl/rom_joint_synthetic.py", "src/minerl/dispatch_v3.py",
              "src/minerl/dispatch_rom_control.py", "src/minerl/dispatch_rom_confirm.py",
              "scripts/dispatch_rl_fair_sim.py", "scripts/dispatch_rom_rl_exploratory.py",
@@ -224,11 +225,10 @@ def tune(pool, frozen):
 
 
 def use_model(severe, mine, params, model, teacher=None):
-    fallback = None if teacher is not None else controller(
-        make_policy("weighted", params), "rule",
-        json.loads((ROOT / "results" / "rom_joint_rl8" / "manifest.json").read_text())
-        ["selected"]["settings"]["rule"]
-    )
+    old = json.loads((ROOT / "results" / "rom_joint_rl8" / "manifest.json").read_text())
+    lookahead, reserve = old["selected"]["settings"]["rule"]
+    weighted = make_policy("weighted", params)
+    fallback = None if teacher is not None else BlendRule(weighted, reserve, 5, lookahead)
     agent = Agent(model, teacher=teacher, fallback=fallback)
     policy = PublicJointPolicy(make_policy("weighted", params), agent, agent)
     row = outcome(RegimeSim(EightShovelWorld(mine, severe)), policy, "ppo", (), severe)
@@ -381,7 +381,9 @@ def train():
     OUT.mkdir(parents=True, exist_ok=True)
     frozen = config()
     if (OUT / "config.json").exists() and read("config") != frozen:
-        raise ValueError("Frozen experiment configuration changed")
+        started = any(OUT.glob("seed*_resume.pt")) or any(OUT.glob("seed*_selected.pt"))
+        if started or (OUT / "final.json").exists():
+            raise ValueError("Frozen experiment configuration changed after training started")
     atomic_json(OUT / "config.json", frozen)
     with ProcessPoolExecutor(max_workers=8) as pool:
         previous = json.loads((ROOT / "results" / "rom_joint_rl8" / "manifest.json").read_text())
