@@ -1,0 +1,89 @@
+{
+  "config": {
+    "params": {
+      "queue_cap": 5,
+      "reserve": 0.46528428227719487,
+      "distance_weight": 0.7291431550917222,
+      "need_weight": 1.1820534415452117,
+      "queue_weight": 1.0566417935748071,
+      "grade_weight": 1.0512271926596155,
+      "rom_threshold": 0.9295287282143989
+    },
+    "numpy": "2.5.5",
+    "torch": "2.15.0",
+    "parent_manifest_sha256": "ec6fdf943f921864d6982168e2b26c112d23683d788b83582c1bd50252f02f13",
+    "files": {
+      "PREREGISTRATION_ROM_JOINT_RL8_V2.md": "f0984b04f03dacf76e1878af6e221b4b4d14d8b9ac57a5bdf298bb11827c04c0",
+      "PREREGISTRATION_ROM_JOINT_RL8_V2_AMENDMENT.md": "749f754b080f80f8650ed0238673a3308f791a290cd80d8b8e95f0192bab700e",
+      "scripts/dispatch_rom_joint_rl8_v2.py": "dd5ec6595ff74d2d4155c0bb6201faebe66ebac3a700cfcf121a13cb9b5b8877",
+      "src/minerl/rom_joint_synthetic.py": "5dd49da75fe5dff159cd48851d03381980774f28636f6cf468dd64360fe3d9a9",
+      "src/minerl/dispatch_v3.py": "56d5bc46a29fc6d9512798732ae22c22b67775290417a3951a5aaee29a7e66d7",
+      "src/minerl/dispatch_rom_control.py": "8d594ad325f7357a28bdabc2ed6605c45aae403f275955a676b1c730d692048e",
+      "src/minerl/dispatch_rom_confirm.py": "d4af5775df08bf8eda8dcc43b01ef674acee5a74adab61c1cfd1e42fdcd660a3",
+      "scripts/dispatch_rl_fair_sim.py": "6b7826f168da636c5e376e73a07bc951e4a1c73a33cdfc6e39867e2ce1a6fe09",
+      "scripts/dispatch_rom_rl_exploratory.py": "56c53a5d8e9f491f0ba212701d25aff4fc0af59d172aab152c435827487b4527",
+      "scripts/dispatch_rom_joint_synthetic.py": "000f3f4662c2f15d8efa3646659bd16026d075b5e4ee77e3acc356e39de24208",
+      "scripts/dispatch_rom_routing_v2.py": "a4e0fae99b02eef410fcdf2b2518353877816e05026dab331a2da71fa575a627",
+      "scripts/dispatch_rom_confirm.py": "803d021066828191a6a80794eeffeee320963424dd72298fd29c6ea5379c17ab",
+      "scripts/tune_dispatch_v3.py": "ee4fcebaefc5fe48d0754561b504fe7ffe30db677337b0d81d45f26ad1d4eae8"
+    }
+  },
+  "selected": {
+    "settings": {
+      "weighted": [],
+      "rule": [
+        10,
+        10
+      ],
+      "joint": [
+        45,
+        25
+      ],
+      "routing": [
+        45,
+        25
+      ]
+    },
+    "strongest": "rule",
+    "scores": {
+      "weighted": [
+        17341721.0100044
+      ],
+      "rule": [
+        19427461.62006656,
+        19267664.9378105,
+        19118852.904166557,
+        19321762.507613763
+      ],
+      "joint": [
+        19363677.967895698,
+        18895515.0587127,
+        19880935.115763083,
+        20145785.50149522
+      ]
+    }
+  },
+  "policies": [
+    {
+      "seed": 0,
+      "update": 100,
+      "gain": -943313.5539794861,
+      "path": "seed0_selected.pt",
+      "sha256": "aace895f09f9f31aa1eb72436adbe9f814b8a5ba999b9b559920b4ca3628a707"
+    },
+    {
+      "seed": 1,
+      "update": 100,
+      "gain": -2408698.3811212294,
+      "path": "seed1_selected.pt",
+      "sha256": "ef193488e5dac56711a15c01d87d509c1761ced9c3af4f846b13c142a130ca74"
+    },
+    {
+      "seed": 2,
+      "update": 300,
+      "gain": -1736215.9442835117,
+      "path": "seed2_selected.pt",
+      "sha256": "b69825c1b7e5c6669f21b6c6020066dc234a18a037346c52ab6e316bc7800b8a"
+    }
+  ]
+}
