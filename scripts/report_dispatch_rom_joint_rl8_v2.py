@@ -31,6 +31,10 @@ def main():
         "This post-failure exploratory algorithm test followed the failed eight-shovel joint PPO. "
         "It uses the same synthetic persistent-regime world and frozen opponents, with the strongest "
         "tuned rule as the imitation teacher and a confidence-based tuned-rule fallback shield.", "",
+        "The first invocation stopped during initial checkpoint validation because of a runner defect "
+        "in the fallback shield. It opened no final seeds and saved no checkpoint. The defect and "
+        "restart are recorded in the [execution amendment](../../PREREGISTRATION_ROM_JOINT_RL8_V2_AMENDMENT.md). "
+        "The corrected run restarted imitation and completed all 300 updates for each seed.", "",
         f"**Final result {verdict}.** Qualifying PPO seeds {final['winners']}. "
         "Every comparison uses 100 fresh paired mines in its condition.", "",
         "## Frozen opponents and checkpoint selection", "",
