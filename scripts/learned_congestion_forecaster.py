@@ -250,7 +250,7 @@ class SnapshotPolicy:
         self.latencies = policy.latencies
 
     def assignments(self, sim):
-        if self.collect:
+        if self.collect is not None:
             self.collect.append((float(sim.minute), public_features(sim, self.size, self.stress),
                                  deterministic_projection(sim, self.size)))
         return self.policy.assignments(sim)
@@ -598,6 +598,7 @@ def policy_validation(rows, params, settings):
 def config_hashes():
     paths = ("PREREGISTRATION_LEARNED_CONGESTION_FORECASTER.md",
              "PREREGISTRATION_LEARNED_CONGESTION_FORECASTER_AMENDMENT.md",
+             "PREREGISTRATION_LEARNED_CONGESTION_FORECASTER_EXECUTION_AMENDMENT.md",
              "scripts/learned_congestion_forecaster.py", "scripts/report_learned_congestion_forecaster.py",
              "src/minerl/dispatch_v3.py",
              "src/minerl/dispatch_rom_control.py", "src/minerl/dispatch_rom_confirm.py",
@@ -614,11 +615,16 @@ def train():
                   final=[FINAL_SEEDS.start, FINAL_SEEDS.stop - 1], params=params,
                   settings=settings, torch=torch.__version__, numpy=np.__version__, files=config_hashes())
     if (OUT / "config.json").exists() and json.loads((OUT / "config.json").read_text()) != frozen:
-        raise ValueError("Frozen forecasting configuration changed")
+        started = any(OUT.glob("forecaster_*.pt")) or any(
+            (OUT / name).exists() for name in
+            ("training_manifest.json", "forecast_gate.json", "selection.json", "final.json"))
+        if started:
+            raise ValueError("Frozen forecasting configuration changed after training started")
     atomic_json(OUT / "config.json", frozen)
     with ProcessPoolExecutor(max_workers=8) as pool:
         tune_rows = run_collection(pool, TUNE_SEEDS, params, settings)
     manifests = []
+    episode_count = len(tune_rows)
     for size in SIZES:
         model_rows = [r for r in tune_rows if r["size"] == size]
         manifests.append(fit_size(size, model_rows))
@@ -626,7 +632,7 @@ def train():
     del tune_rows
     gc.collect()
     atomic_json(OUT / "training_manifest.json", dict(config=frozen, models=manifests,
-                                                        episodes=len(tune_rows)))
+                                                        episodes=episode_count))
     with ProcessPoolExecutor(max_workers=8) as pool:
         validation = run_collection(pool, VALIDATION_SEEDS, params, settings)
     gate = accuracy_gate(validation)
