@@ -24,7 +24,7 @@ def main():
     config = json.loads((out / "config.json").read_text())
     manifest = json.loads((out / "training_manifest.json").read_text())
     params, settings = study.frozen_inputs()
-    expected = dict(sizes=study.SIZES, conditions=study.CONDITIONS,
+    expected = dict(sizes=list(study.SIZES), conditions=list(study.CONDITIONS),
                     tuning=[study.TUNE_SEEDS.start, study.TUNE_SEEDS.stop - 1],
                     validation=[study.VALIDATION_SEEDS.start, study.VALIDATION_SEEDS.stop - 1],
                     final=[study.FINAL_SEEDS.start, study.FINAL_SEEDS.stop - 1], params=params,
