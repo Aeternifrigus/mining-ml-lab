@@ -445,7 +445,9 @@ class ForecastWeighted:
         return getattr(self.base, key)
 
     def assignments(self, sim):
-        predicted = predict(self.size, public_features(sim, self.size, self.stress))[0]
+        predicted = np.asarray(predict(
+            self.size, public_features(sim, self.size, self.stress)
+        )).reshape(-1)
         qwait = predicted[:QUEUE_OUTPUTS].reshape(len(HORIZONS), MAX_SHOVELS)[-1]
         world = sim.world
         commitments = [sum(t.face == face and t.phase in ("to_face", "queue_load", "loading")
@@ -547,7 +549,9 @@ class ForecasterPolicy:
         from time import perf_counter_ns
         started = perf_counter_ns()
         state = PublicROMState(sim)
-        state.learned_forecast = predict(self.size, public_features(sim, self.size, self.stress))[0]
+        state.learned_forecast = np.asarray(predict(
+            self.size, public_features(sim, self.size, self.stress)
+        )).reshape(-1)
         lane = self.routing.destination(state, index)
         self.latencies["routing"].append(perf_counter_ns() - started)
         return lane
