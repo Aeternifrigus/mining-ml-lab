@@ -1,0 +1,147 @@
+{
+  "config": {
+    "sizes": [
+      4,
+      6,
+      8
+    ],
+    "conditions": [
+      false,
+      true
+    ],
+    "tuning": [
+      12000,
+      12199
+    ],
+    "validation": [
+      12200,
+      12319
+    ],
+    "final": [
+      12400,
+      12519
+    ],
+    "params": {
+      "4": {
+        "queue_cap": 5,
+        "reserve": 0.2701454746531192,
+        "distance_weight": 1.0630452198027638,
+        "need_weight": 1.990162836832209,
+        "queue_weight": 0.5941585730187573,
+        "grade_weight": 1.1168822464236656,
+        "rom_threshold": 0.9896210506365749
+      },
+      "6": {
+        "queue_cap": 5,
+        "reserve": 0.32864784287156673,
+        "distance_weight": 1.736461025465425,
+        "need_weight": 1.9395029858687747,
+        "queue_weight": 0.6025417774365721,
+        "grade_weight": 0.5002323763521802,
+        "rom_threshold": 0.8169331869079465
+      },
+      "8": {
+        "queue_cap": 5,
+        "reserve": 0.46528428227719487,
+        "distance_weight": 0.7291431550917222,
+        "need_weight": 1.1820534415452117,
+        "queue_weight": 1.0566417935748071,
+        "grade_weight": 1.0512271926596155,
+        "rom_threshold": 0.9295287282143989
+      }
+    },
+    "settings": {
+      "4": {
+        "settings": {
+          "weighted": [],
+          "rule": [
+            30,
+            15
+          ],
+          "planner": [
+            40
+          ]
+        },
+        "scores": {
+          "weighted": 12759183.47137191,
+          "rule": 13118837.909786586,
+          "planner": 13490351.73235942
+        },
+        "best": "rule"
+      },
+      "6": {
+        "settings": {
+          "weighted": [],
+          "rule": [
+            30,
+            5
+          ],
+          "planner": [
+            40
+          ]
+        },
+        "scores": {
+          "weighted": 19432295.25441631,
+          "rule": 20068782.77241174,
+          "planner": 20395645.75479408
+        },
+        "best": "rule"
+      },
+      "8": {
+        "settings": {
+          "weighted": [],
+          "rule": [
+            10,
+            5
+          ],
+          "planner": [
+            30
+          ]
+        },
+        "scores": {
+          "weighted": 23202512.224860232,
+          "rule": 22883905.030866623,
+          "planner": 22396214.564058725
+        },
+        "best": "weighted"
+      }
+    },
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "files": {
+      "PREREGISTRATION_LEARNED_CONGESTION_FORECASTER.md": "096003432a17e2a967ee323c8e94276340ad8db68378544f1eb495542b275f2c",
+      "PREREGISTRATION_LEARNED_CONGESTION_FORECASTER_AMENDMENT.md": "554d79acbdfdcaf92b11fb95aa947298a466384b2669035bea4d0690d0a901ae",
+      "PREREGISTRATION_LEARNED_CONGESTION_FORECASTER_EXECUTION_AMENDMENT.md": "a4251354b43c016c7f1ce78fd090748c782fa113657af7f6f29e0d9ff03beca3",
+      "scripts/learned_congestion_forecaster.py": "c473de1071f5ca219c561da0ecf4ea2ff3c0c3bc95356f43e094b519a4a52a30",
+      "scripts/report_learned_congestion_forecaster.py": "a216263e1e04e52ae42db8d766bf8d22e4b37df289449c27f66d45591b64e229",
+      "src/minerl/dispatch_v3.py": "56d5bc46a29fc6d9512798732ae22c22b67775290417a3951a5aaee29a7e66d7",
+      "src/minerl/dispatch_rom_control.py": "8d594ad325f7357a28bdabc2ed6605c45aae403f275955a676b1c730d692048e",
+      "src/minerl/dispatch_rom_confirm.py": "d4af5775df08bf8eda8dcc43b01ef674acee5a74adab61c1cfd1e42fdcd660a3",
+      "src/minerl/dispatch_rom_routing_v2.py": "76ed7614c1e1e1ba383ec13e346d9b67a42d681bec95e577c200b6d93bba7b2a",
+      "scripts/dispatch_rom_routing_v2.py": "a4e0fae99b02eef410fcdf2b2518353877816e05026dab331a2da71fa575a627",
+      "scripts/tune_dispatch_v3.py": "ee4fcebaefc5fe48d0754561b504fe7ffe30db677337b0d81d45f26ad1d4eae8",
+      "results/dispatch_rom_routing_v2/selected.json": "9300c8c8da225961beeeb56947d568e5b955ef37177841a24e4aa4ad3e6b3d03"
+    }
+  },
+  "models": [
+    {
+      "size": 4,
+      "examples": 240000,
+      "path": "forecaster_4.pt",
+      "sha256": "b8ef74cbb447eb9d442169de90376dc14e7bcb0311ea5bec80d50b012a837850"
+    },
+    {
+      "size": 6,
+      "examples": 240000,
+      "path": "forecaster_6.pt",
+      "sha256": "546279afafe0f5a5b5e559c9dbedc0ebbc8cf020c05d45f7d2f0132eec353bc7"
+    },
+    {
+      "size": 8,
+      "examples": 240000,
+      "path": "forecaster_8.pt",
+      "sha256": "3ff643ec6f58ea9601a5460900b95c1764a0a92ab1942fd8d10e4bd1d777c6a5"
+    }
+  ],
+  "episodes": 1200
+}
