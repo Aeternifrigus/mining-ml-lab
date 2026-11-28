@@ -34,7 +34,7 @@ def main():
     stored_files = config.get("files", {})
     expected_files = expected["files"]
     prior_runner = subprocess.run(
-        ["git", "show", "HEAD:scripts/learned_congestion_forecaster.py"],
+        ["git", "show", "b71a999:scripts/learned_congestion_forecaster.py"],
         check=True, capture_output=True,
     ).stdout
     prior_runner_hash = study.sha256(prior_runner).hexdigest()
