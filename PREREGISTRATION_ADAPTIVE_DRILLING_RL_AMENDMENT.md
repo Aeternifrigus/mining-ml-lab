@@ -1,0 +1,3 @@
+# Adaptive drilling rule grid clarification
+
+This clarification was committed before any tuning or training outcome was inspected. The conventional drill-rule grid uses lookahead values 1, 2, 3, 5 and value multipliers 0.5, 0.75, 1.0, 1.25, 1.5. For each face, define `VOI` as the existing rule's discounted sum of positive shortfall from the lower Fe band, multiplied by current maximum dig and divided by lookahead offset plus one. The rule selects the eligible face with greatest `VOI` only when `value_multiplier * VOI > drill_cost`; otherwise it selects no drill. Ties use lower face index. This makes the multiplier a preregistered cost threshold and does not change the RL action space, simulator, or success gate.
