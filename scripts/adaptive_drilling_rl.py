@@ -329,6 +329,13 @@ def final_eval():
     no_drill.enabled = False
     original = FixedReclaimOffsets(p, offsets)
     idle = IdlePolicy(p)
+    policies = {}
+    for training_seed in PPO_SEEDS:
+        config = DrillPPOConfig(PublicFeatureEncoder(p).dim, p.K)
+        net = DrillActorCritic(config).to(DEVICE)
+        path = OUT / f"seed_{training_seed}" / "selected.pt"
+        net.load_state_dict(torch.load(path, map_location=DEVICE, weights_only=True))
+        policies[training_seed] = DrillPolicy(p, offsets, *setting, net=net)
     for seed in FINAL:
         references = {
             "best_tuned_drill_rule": episode(base, seed)[0],
@@ -337,11 +344,7 @@ def final_eval():
             "idle": episode(idle, seed)[0],
         }
         for training_seed in PPO_SEEDS:
-            config = DrillPPOConfig(PublicFeatureEncoder(p).dim, p.K)
-            net = DrillActorCritic(config).to(DEVICE)
-            path = OUT / f"seed_{training_seed}" / "selected.pt"
-            net.load_state_dict(torch.load(path, map_location=DEVICE, weights_only=True))
-            policy = DrillPolicy(p, offsets, *setting, net=net)
+            policy = policies[training_seed]
             profit = episode(policy, seed)[0]
             rows.append(dict(seed=seed, training_seed=training_seed, profit=profit,
                              references=references))
