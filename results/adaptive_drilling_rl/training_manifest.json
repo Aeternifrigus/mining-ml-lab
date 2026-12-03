@@ -1,0 +1,34 @@
+{
+  "preregistration_commit": "2ccb45b",
+  "baseline_grid_amendment_commit": "f94ddb1",
+  "metric_definition_commit": "a785506",
+  "training_code_commit": "88b8887",
+  "final_runner_commit": "293cecb",
+  "rule_tuning_sha256": "6472185e1d206b60bebed49b7b4327ec36eb67a79d4135f08845f6ca070e9d8b",
+  "seeds": [
+    {
+      "seed": 12026,
+      "updates": 300,
+      "checkpoint_update": 250,
+      "validation_mean": 3373952.0705004646,
+      "checkpoint_sha256": "6225a3ded481adcb488f085492358ed0a4cafaf164f90c66c374796fa998561d",
+      "validation_log_sha256": "906a6a1be7485fb21b4c48cbc045e5dcae6c44fdb19fd26c7b181d623c5b0689"
+    },
+    {
+      "seed": 12027,
+      "updates": 300,
+      "checkpoint_update": 190,
+      "validation_mean": 3370407.3417364275,
+      "checkpoint_sha256": "03b50c75baef5555f9d743d1b53751e3cc85f4636033f3e1034494dd911f9260",
+      "validation_log_sha256": "70223267cf38cc0891bbc9df8484e7213842672a11906a37b0be1bcc1bad01c3"
+    },
+    {
+      "seed": 12028,
+      "updates": 300,
+      "checkpoint_update": 170,
+      "validation_mean": 3362907.6684066653,
+      "checkpoint_sha256": "7d665222874d72842a3ac702fc2f29715f7f535e505a4e0d7329afc708453ea7",
+      "validation_log_sha256": "82e1de5abb2b24179db18737e54cb069fcc7a5094b03e64654e383a8faa717d9"
+    }
+  ]
+}
