@@ -1,10 +1,18 @@
-# mine-stockpile-rl
+# Mining ML study: where does learning help in open-pit planning?
 
-An experimental open-pit mine simulator for sequential decisions about digging, blending, equipment, and information gathering. It compares hand-built operating rules, planning methods, supervised models, and PPO policies on generated mine scenarios.
+This project tests where machine learning adds value in open-pit mine planning, using synthetic mines and conventional baselines. It covers grade estimation and adaptive rules, learned congestion forecasting, and reinforcement learning for specific decisions such as drilling for geological information.
+
+The later confirmatory studies compare against tuned conventional policies on fresh mine seeds with gates registered before evaluation. Earlier exploratory studies are also retained and labeled in the chronology below. All data are simulator-generated, not real mine records.
 
 Author: Aeternifrigus. Plain-language background documents are in [`docs/`](docs).
 
-## Featured case study: learning when to drill
+## Key findings
+
+- **Adaptive rule (Drift V1):** It raised validation mean profit by 2.11% over the static rule. This was a validation result, not a final test, and the overall information gate failed.
+- **Learned congestion forecaster:** Queue-wait MAE fell 76% and route-arrival MAE fell 78% against deterministic projections. Replacing projections did not improve routing profits.
+- **RL for drilling:** All three PPO seeds passed the registered gate against the tuned thresholded drilling rule on 200 fresh final mines. Their mean lifts were 2.88% to 4.38%, and median lifts were 5.34% to 5.50%. The simple no-drill policy was a near tie: one PPO seed had lower mean profit, and none established a 2% advantage over no-drill.
+
+## Case study: learning when to drill
 
 RL has a bounded operational role in this study. At each shift it chooses whether to drill for geological information and, if so, which face to sample. A frozen conventional policy continues to handle digging, stockpile assignment, and reclaim. The study was selected after earlier dispatch and PPO gates failed, and was registered as a separate exploratory test. The complete chronology and protocol remain in the history table below and in the [preregistration](PREREGISTRATION_ADAPTIVE_DRILLING_RL.md).
 
