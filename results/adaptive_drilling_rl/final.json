@@ -1,0 +1,6608 @@
+{
+  "setting": [
+    2,
+    0.5
+  ],
+  "rows": [
+    {
+      "seed": 902000,
+      "training_seed": 12026,
+      "profit": 3762467.8703447315,
+      "references": {
+        "best_tuned_drill_rule": 3207068.361537726,
+        "no_drill": 3762467.8703447315,
+        "original_drill_rule": 3203345.1346052364,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902000,
+      "training_seed": 12027,
+      "profit": 3762467.8703447315,
+      "references": {
+        "best_tuned_drill_rule": 3207068.361537726,
+        "no_drill": 3762467.8703447315,
+        "original_drill_rule": 3203345.1346052364,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902000,
+      "training_seed": 12028,
+      "profit": 3762467.8703447315,
+      "references": {
+        "best_tuned_drill_rule": 3207068.361537726,
+        "no_drill": 3762467.8703447315,
+        "original_drill_rule": 3203345.1346052364,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902001,
+      "training_seed": 12026,
+      "profit": 2202422.857523969,
+      "references": {
+        "best_tuned_drill_rule": 2130422.857523969,
+        "no_drill": 2238422.8575239684,
+        "original_drill_rule": 2168042.453953962,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902001,
+      "training_seed": 12027,
+      "profit": 2190422.857523969,
+      "references": {
+        "best_tuned_drill_rule": 2130422.857523969,
+        "no_drill": 2238422.8575239684,
+        "original_drill_rule": 2168042.453953962,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902001,
+      "training_seed": 12028,
+      "profit": 2082422.857523969,
+      "references": {
+        "best_tuned_drill_rule": 2130422.857523969,
+        "no_drill": 2238422.8575239684,
+        "original_drill_rule": 2168042.453953962,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902002,
+      "training_seed": 12026,
+      "profit": 3721428.4806658863,
+      "references": {
+        "best_tuned_drill_rule": 3613428.4806658863,
+        "no_drill": 3721428.4806658863,
+        "original_drill_rule": 3154234.9920305773,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902002,
+      "training_seed": 12027,
+      "profit": 3721428.4806658863,
+      "references": {
+        "best_tuned_drill_rule": 3613428.4806658863,
+        "no_drill": 3721428.4806658863,
+        "original_drill_rule": 3154234.9920305773,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902002,
+      "training_seed": 12028,
+      "profit": 3721428.4806658863,
+      "references": {
+        "best_tuned_drill_rule": 3613428.4806658863,
+        "no_drill": 3721428.4806658863,
+        "original_drill_rule": 3154234.9920305773,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902003,
+      "training_seed": 12026,
+      "profit": 229736.19256993718,
+      "references": {
+        "best_tuned_drill_rule": 109736.19256993715,
+        "no_drill": 229736.19256993718,
+        "original_drill_rule": 61736.192569937084,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902003,
+      "training_seed": 12027,
+      "profit": 229736.19256993718,
+      "references": {
+        "best_tuned_drill_rule": 109736.19256993715,
+        "no_drill": 229736.19256993718,
+        "original_drill_rule": 61736.192569937084,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902003,
+      "training_seed": 12028,
+      "profit": 229736.19256993718,
+      "references": {
+        "best_tuned_drill_rule": 109736.19256993715,
+        "no_drill": 229736.19256993718,
+        "original_drill_rule": 61736.192569937084,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902004,
+      "training_seed": 12026,
+      "profit": 3343944.621116124,
+      "references": {
+        "best_tuned_drill_rule": 3247944.621116124,
+        "no_drill": 3343944.621116124,
+        "original_drill_rule": 3601789.041880628,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902004,
+      "training_seed": 12027,
+      "profit": 3343944.621116124,
+      "references": {
+        "best_tuned_drill_rule": 3247944.621116124,
+        "no_drill": 3343944.621116124,
+        "original_drill_rule": 3601789.041880628,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902004,
+      "training_seed": 12028,
+      "profit": 3343944.621116124,
+      "references": {
+        "best_tuned_drill_rule": 3247944.621116124,
+        "no_drill": 3343944.621116124,
+        "original_drill_rule": 3601789.041880628,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902005,
+      "training_seed": 12026,
+      "profit": 4411368.325500437,
+      "references": {
+        "best_tuned_drill_rule": 4303368.325500437,
+        "no_drill": 4411368.325500437,
+        "original_drill_rule": 3952673.525707229,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902005,
+      "training_seed": 12027,
+      "profit": 4411368.325500437,
+      "references": {
+        "best_tuned_drill_rule": 4303368.325500437,
+        "no_drill": 4411368.325500437,
+        "original_drill_rule": 3952673.525707229,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902005,
+      "training_seed": 12028,
+      "profit": 4411368.325500437,
+      "references": {
+        "best_tuned_drill_rule": 4303368.325500437,
+        "no_drill": 4411368.325500437,
+        "original_drill_rule": 3952673.525707229,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902006,
+      "training_seed": 12026,
+      "profit": -28456.383182883346,
+      "references": {
+        "best_tuned_drill_rule": 966762.2935925975,
+        "no_drill": 1086762.2935925974,
+        "original_drill_rule": 918762.2935925975,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902006,
+      "training_seed": 12027,
+      "profit": 3628261.146915332,
+      "references": {
+        "best_tuned_drill_rule": 966762.2935925975,
+        "no_drill": 1086762.2935925974,
+        "original_drill_rule": 918762.2935925975,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902006,
+      "training_seed": 12028,
+      "profit": 498098.7640465329,
+      "references": {
+        "best_tuned_drill_rule": 966762.2935925975,
+        "no_drill": 1086762.2935925974,
+        "original_drill_rule": 918762.2935925975,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902007,
+      "training_seed": 12026,
+      "profit": 4835418.746727342,
+      "references": {
+        "best_tuned_drill_rule": 4727418.746727341,
+        "no_drill": 4835418.746727342,
+        "original_drill_rule": 4953436.660253316,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902007,
+      "training_seed": 12027,
+      "profit": 4835418.746727342,
+      "references": {
+        "best_tuned_drill_rule": 4727418.746727341,
+        "no_drill": 4835418.746727342,
+        "original_drill_rule": 4953436.660253316,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902007,
+      "training_seed": 12028,
+      "profit": 4835418.746727342,
+      "references": {
+        "best_tuned_drill_rule": 4727418.746727341,
+        "no_drill": 4835418.746727342,
+        "original_drill_rule": 4953436.660253316,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902008,
+      "training_seed": 12026,
+      "profit": 3468576.7719024094,
+      "references": {
+        "best_tuned_drill_rule": 3372576.7719024094,
+        "no_drill": 3468576.7719024094,
+        "original_drill_rule": 2840923.3113795584,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902008,
+      "training_seed": 12027,
+      "profit": 3468576.7719024094,
+      "references": {
+        "best_tuned_drill_rule": 3372576.7719024094,
+        "no_drill": 3468576.7719024094,
+        "original_drill_rule": 2840923.3113795584,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902008,
+      "training_seed": 12028,
+      "profit": 3468576.7719024094,
+      "references": {
+        "best_tuned_drill_rule": 3372576.7719024094,
+        "no_drill": 3468576.7719024094,
+        "original_drill_rule": 2840923.3113795584,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902009,
+      "training_seed": 12026,
+      "profit": 2138615.827700864,
+      "references": {
+        "best_tuned_drill_rule": 2018615.827700864,
+        "no_drill": 2138615.827700864,
+        "original_drill_rule": 1970615.8277008638,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902009,
+      "training_seed": 12027,
+      "profit": 2138615.827700864,
+      "references": {
+        "best_tuned_drill_rule": 2018615.827700864,
+        "no_drill": 2138615.827700864,
+        "original_drill_rule": 1970615.8277008638,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902009,
+      "training_seed": 12028,
+      "profit": 2138615.827700864,
+      "references": {
+        "best_tuned_drill_rule": 2018615.827700864,
+        "no_drill": 2138615.827700864,
+        "original_drill_rule": 1970615.8277008638,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902010,
+      "training_seed": 12026,
+      "profit": 5599894.770684704,
+      "references": {
+        "best_tuned_drill_rule": 5503894.770684703,
+        "no_drill": 5599894.770684704,
+        "original_drill_rule": 5431894.770684703,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902010,
+      "training_seed": 12027,
+      "profit": 5599894.770684704,
+      "references": {
+        "best_tuned_drill_rule": 5503894.770684703,
+        "no_drill": 5599894.770684704,
+        "original_drill_rule": 5431894.770684703,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902010,
+      "training_seed": 12028,
+      "profit": 5599894.770684704,
+      "references": {
+        "best_tuned_drill_rule": 5503894.770684703,
+        "no_drill": 5599894.770684704,
+        "original_drill_rule": 5431894.770684703,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902011,
+      "training_seed": 12026,
+      "profit": 3199471.465810573,
+      "references": {
+        "best_tuned_drill_rule": 3115471.4658105737,
+        "no_drill": 3199471.465810573,
+        "original_drill_rule": 2871956.532983456,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902011,
+      "training_seed": 12027,
+      "profit": 3199471.465810573,
+      "references": {
+        "best_tuned_drill_rule": 3115471.4658105737,
+        "no_drill": 3199471.465810573,
+        "original_drill_rule": 2871956.532983456,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902011,
+      "training_seed": 12028,
+      "profit": 3199471.465810573,
+      "references": {
+        "best_tuned_drill_rule": 3115471.4658105737,
+        "no_drill": 3199471.465810573,
+        "original_drill_rule": 2871956.532983456,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902012,
+      "training_seed": 12026,
+      "profit": 3273978.8415819006,
+      "references": {
+        "best_tuned_drill_rule": 3201978.8415819006,
+        "no_drill": 3273978.8415819006,
+        "original_drill_rule": 3909623.007655492,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902012,
+      "training_seed": 12027,
+      "profit": 3273978.8415819006,
+      "references": {
+        "best_tuned_drill_rule": 3201978.8415819006,
+        "no_drill": 3273978.8415819006,
+        "original_drill_rule": 3909623.007655492,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902012,
+      "training_seed": 12028,
+      "profit": 3273978.8415819006,
+      "references": {
+        "best_tuned_drill_rule": 3201978.8415819006,
+        "no_drill": 3273978.8415819006,
+        "original_drill_rule": 3909623.007655492,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902013,
+      "training_seed": 12026,
+      "profit": 3199978.5696231835,
+      "references": {
+        "best_tuned_drill_rule": 3103978.5696231825,
+        "no_drill": 3199978.5696231835,
+        "original_drill_rule": 3198316.9310356244,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902013,
+      "training_seed": 12027,
+      "profit": 3199978.5696231835,
+      "references": {
+        "best_tuned_drill_rule": 3103978.5696231825,
+        "no_drill": 3199978.5696231835,
+        "original_drill_rule": 3198316.9310356244,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902013,
+      "training_seed": 12028,
+      "profit": 3199978.5696231835,
+      "references": {
+        "best_tuned_drill_rule": 3103978.5696231825,
+        "no_drill": 3199978.5696231835,
+        "original_drill_rule": 3198316.9310356244,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902014,
+      "training_seed": 12026,
+      "profit": 4502449.429514206,
+      "references": {
+        "best_tuned_drill_rule": 4418449.429514206,
+        "no_drill": 4502449.429514206,
+        "original_drill_rule": 4289792.86892946,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902014,
+      "training_seed": 12027,
+      "profit": 4502449.429514206,
+      "references": {
+        "best_tuned_drill_rule": 4418449.429514206,
+        "no_drill": 4502449.429514206,
+        "original_drill_rule": 4289792.86892946,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902014,
+      "training_seed": 12028,
+      "profit": 4502449.429514206,
+      "references": {
+        "best_tuned_drill_rule": 4418449.429514206,
+        "no_drill": 4502449.429514206,
+        "original_drill_rule": 4289792.86892946,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902015,
+      "training_seed": 12026,
+      "profit": 4548807.356597272,
+      "references": {
+        "best_tuned_drill_rule": 4610063.806934398,
+        "no_drill": 4548807.356597272,
+        "original_drill_rule": 4519382.627522859,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902015,
+      "training_seed": 12027,
+      "profit": 4548807.356597272,
+      "references": {
+        "best_tuned_drill_rule": 4610063.806934398,
+        "no_drill": 4548807.356597272,
+        "original_drill_rule": 4519382.627522859,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902015,
+      "training_seed": 12028,
+      "profit": 4548807.356597272,
+      "references": {
+        "best_tuned_drill_rule": 4610063.806934398,
+        "no_drill": 4548807.356597272,
+        "original_drill_rule": 4519382.627522859,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902016,
+      "training_seed": 12026,
+      "profit": 5979253.450437676,
+      "references": {
+        "best_tuned_drill_rule": 5895253.450437677,
+        "no_drill": 5979253.450437676,
+        "original_drill_rule": 5811253.450437676,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902016,
+      "training_seed": 12027,
+      "profit": 5979253.450437676,
+      "references": {
+        "best_tuned_drill_rule": 5895253.450437677,
+        "no_drill": 5979253.450437676,
+        "original_drill_rule": 5811253.450437676,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902016,
+      "training_seed": 12028,
+      "profit": 5979253.450437676,
+      "references": {
+        "best_tuned_drill_rule": 5895253.450437677,
+        "no_drill": 5979253.450437676,
+        "original_drill_rule": 5811253.450437676,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902017,
+      "training_seed": 12026,
+      "profit": 1855407.9827264443,
+      "references": {
+        "best_tuned_drill_rule": 1747407.9827264438,
+        "no_drill": 1855407.9827264443,
+        "original_drill_rule": 1687407.982726444,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902017,
+      "training_seed": 12027,
+      "profit": 1855407.9827264443,
+      "references": {
+        "best_tuned_drill_rule": 1747407.9827264438,
+        "no_drill": 1855407.9827264443,
+        "original_drill_rule": 1687407.982726444,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902017,
+      "training_seed": 12028,
+      "profit": 1372881.2288766056,
+      "references": {
+        "best_tuned_drill_rule": 1747407.9827264438,
+        "no_drill": 1855407.9827264443,
+        "original_drill_rule": 1687407.982726444,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902018,
+      "training_seed": 12026,
+      "profit": 2491963.47832476,
+      "references": {
+        "best_tuned_drill_rule": 2395963.47832476,
+        "no_drill": 2491963.47832476,
+        "original_drill_rule": 2262526.1959304973,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902018,
+      "training_seed": 12027,
+      "profit": 2491963.47832476,
+      "references": {
+        "best_tuned_drill_rule": 2395963.47832476,
+        "no_drill": 2491963.47832476,
+        "original_drill_rule": 2262526.1959304973,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902018,
+      "training_seed": 12028,
+      "profit": 2491963.47832476,
+      "references": {
+        "best_tuned_drill_rule": 2395963.47832476,
+        "no_drill": 2491963.47832476,
+        "original_drill_rule": 2262526.1959304973,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902019,
+      "training_seed": 12026,
+      "profit": 1982068.1318288285,
+      "references": {
+        "best_tuned_drill_rule": 1886068.131828829,
+        "no_drill": 1982068.1318288285,
+        "original_drill_rule": 1826068.1318288285,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902019,
+      "training_seed": 12027,
+      "profit": 1982068.1318288285,
+      "references": {
+        "best_tuned_drill_rule": 1886068.131828829,
+        "no_drill": 1982068.1318288285,
+        "original_drill_rule": 1826068.1318288285,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902019,
+      "training_seed": 12028,
+      "profit": 1982068.1318288285,
+      "references": {
+        "best_tuned_drill_rule": 1886068.131828829,
+        "no_drill": 1982068.1318288285,
+        "original_drill_rule": 1826068.1318288285,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902020,
+      "training_seed": 12026,
+      "profit": -759203.2876697903,
+      "references": {
+        "best_tuned_drill_rule": 851724.9497564358,
+        "no_drill": -759203.2876697903,
+        "original_drill_rule": 779724.9497564358,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902020,
+      "training_seed": 12027,
+      "profit": -759203.2876697903,
+      "references": {
+        "best_tuned_drill_rule": 851724.9497564358,
+        "no_drill": -759203.2876697903,
+        "original_drill_rule": 779724.9497564358,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902020,
+      "training_seed": 12028,
+      "profit": -759203.2876697903,
+      "references": {
+        "best_tuned_drill_rule": 851724.9497564358,
+        "no_drill": -759203.2876697903,
+        "original_drill_rule": 779724.9497564358,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902021,
+      "training_seed": 12026,
+      "profit": 1545686.3030978874,
+      "references": {
+        "best_tuned_drill_rule": 1449686.3030978874,
+        "no_drill": 1545686.3030978874,
+        "original_drill_rule": 1042197.9717386871,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902021,
+      "training_seed": 12027,
+      "profit": 1545686.3030978874,
+      "references": {
+        "best_tuned_drill_rule": 1449686.3030978874,
+        "no_drill": 1545686.3030978874,
+        "original_drill_rule": 1042197.9717386871,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902021,
+      "training_seed": 12028,
+      "profit": 1545686.3030978874,
+      "references": {
+        "best_tuned_drill_rule": 1449686.3030978874,
+        "no_drill": 1545686.3030978874,
+        "original_drill_rule": 1042197.9717386871,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902022,
+      "training_seed": 12026,
+      "profit": 2093522.6080456758,
+      "references": {
+        "best_tuned_drill_rule": 2021522.6080456763,
+        "no_drill": 2093522.6080456758,
+        "original_drill_rule": 2470185.928839829,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902022,
+      "training_seed": 12027,
+      "profit": 2093522.6080456758,
+      "references": {
+        "best_tuned_drill_rule": 2021522.6080456763,
+        "no_drill": 2093522.6080456758,
+        "original_drill_rule": 2470185.928839829,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902022,
+      "training_seed": 12028,
+      "profit": 2093522.6080456758,
+      "references": {
+        "best_tuned_drill_rule": 2021522.6080456763,
+        "no_drill": 2093522.6080456758,
+        "original_drill_rule": 2470185.928839829,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902023,
+      "training_seed": 12026,
+      "profit": 3102619.7062839824,
+      "references": {
+        "best_tuned_drill_rule": 3018619.706283983,
+        "no_drill": 3102619.7062839824,
+        "original_drill_rule": 2897130.0647392287,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902023,
+      "training_seed": 12027,
+      "profit": 3078619.706283983,
+      "references": {
+        "best_tuned_drill_rule": 3018619.706283983,
+        "no_drill": 3102619.7062839824,
+        "original_drill_rule": 2897130.0647392287,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902023,
+      "training_seed": 12028,
+      "profit": 3102619.7062839824,
+      "references": {
+        "best_tuned_drill_rule": 3018619.706283983,
+        "no_drill": 3102619.7062839824,
+        "original_drill_rule": 2897130.0647392287,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902024,
+      "training_seed": 12026,
+      "profit": 7610012.949465852,
+      "references": {
+        "best_tuned_drill_rule": 7502012.949465852,
+        "no_drill": 7610012.949465852,
+        "original_drill_rule": 6454791.040162446,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902024,
+      "training_seed": 12027,
+      "profit": 7610012.949465852,
+      "references": {
+        "best_tuned_drill_rule": 7502012.949465852,
+        "no_drill": 7610012.949465852,
+        "original_drill_rule": 6454791.040162446,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902024,
+      "training_seed": 12028,
+      "profit": 7610012.949465852,
+      "references": {
+        "best_tuned_drill_rule": 7502012.949465852,
+        "no_drill": 7610012.949465852,
+        "original_drill_rule": 6454791.040162446,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902025,
+      "training_seed": 12026,
+      "profit": -472693.41869988875,
+      "references": {
+        "best_tuned_drill_rule": -508693.41869988875,
+        "no_drill": -388693.4186998886,
+        "original_drill_rule": -520693.41869988875,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902025,
+      "training_seed": 12027,
+      "profit": -133547.93617199262,
+      "references": {
+        "best_tuned_drill_rule": -508693.41869988875,
+        "no_drill": -388693.4186998886,
+        "original_drill_rule": -520693.41869988875,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902025,
+      "training_seed": 12028,
+      "profit": -484693.41869988875,
+      "references": {
+        "best_tuned_drill_rule": -508693.41869988875,
+        "no_drill": -388693.4186998886,
+        "original_drill_rule": -520693.41869988875,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902026,
+      "training_seed": 12026,
+      "profit": 4998137.363513262,
+      "references": {
+        "best_tuned_drill_rule": 4888343.911201484,
+        "no_drill": 4998137.363513262,
+        "original_drill_rule": 4188008.2988783,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902026,
+      "training_seed": 12027,
+      "profit": 5464675.660802474,
+      "references": {
+        "best_tuned_drill_rule": 4888343.911201484,
+        "no_drill": 4998137.363513262,
+        "original_drill_rule": 4188008.2988783,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902026,
+      "training_seed": 12028,
+      "profit": 4998137.363513262,
+      "references": {
+        "best_tuned_drill_rule": 4888343.911201484,
+        "no_drill": 4998137.363513262,
+        "original_drill_rule": 4188008.2988783,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902027,
+      "training_seed": 12026,
+      "profit": 229848.43465498855,
+      "references": {
+        "best_tuned_drill_rule": 121848.43465498844,
+        "no_drill": 229848.43465498855,
+        "original_drill_rule": 273864.1988934097,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902027,
+      "training_seed": 12027,
+      "profit": 229848.43465498855,
+      "references": {
+        "best_tuned_drill_rule": 121848.43465498844,
+        "no_drill": 229848.43465498855,
+        "original_drill_rule": 273864.1988934097,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902027,
+      "training_seed": 12028,
+      "profit": 229848.43465498855,
+      "references": {
+        "best_tuned_drill_rule": 121848.43465498844,
+        "no_drill": 229848.43465498855,
+        "original_drill_rule": 273864.1988934097,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902028,
+      "training_seed": 12026,
+      "profit": 3687672.7699889536,
+      "references": {
+        "best_tuned_drill_rule": 3579672.7699889536,
+        "no_drill": 3699672.7699889536,
+        "original_drill_rule": 3531672.7699889536,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902028,
+      "training_seed": 12027,
+      "profit": 3663672.7699889536,
+      "references": {
+        "best_tuned_drill_rule": 3579672.7699889536,
+        "no_drill": 3699672.7699889536,
+        "original_drill_rule": 3531672.7699889536,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902028,
+      "training_seed": 12028,
+      "profit": 3627672.7699889536,
+      "references": {
+        "best_tuned_drill_rule": 3579672.7699889536,
+        "no_drill": 3699672.7699889536,
+        "original_drill_rule": 3531672.7699889536,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902029,
+      "training_seed": 12026,
+      "profit": 3326943.4502533507,
+      "references": {
+        "best_tuned_drill_rule": 3230943.4502533507,
+        "no_drill": 3326943.4502533507,
+        "original_drill_rule": 3456916.1379472436,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902029,
+      "training_seed": 12027,
+      "profit": 3326943.4502533507,
+      "references": {
+        "best_tuned_drill_rule": 3230943.4502533507,
+        "no_drill": 3326943.4502533507,
+        "original_drill_rule": 3456916.1379472436,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902029,
+      "training_seed": 12028,
+      "profit": 3326943.4502533507,
+      "references": {
+        "best_tuned_drill_rule": 3230943.4502533507,
+        "no_drill": 3326943.4502533507,
+        "original_drill_rule": 3456916.1379472436,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902030,
+      "training_seed": 12026,
+      "profit": 4158497.4151723194,
+      "references": {
+        "best_tuned_drill_rule": 4050497.4151723194,
+        "no_drill": 4158497.4151723194,
+        "original_drill_rule": 4115529.176546536,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902030,
+      "training_seed": 12027,
+      "profit": 4158497.4151723194,
+      "references": {
+        "best_tuned_drill_rule": 4050497.4151723194,
+        "no_drill": 4158497.4151723194,
+        "original_drill_rule": 4115529.176546536,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902030,
+      "training_seed": 12028,
+      "profit": 4134497.4151723194,
+      "references": {
+        "best_tuned_drill_rule": 4050497.4151723194,
+        "no_drill": 4158497.4151723194,
+        "original_drill_rule": 4115529.176546536,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902031,
+      "training_seed": 12026,
+      "profit": 3875151.9636726375,
+      "references": {
+        "best_tuned_drill_rule": 3755151.9636726375,
+        "no_drill": 3875151.9636726375,
+        "original_drill_rule": 3707151.9636726365,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902031,
+      "training_seed": 12027,
+      "profit": 3875151.9636726375,
+      "references": {
+        "best_tuned_drill_rule": 3755151.9636726375,
+        "no_drill": 3875151.9636726375,
+        "original_drill_rule": 3707151.9636726365,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902031,
+      "training_seed": 12028,
+      "profit": 3875151.9636726375,
+      "references": {
+        "best_tuned_drill_rule": 3755151.9636726375,
+        "no_drill": 3875151.9636726375,
+        "original_drill_rule": 3707151.9636726365,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902032,
+      "training_seed": 12026,
+      "profit": 3778773.739874042,
+      "references": {
+        "best_tuned_drill_rule": 3694773.739874042,
+        "no_drill": 3778773.739874042,
+        "original_drill_rule": 3654149.7033588956,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902032,
+      "training_seed": 12027,
+      "profit": 3778773.739874042,
+      "references": {
+        "best_tuned_drill_rule": 3694773.739874042,
+        "no_drill": 3778773.739874042,
+        "original_drill_rule": 3654149.7033588956,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902032,
+      "training_seed": 12028,
+      "profit": 3778773.739874042,
+      "references": {
+        "best_tuned_drill_rule": 3694773.739874042,
+        "no_drill": 3778773.739874042,
+        "original_drill_rule": 3654149.7033588956,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902033,
+      "training_seed": 12026,
+      "profit": 4041093.19867775,
+      "references": {
+        "best_tuned_drill_rule": 3945093.19867775,
+        "no_drill": 4041093.19867775,
+        "original_drill_rule": 3644186.924801123,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902033,
+      "training_seed": 12027,
+      "profit": 4041093.19867775,
+      "references": {
+        "best_tuned_drill_rule": 3945093.19867775,
+        "no_drill": 4041093.19867775,
+        "original_drill_rule": 3644186.924801123,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902033,
+      "training_seed": 12028,
+      "profit": 4041093.19867775,
+      "references": {
+        "best_tuned_drill_rule": 3945093.19867775,
+        "no_drill": 4041093.19867775,
+        "original_drill_rule": 3644186.924801123,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902034,
+      "training_seed": 12026,
+      "profit": 3583227.281978544,
+      "references": {
+        "best_tuned_drill_rule": 3475227.281978544,
+        "no_drill": 3583227.281978544,
+        "original_drill_rule": 3429155.4488124885,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902034,
+      "training_seed": 12027,
+      "profit": 3583227.281978544,
+      "references": {
+        "best_tuned_drill_rule": 3475227.281978544,
+        "no_drill": 3583227.281978544,
+        "original_drill_rule": 3429155.4488124885,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902034,
+      "training_seed": 12028,
+      "profit": 3583227.281978544,
+      "references": {
+        "best_tuned_drill_rule": 3475227.281978544,
+        "no_drill": 3583227.281978544,
+        "original_drill_rule": 3429155.4488124885,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902035,
+      "training_seed": 12026,
+      "profit": 6987778.894030499,
+      "references": {
+        "best_tuned_drill_rule": 6867778.894030499,
+        "no_drill": 6987778.894030499,
+        "original_drill_rule": 6819778.894030499,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902035,
+      "training_seed": 12027,
+      "profit": 6987778.894030499,
+      "references": {
+        "best_tuned_drill_rule": 6867778.894030499,
+        "no_drill": 6987778.894030499,
+        "original_drill_rule": 6819778.894030499,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902035,
+      "training_seed": 12028,
+      "profit": 6987778.894030499,
+      "references": {
+        "best_tuned_drill_rule": 6867778.894030499,
+        "no_drill": 6987778.894030499,
+        "original_drill_rule": 6819778.894030499,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902036,
+      "training_seed": 12026,
+      "profit": 3122818.13270406,
+      "references": {
+        "best_tuned_drill_rule": 3002818.1327040596,
+        "no_drill": 3122818.13270406,
+        "original_drill_rule": 2966818.1327040596,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902036,
+      "training_seed": 12027,
+      "profit": 3122818.13270406,
+      "references": {
+        "best_tuned_drill_rule": 3002818.1327040596,
+        "no_drill": 3122818.13270406,
+        "original_drill_rule": 2966818.1327040596,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902036,
+      "training_seed": 12028,
+      "profit": 3348896.788575617,
+      "references": {
+        "best_tuned_drill_rule": 3002818.1327040596,
+        "no_drill": 3122818.13270406,
+        "original_drill_rule": 2966818.1327040596,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902037,
+      "training_seed": 12026,
+      "profit": 2904402.9806597917,
+      "references": {
+        "best_tuned_drill_rule": 2808402.980659791,
+        "no_drill": 2904402.9806597917,
+        "original_drill_rule": 2741442.6067300895,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902037,
+      "training_seed": 12027,
+      "profit": 2904402.9806597917,
+      "references": {
+        "best_tuned_drill_rule": 2808402.980659791,
+        "no_drill": 2904402.9806597917,
+        "original_drill_rule": 2741442.6067300895,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902037,
+      "training_seed": 12028,
+      "profit": 2904402.9806597917,
+      "references": {
+        "best_tuned_drill_rule": 2808402.980659791,
+        "no_drill": 2904402.9806597917,
+        "original_drill_rule": 2741442.6067300895,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902038,
+      "training_seed": 12026,
+      "profit": 2531304.1185604744,
+      "references": {
+        "best_tuned_drill_rule": 2447304.118560475,
+        "no_drill": 2555304.1185604744,
+        "original_drill_rule": 2282756.7717817696,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902038,
+      "training_seed": 12027,
+      "profit": 2425866.5768510695,
+      "references": {
+        "best_tuned_drill_rule": 2447304.118560475,
+        "no_drill": 2555304.1185604744,
+        "original_drill_rule": 2282756.7717817696,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902038,
+      "training_seed": 12028,
+      "profit": 2375304.118560475,
+      "references": {
+        "best_tuned_drill_rule": 2447304.118560475,
+        "no_drill": 2555304.1185604744,
+        "original_drill_rule": 2282756.7717817696,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902039,
+      "training_seed": 12026,
+      "profit": 4575937.341369994,
+      "references": {
+        "best_tuned_drill_rule": 4479937.341369993,
+        "no_drill": 4575937.341369994,
+        "original_drill_rule": 4407937.341369994,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902039,
+      "training_seed": 12027,
+      "profit": 4575937.341369994,
+      "references": {
+        "best_tuned_drill_rule": 4479937.341369993,
+        "no_drill": 4575937.341369994,
+        "original_drill_rule": 4407937.341369994,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902039,
+      "training_seed": 12028,
+      "profit": 4575937.341369994,
+      "references": {
+        "best_tuned_drill_rule": 4479937.341369993,
+        "no_drill": 4575937.341369994,
+        "original_drill_rule": 4407937.341369994,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902040,
+      "training_seed": 12026,
+      "profit": 2502819.6681448678,
+      "references": {
+        "best_tuned_drill_rule": 2406819.6681448673,
+        "no_drill": 2502819.6681448678,
+        "original_drill_rule": 2334819.6681448673,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902040,
+      "training_seed": 12027,
+      "profit": 2502819.6681448678,
+      "references": {
+        "best_tuned_drill_rule": 2406819.6681448673,
+        "no_drill": 2502819.6681448678,
+        "original_drill_rule": 2334819.6681448673,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902040,
+      "training_seed": 12028,
+      "profit": 2502819.6681448678,
+      "references": {
+        "best_tuned_drill_rule": 2406819.6681448673,
+        "no_drill": 2502819.6681448678,
+        "original_drill_rule": 2334819.6681448673,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902041,
+      "training_seed": 12026,
+      "profit": 1735439.101548815,
+      "references": {
+        "best_tuned_drill_rule": 1651439.101548815,
+        "no_drill": 1735439.101548815,
+        "original_drill_rule": 1559922.0745320097,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902041,
+      "training_seed": 12027,
+      "profit": 1735439.101548815,
+      "references": {
+        "best_tuned_drill_rule": 1651439.101548815,
+        "no_drill": 1735439.101548815,
+        "original_drill_rule": 1559922.0745320097,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902041,
+      "training_seed": 12028,
+      "profit": 1735439.101548815,
+      "references": {
+        "best_tuned_drill_rule": 1651439.101548815,
+        "no_drill": 1735439.101548815,
+        "original_drill_rule": 1559922.0745320097,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902042,
+      "training_seed": 12026,
+      "profit": 3457828.5273036626,
+      "references": {
+        "best_tuned_drill_rule": 3349828.527303663,
+        "no_drill": 3457828.5273036626,
+        "original_drill_rule": 3266474.948664469,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902042,
+      "training_seed": 12027,
+      "profit": 3457828.5273036626,
+      "references": {
+        "best_tuned_drill_rule": 3349828.527303663,
+        "no_drill": 3457828.5273036626,
+        "original_drill_rule": 3266474.948664469,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902042,
+      "training_seed": 12028,
+      "profit": 3457828.5273036626,
+      "references": {
+        "best_tuned_drill_rule": 3349828.527303663,
+        "no_drill": 3457828.5273036626,
+        "original_drill_rule": 3266474.948664469,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902043,
+      "training_seed": 12026,
+      "profit": 5847848.904471129,
+      "references": {
+        "best_tuned_drill_rule": 5763848.904471129,
+        "no_drill": 5847848.904471129,
+        "original_drill_rule": 5788100.997711864,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902043,
+      "training_seed": 12027,
+      "profit": 5847848.904471129,
+      "references": {
+        "best_tuned_drill_rule": 5763848.904471129,
+        "no_drill": 5847848.904471129,
+        "original_drill_rule": 5788100.997711864,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902043,
+      "training_seed": 12028,
+      "profit": 5847848.904471129,
+      "references": {
+        "best_tuned_drill_rule": 5763848.904471129,
+        "no_drill": 5847848.904471129,
+        "original_drill_rule": 5788100.997711864,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902044,
+      "training_seed": 12026,
+      "profit": 2488973.142528701,
+      "references": {
+        "best_tuned_drill_rule": 2380973.142528702,
+        "no_drill": 2488973.142528701,
+        "original_drill_rule": 2399061.231128181,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902044,
+      "training_seed": 12027,
+      "profit": 2531061.2311281813,
+      "references": {
+        "best_tuned_drill_rule": 2380973.142528702,
+        "no_drill": 2488973.142528701,
+        "original_drill_rule": 2399061.231128181,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902044,
+      "training_seed": 12028,
+      "profit": 2392973.142528702,
+      "references": {
+        "best_tuned_drill_rule": 2380973.142528702,
+        "no_drill": 2488973.142528701,
+        "original_drill_rule": 2399061.231128181,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902045,
+      "training_seed": 12026,
+      "profit": 3231626.8815794275,
+      "references": {
+        "best_tuned_drill_rule": 3135626.8815794275,
+        "no_drill": 3231626.8815794275,
+        "original_drill_rule": 3097008.7405101145,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902045,
+      "training_seed": 12027,
+      "profit": 3231626.8815794275,
+      "references": {
+        "best_tuned_drill_rule": 3135626.8815794275,
+        "no_drill": 3231626.8815794275,
+        "original_drill_rule": 3097008.7405101145,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902045,
+      "training_seed": 12028,
+      "profit": 3231626.8815794275,
+      "references": {
+        "best_tuned_drill_rule": 3135626.8815794275,
+        "no_drill": 3231626.8815794275,
+        "original_drill_rule": 3097008.7405101145,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902046,
+      "training_seed": 12026,
+      "profit": 3884900.1916188137,
+      "references": {
+        "best_tuned_drill_rule": 3800900.1916188137,
+        "no_drill": 3884900.1916188137,
+        "original_drill_rule": 4141254.6159912115,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902046,
+      "training_seed": 12027,
+      "profit": 3884900.1916188137,
+      "references": {
+        "best_tuned_drill_rule": 3800900.1916188137,
+        "no_drill": 3884900.1916188137,
+        "original_drill_rule": 4141254.6159912115,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902046,
+      "training_seed": 12028,
+      "profit": 3884900.1916188137,
+      "references": {
+        "best_tuned_drill_rule": 3800900.1916188137,
+        "no_drill": 3884900.1916188137,
+        "original_drill_rule": 4141254.6159912115,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902047,
+      "training_seed": 12026,
+      "profit": 1881575.5298801777,
+      "references": {
+        "best_tuned_drill_rule": 1785575.5298801782,
+        "no_drill": 1881575.5298801777,
+        "original_drill_rule": 1713575.529880178,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902047,
+      "training_seed": 12027,
+      "profit": 1881575.5298801777,
+      "references": {
+        "best_tuned_drill_rule": 1785575.5298801782,
+        "no_drill": 1881575.5298801777,
+        "original_drill_rule": 1713575.529880178,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902047,
+      "training_seed": 12028,
+      "profit": 1761575.529880178,
+      "references": {
+        "best_tuned_drill_rule": 1785575.5298801782,
+        "no_drill": 1881575.5298801777,
+        "original_drill_rule": 1713575.529880178,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902048,
+      "training_seed": 12026,
+      "profit": 1571576.3198886742,
+      "references": {
+        "best_tuned_drill_rule": 976638.5844890872,
+        "no_drill": 1571576.3198886742,
+        "original_drill_rule": 940638.5844890872,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902048,
+      "training_seed": 12027,
+      "profit": 1571576.3198886742,
+      "references": {
+        "best_tuned_drill_rule": 976638.5844890872,
+        "no_drill": 1571576.3198886742,
+        "original_drill_rule": 940638.5844890872,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902048,
+      "training_seed": 12028,
+      "profit": 1571576.3198886742,
+      "references": {
+        "best_tuned_drill_rule": 976638.5844890872,
+        "no_drill": 1571576.3198886742,
+        "original_drill_rule": 940638.5844890872,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902049,
+      "training_seed": 12026,
+      "profit": 4769950.985132979,
+      "references": {
+        "best_tuned_drill_rule": 4649950.985132979,
+        "no_drill": 4769950.985132979,
+        "original_drill_rule": 5166382.748523869,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902049,
+      "training_seed": 12027,
+      "profit": 4769950.985132979,
+      "references": {
+        "best_tuned_drill_rule": 4649950.985132979,
+        "no_drill": 4769950.985132979,
+        "original_drill_rule": 5166382.748523869,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902049,
+      "training_seed": 12028,
+      "profit": 4769950.985132979,
+      "references": {
+        "best_tuned_drill_rule": 4649950.985132979,
+        "no_drill": 4769950.985132979,
+        "original_drill_rule": 5166382.748523869,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902050,
+      "training_seed": 12026,
+      "profit": 4039384.7570232456,
+      "references": {
+        "best_tuned_drill_rule": 3931384.7570232456,
+        "no_drill": 4039384.7570232456,
+        "original_drill_rule": 4815083.9676392265,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902050,
+      "training_seed": 12027,
+      "profit": 4039384.7570232456,
+      "references": {
+        "best_tuned_drill_rule": 3931384.7570232456,
+        "no_drill": 4039384.7570232456,
+        "original_drill_rule": 4815083.9676392265,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902050,
+      "training_seed": 12028,
+      "profit": 4039384.7570232456,
+      "references": {
+        "best_tuned_drill_rule": 3931384.7570232456,
+        "no_drill": 4039384.7570232456,
+        "original_drill_rule": 4815083.9676392265,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902051,
+      "training_seed": 12026,
+      "profit": 6819715.937369559,
+      "references": {
+        "best_tuned_drill_rule": 6735715.937369559,
+        "no_drill": 6819715.937369559,
+        "original_drill_rule": 7523454.281421954,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902051,
+      "training_seed": 12027,
+      "profit": 6819715.937369559,
+      "references": {
+        "best_tuned_drill_rule": 6735715.937369559,
+        "no_drill": 6819715.937369559,
+        "original_drill_rule": 7523454.281421954,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902051,
+      "training_seed": 12028,
+      "profit": 6819715.937369559,
+      "references": {
+        "best_tuned_drill_rule": 6735715.937369559,
+        "no_drill": 6819715.937369559,
+        "original_drill_rule": 7523454.281421954,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902052,
+      "training_seed": 12026,
+      "profit": 192611.7018262471,
+      "references": {
+        "best_tuned_drill_rule": 96611.7018262471,
+        "no_drill": 192611.7018262471,
+        "original_drill_rule": 1461.8015388624917,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902052,
+      "training_seed": 12027,
+      "profit": 192611.7018262471,
+      "references": {
+        "best_tuned_drill_rule": 96611.7018262471,
+        "no_drill": 192611.7018262471,
+        "original_drill_rule": 1461.8015388624917,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902052,
+      "training_seed": 12028,
+      "profit": 192611.7018262471,
+      "references": {
+        "best_tuned_drill_rule": 96611.7018262471,
+        "no_drill": 192611.7018262471,
+        "original_drill_rule": 1461.8015388624917,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902053,
+      "training_seed": 12026,
+      "profit": 3777757.5809424436,
+      "references": {
+        "best_tuned_drill_rule": 3657757.5809424436,
+        "no_drill": 3777757.5809424436,
+        "original_drill_rule": 3468446.329740639,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902053,
+      "training_seed": 12027,
+      "profit": 3777757.5809424436,
+      "references": {
+        "best_tuned_drill_rule": 3657757.5809424436,
+        "no_drill": 3777757.5809424436,
+        "original_drill_rule": 3468446.329740639,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902053,
+      "training_seed": 12028,
+      "profit": 3777757.5809424436,
+      "references": {
+        "best_tuned_drill_rule": 3657757.5809424436,
+        "no_drill": 3777757.5809424436,
+        "original_drill_rule": 3468446.329740639,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902054,
+      "training_seed": 12026,
+      "profit": 2648395.44426783,
+      "references": {
+        "best_tuned_drill_rule": 2564395.44426783,
+        "no_drill": 2648395.44426783,
+        "original_drill_rule": 2476811.869701312,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902054,
+      "training_seed": 12027,
+      "profit": 2648395.44426783,
+      "references": {
+        "best_tuned_drill_rule": 2564395.44426783,
+        "no_drill": 2648395.44426783,
+        "original_drill_rule": 2476811.869701312,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902054,
+      "training_seed": 12028,
+      "profit": 2648395.44426783,
+      "references": {
+        "best_tuned_drill_rule": 2564395.44426783,
+        "no_drill": 2648395.44426783,
+        "original_drill_rule": 2476811.869701312,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902055,
+      "training_seed": 12026,
+      "profit": 1134162.1811863559,
+      "references": {
+        "best_tuned_drill_rule": 772389.0324789595,
+        "no_drill": 1134162.1811863559,
+        "original_drill_rule": 944001.1953354713,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902055,
+      "training_seed": 12027,
+      "profit": 1110162.181186356,
+      "references": {
+        "best_tuned_drill_rule": 772389.0324789595,
+        "no_drill": 1134162.1811863559,
+        "original_drill_rule": 944001.1953354713,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902055,
+      "training_seed": 12028,
+      "profit": 966162.1811863563,
+      "references": {
+        "best_tuned_drill_rule": 772389.0324789595,
+        "no_drill": 1134162.1811863559,
+        "original_drill_rule": 944001.1953354713,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902056,
+      "training_seed": 12026,
+      "profit": 3404685.3849631175,
+      "references": {
+        "best_tuned_drill_rule": 3159887.728390478,
+        "no_drill": 3404685.3849631175,
+        "original_drill_rule": 3131754.753081233,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902056,
+      "training_seed": 12027,
+      "profit": 3404685.3849631175,
+      "references": {
+        "best_tuned_drill_rule": 3159887.728390478,
+        "no_drill": 3404685.3849631175,
+        "original_drill_rule": 3131754.753081233,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902056,
+      "training_seed": 12028,
+      "profit": 3404685.3849631175,
+      "references": {
+        "best_tuned_drill_rule": 3159887.728390478,
+        "no_drill": 3404685.3849631175,
+        "original_drill_rule": 3131754.753081233,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902057,
+      "training_seed": 12026,
+      "profit": 5179606.47900994,
+      "references": {
+        "best_tuned_drill_rule": 5071606.47900994,
+        "no_drill": 5179606.47900994,
+        "original_drill_rule": 5011606.47900994,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902057,
+      "training_seed": 12027,
+      "profit": 5155606.47900994,
+      "references": {
+        "best_tuned_drill_rule": 5071606.47900994,
+        "no_drill": 5179606.47900994,
+        "original_drill_rule": 5011606.47900994,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902057,
+      "training_seed": 12028,
+      "profit": 5179606.47900994,
+      "references": {
+        "best_tuned_drill_rule": 5071606.47900994,
+        "no_drill": 5179606.47900994,
+        "original_drill_rule": 5011606.47900994,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902058,
+      "training_seed": 12026,
+      "profit": 996014.2214485486,
+      "references": {
+        "best_tuned_drill_rule": 981973.7357408631,
+        "no_drill": 1032014.2214485486,
+        "original_drill_rule": 935517.0154342173,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902058,
+      "training_seed": 12027,
+      "profit": 1470735.9061575192,
+      "references": {
+        "best_tuned_drill_rule": 981973.7357408631,
+        "no_drill": 1032014.2214485486,
+        "original_drill_rule": 935517.0154342173,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902058,
+      "training_seed": 12028,
+      "profit": 912014.2214485484,
+      "references": {
+        "best_tuned_drill_rule": 981973.7357408631,
+        "no_drill": 1032014.2214485486,
+        "original_drill_rule": 935517.0154342173,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902059,
+      "training_seed": 12026,
+      "profit": 631871.894953255,
+      "references": {
+        "best_tuned_drill_rule": -198231.6083259267,
+        "no_drill": 631871.894953255,
+        "original_drill_rule": -210231.60832592676,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902059,
+      "training_seed": 12027,
+      "profit": 631871.894953255,
+      "references": {
+        "best_tuned_drill_rule": -198231.6083259267,
+        "no_drill": 631871.894953255,
+        "original_drill_rule": -210231.60832592676,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902059,
+      "training_seed": 12028,
+      "profit": 631871.894953255,
+      "references": {
+        "best_tuned_drill_rule": -198231.6083259267,
+        "no_drill": 631871.894953255,
+        "original_drill_rule": -210231.60832592676,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902060,
+      "training_seed": 12026,
+      "profit": 56267.08770468939,
+      "references": {
+        "best_tuned_drill_rule": -35298.88406543457,
+        "no_drill": 56267.08770468939,
+        "original_drill_rule": -71298.8840654346,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902060,
+      "training_seed": 12027,
+      "profit": 56267.08770468939,
+      "references": {
+        "best_tuned_drill_rule": -35298.88406543457,
+        "no_drill": 56267.08770468939,
+        "original_drill_rule": -71298.8840654346,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902060,
+      "training_seed": 12028,
+      "profit": 56267.08770468939,
+      "references": {
+        "best_tuned_drill_rule": -35298.88406543457,
+        "no_drill": 56267.08770468939,
+        "original_drill_rule": -71298.8840654346,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902061,
+      "training_seed": 12026,
+      "profit": 3640560.4014055994,
+      "references": {
+        "best_tuned_drill_rule": 3544560.4014056,
+        "no_drill": 3640560.4014055994,
+        "original_drill_rule": 5030526.435390266,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902061,
+      "training_seed": 12027,
+      "profit": 3640560.4014055994,
+      "references": {
+        "best_tuned_drill_rule": 3544560.4014056,
+        "no_drill": 3640560.4014055994,
+        "original_drill_rule": 5030526.435390266,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902061,
+      "training_seed": 12028,
+      "profit": 3640560.4014055994,
+      "references": {
+        "best_tuned_drill_rule": 3544560.4014056,
+        "no_drill": 3640560.4014055994,
+        "original_drill_rule": 5030526.435390266,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902062,
+      "training_seed": 12026,
+      "profit": 1182508.011777703,
+      "references": {
+        "best_tuned_drill_rule": 1074508.0117777034,
+        "no_drill": 1182508.011777703,
+        "original_drill_rule": 1287613.5343844842,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902062,
+      "training_seed": 12027,
+      "profit": 1182508.011777703,
+      "references": {
+        "best_tuned_drill_rule": 1074508.0117777034,
+        "no_drill": 1182508.011777703,
+        "original_drill_rule": 1287613.5343844842,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902062,
+      "training_seed": 12028,
+      "profit": 1182508.011777703,
+      "references": {
+        "best_tuned_drill_rule": 1074508.0117777034,
+        "no_drill": 1182508.011777703,
+        "original_drill_rule": 1287613.5343844842,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902063,
+      "training_seed": 12026,
+      "profit": 4066724.9976500287,
+      "references": {
+        "best_tuned_drill_rule": 3970724.9976500287,
+        "no_drill": 4066724.9976500287,
+        "original_drill_rule": 4033225.0705823656,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902063,
+      "training_seed": 12027,
+      "profit": 4066724.9976500287,
+      "references": {
+        "best_tuned_drill_rule": 3970724.9976500287,
+        "no_drill": 4066724.9976500287,
+        "original_drill_rule": 4033225.0705823656,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902063,
+      "training_seed": 12028,
+      "profit": 4066724.9976500287,
+      "references": {
+        "best_tuned_drill_rule": 3970724.9976500287,
+        "no_drill": 4066724.9976500287,
+        "original_drill_rule": 4033225.0705823656,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902064,
+      "training_seed": 12026,
+      "profit": 5053098.860185454,
+      "references": {
+        "best_tuned_drill_rule": 4945098.8601854555,
+        "no_drill": 5053098.860185454,
+        "original_drill_rule": 4862550.669476956,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902064,
+      "training_seed": 12027,
+      "profit": 5053098.860185454,
+      "references": {
+        "best_tuned_drill_rule": 4945098.8601854555,
+        "no_drill": 5053098.860185454,
+        "original_drill_rule": 4862550.669476956,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902064,
+      "training_seed": 12028,
+      "profit": 5053098.860185454,
+      "references": {
+        "best_tuned_drill_rule": 4945098.8601854555,
+        "no_drill": 5053098.860185454,
+        "original_drill_rule": 4862550.669476956,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902065,
+      "training_seed": 12026,
+      "profit": 100638.89792571489,
+      "references": {
+        "best_tuned_drill_rule": -215632.0128603657,
+        "no_drill": 112638.89792571492,
+        "original_drill_rule": -418667.65536738996,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902065,
+      "training_seed": 12027,
+      "profit": 112638.89792571492,
+      "references": {
+        "best_tuned_drill_rule": -215632.0128603657,
+        "no_drill": 112638.89792571492,
+        "original_drill_rule": -418667.65536738996,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902065,
+      "training_seed": 12028,
+      "profit": 100638.89792571489,
+      "references": {
+        "best_tuned_drill_rule": -215632.0128603657,
+        "no_drill": 112638.89792571492,
+        "original_drill_rule": -418667.65536738996,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902066,
+      "training_seed": 12026,
+      "profit": 3482365.0876221806,
+      "references": {
+        "best_tuned_drill_rule": 3386365.0876221806,
+        "no_drill": 3482365.0876221806,
+        "original_drill_rule": 3806730.303370709,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902066,
+      "training_seed": 12027,
+      "profit": 3482365.0876221806,
+      "references": {
+        "best_tuned_drill_rule": 3386365.0876221806,
+        "no_drill": 3482365.0876221806,
+        "original_drill_rule": 3806730.303370709,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902066,
+      "training_seed": 12028,
+      "profit": 3482365.0876221806,
+      "references": {
+        "best_tuned_drill_rule": 3386365.0876221806,
+        "no_drill": 3482365.0876221806,
+        "original_drill_rule": 3806730.303370709,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902067,
+      "training_seed": 12026,
+      "profit": 2998632.090235572,
+      "references": {
+        "best_tuned_drill_rule": 2914632.090235572,
+        "no_drill": 2998632.090235572,
+        "original_drill_rule": 2818632.090235573,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902067,
+      "training_seed": 12027,
+      "profit": 2998632.090235572,
+      "references": {
+        "best_tuned_drill_rule": 2914632.090235572,
+        "no_drill": 2998632.090235572,
+        "original_drill_rule": 2818632.090235573,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902067,
+      "training_seed": 12028,
+      "profit": 2998632.090235572,
+      "references": {
+        "best_tuned_drill_rule": 2914632.090235572,
+        "no_drill": 2998632.090235572,
+        "original_drill_rule": 2818632.090235573,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902068,
+      "training_seed": 12026,
+      "profit": 3602041.0720655713,
+      "references": {
+        "best_tuned_drill_rule": 1381585.3639774076,
+        "no_drill": 3614041.0720655713,
+        "original_drill_rule": 1369585.3639774076,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902068,
+      "training_seed": 12027,
+      "profit": 3398041.0720655713,
+      "references": {
+        "best_tuned_drill_rule": 1381585.3639774076,
+        "no_drill": 3614041.0720655713,
+        "original_drill_rule": 1369585.3639774076,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902068,
+      "training_seed": 12028,
+      "profit": 3105723.9596025436,
+      "references": {
+        "best_tuned_drill_rule": 1381585.3639774076,
+        "no_drill": 3614041.0720655713,
+        "original_drill_rule": 1369585.3639774076,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902069,
+      "training_seed": 12026,
+      "profit": 3412680.3018315267,
+      "references": {
+        "best_tuned_drill_rule": 3316680.3018315267,
+        "no_drill": 3412680.3018315267,
+        "original_drill_rule": 3175120.129112729,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902069,
+      "training_seed": 12027,
+      "profit": 3376680.3018315267,
+      "references": {
+        "best_tuned_drill_rule": 3316680.3018315267,
+        "no_drill": 3412680.3018315267,
+        "original_drill_rule": 3175120.129112729,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902069,
+      "training_seed": 12028,
+      "profit": 3221824.279673594,
+      "references": {
+        "best_tuned_drill_rule": 3316680.3018315267,
+        "no_drill": 3412680.3018315267,
+        "original_drill_rule": 3175120.129112729,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902070,
+      "training_seed": 12026,
+      "profit": 5709811.22778504,
+      "references": {
+        "best_tuned_drill_rule": 5661811.22778504,
+        "no_drill": 5757811.22778504,
+        "original_drill_rule": 5589811.227785041,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902070,
+      "training_seed": 12027,
+      "profit": 5709811.22778504,
+      "references": {
+        "best_tuned_drill_rule": 5661811.22778504,
+        "no_drill": 5757811.22778504,
+        "original_drill_rule": 5589811.227785041,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902070,
+      "training_seed": 12028,
+      "profit": 5721811.22778504,
+      "references": {
+        "best_tuned_drill_rule": 5661811.22778504,
+        "no_drill": 5757811.22778504,
+        "original_drill_rule": 5589811.227785041,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902071,
+      "training_seed": 12026,
+      "profit": 583540.224220621,
+      "references": {
+        "best_tuned_drill_rule": 3385985.9539258177,
+        "no_drill": 583540.224220621,
+        "original_drill_rule": 3313985.9539258177,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902071,
+      "training_seed": 12027,
+      "profit": 583540.224220621,
+      "references": {
+        "best_tuned_drill_rule": 3385985.9539258177,
+        "no_drill": 583540.224220621,
+        "original_drill_rule": 3313985.9539258177,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902071,
+      "training_seed": 12028,
+      "profit": 583540.224220621,
+      "references": {
+        "best_tuned_drill_rule": 3385985.9539258177,
+        "no_drill": 583540.224220621,
+        "original_drill_rule": 3313985.9539258177,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902072,
+      "training_seed": 12026,
+      "profit": 3173866.6880870955,
+      "references": {
+        "best_tuned_drill_rule": 3016601.784306674,
+        "no_drill": 3173866.6880870955,
+        "original_drill_rule": 2956601.7843066733,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902072,
+      "training_seed": 12027,
+      "profit": 3142196.51652604,
+      "references": {
+        "best_tuned_drill_rule": 3016601.784306674,
+        "no_drill": 3173866.6880870955,
+        "original_drill_rule": 2956601.7843066733,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902072,
+      "training_seed": 12028,
+      "profit": 1679829.6216914374,
+      "references": {
+        "best_tuned_drill_rule": 3016601.784306674,
+        "no_drill": 3173866.6880870955,
+        "original_drill_rule": 2956601.7843066733,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902073,
+      "training_seed": 12026,
+      "profit": 641379.070894345,
+      "references": {
+        "best_tuned_drill_rule": 533379.0708943447,
+        "no_drill": 641379.070894345,
+        "original_drill_rule": 485379.07089434465,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902073,
+      "training_seed": 12027,
+      "profit": 593379.070894345,
+      "references": {
+        "best_tuned_drill_rule": 533379.0708943447,
+        "no_drill": 641379.070894345,
+        "original_drill_rule": 485379.07089434465,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902073,
+      "training_seed": 12028,
+      "profit": 641379.070894345,
+      "references": {
+        "best_tuned_drill_rule": 533379.0708943447,
+        "no_drill": 641379.070894345,
+        "original_drill_rule": 485379.07089434465,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902074,
+      "training_seed": 12026,
+      "profit": 2019963.770567096,
+      "references": {
+        "best_tuned_drill_rule": 1923963.770567096,
+        "no_drill": 2019963.770567096,
+        "original_drill_rule": 1863963.770567096,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902074,
+      "training_seed": 12027,
+      "profit": 2019963.770567096,
+      "references": {
+        "best_tuned_drill_rule": 1923963.770567096,
+        "no_drill": 2019963.770567096,
+        "original_drill_rule": 1863963.770567096,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902074,
+      "training_seed": 12028,
+      "profit": 2019963.770567096,
+      "references": {
+        "best_tuned_drill_rule": 1923963.770567096,
+        "no_drill": 2019963.770567096,
+        "original_drill_rule": 1863963.770567096,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902075,
+      "training_seed": 12026,
+      "profit": 1971688.215812096,
+      "references": {
+        "best_tuned_drill_rule": 1758877.0729806079,
+        "no_drill": 1971688.215812096,
+        "original_drill_rule": 1674877.0729806079,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902075,
+      "training_seed": 12027,
+      "profit": 1971688.215812096,
+      "references": {
+        "best_tuned_drill_rule": 1758877.0729806079,
+        "no_drill": 1971688.215812096,
+        "original_drill_rule": 1674877.0729806079,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902075,
+      "training_seed": 12028,
+      "profit": 1971688.215812096,
+      "references": {
+        "best_tuned_drill_rule": 1758877.0729806079,
+        "no_drill": 1971688.215812096,
+        "original_drill_rule": 1674877.0729806079,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902076,
+      "training_seed": 12026,
+      "profit": 569846.3087209727,
+      "references": {
+        "best_tuned_drill_rule": 518046.53102245554,
+        "no_drill": 653846.3087209725,
+        "original_drill_rule": 470046.53102245554,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902076,
+      "training_seed": 12027,
+      "profit": 1091062.9783961817,
+      "references": {
+        "best_tuned_drill_rule": 518046.53102245554,
+        "no_drill": 653846.3087209725,
+        "original_drill_rule": 470046.53102245554,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902076,
+      "training_seed": 12028,
+      "profit": 389846.30872097274,
+      "references": {
+        "best_tuned_drill_rule": 518046.53102245554,
+        "no_drill": 653846.3087209725,
+        "original_drill_rule": 470046.53102245554,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902077,
+      "training_seed": 12026,
+      "profit": 3870970.8359905616,
+      "references": {
+        "best_tuned_drill_rule": 3774970.835990562,
+        "no_drill": 3870970.8359905616,
+        "original_drill_rule": 3596505.9984860863,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902077,
+      "training_seed": 12027,
+      "profit": 3870970.8359905616,
+      "references": {
+        "best_tuned_drill_rule": 3774970.835990562,
+        "no_drill": 3870970.8359905616,
+        "original_drill_rule": 3596505.9984860863,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902077,
+      "training_seed": 12028,
+      "profit": 3870970.8359905616,
+      "references": {
+        "best_tuned_drill_rule": 3774970.835990562,
+        "no_drill": 3870970.8359905616,
+        "original_drill_rule": 3596505.9984860863,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902078,
+      "training_seed": 12026,
+      "profit": 111813.58968205968,
+      "references": {
+        "best_tuned_drill_rule": 25874.028051085537,
+        "no_drill": 111813.58968205968,
+        "original_drill_rule": 127453.62088314345,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902078,
+      "training_seed": 12027,
+      "profit": 111813.58968205968,
+      "references": {
+        "best_tuned_drill_rule": 25874.028051085537,
+        "no_drill": 111813.58968205968,
+        "original_drill_rule": 127453.62088314345,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902078,
+      "training_seed": 12028,
+      "profit": 111813.58968205968,
+      "references": {
+        "best_tuned_drill_rule": 25874.028051085537,
+        "no_drill": 111813.58968205968,
+        "original_drill_rule": 127453.62088314345,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902079,
+      "training_seed": 12026,
+      "profit": 6684969.146567465,
+      "references": {
+        "best_tuned_drill_rule": 6588969.146567463,
+        "no_drill": 6684969.146567465,
+        "original_drill_rule": 6516969.146567463,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902079,
+      "training_seed": 12027,
+      "profit": 6684969.146567465,
+      "references": {
+        "best_tuned_drill_rule": 6588969.146567463,
+        "no_drill": 6684969.146567465,
+        "original_drill_rule": 6516969.146567463,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902079,
+      "training_seed": 12028,
+      "profit": 6684969.146567465,
+      "references": {
+        "best_tuned_drill_rule": 6588969.146567463,
+        "no_drill": 6684969.146567465,
+        "original_drill_rule": 6516969.146567463,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902080,
+      "training_seed": 12026,
+      "profit": 4889852.143075418,
+      "references": {
+        "best_tuned_drill_rule": 4805852.143075418,
+        "no_drill": 4889852.143075418,
+        "original_drill_rule": 4769717.006884569,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902080,
+      "training_seed": 12027,
+      "profit": 4889852.143075418,
+      "references": {
+        "best_tuned_drill_rule": 4805852.143075418,
+        "no_drill": 4889852.143075418,
+        "original_drill_rule": 4769717.006884569,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902080,
+      "training_seed": 12028,
+      "profit": 4889852.143075418,
+      "references": {
+        "best_tuned_drill_rule": 4805852.143075418,
+        "no_drill": 4889852.143075418,
+        "original_drill_rule": 4769717.006884569,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902081,
+      "training_seed": 12026,
+      "profit": 4106101.991101763,
+      "references": {
+        "best_tuned_drill_rule": 4010101.991101763,
+        "no_drill": 4106101.991101763,
+        "original_drill_rule": 3963256.1293534474,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902081,
+      "training_seed": 12027,
+      "profit": 4106101.991101763,
+      "references": {
+        "best_tuned_drill_rule": 4010101.991101763,
+        "no_drill": 4106101.991101763,
+        "original_drill_rule": 3963256.1293534474,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902081,
+      "training_seed": 12028,
+      "profit": 4106101.991101763,
+      "references": {
+        "best_tuned_drill_rule": 4010101.991101763,
+        "no_drill": 4106101.991101763,
+        "original_drill_rule": 3963256.1293534474,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902082,
+      "training_seed": 12026,
+      "profit": 977028.0354633053,
+      "references": {
+        "best_tuned_drill_rule": 881028.0354633053,
+        "no_drill": 977028.0354633053,
+        "original_drill_rule": 809028.0354633053,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902082,
+      "training_seed": 12027,
+      "profit": 929028.0354633053,
+      "references": {
+        "best_tuned_drill_rule": 881028.0354633053,
+        "no_drill": 977028.0354633053,
+        "original_drill_rule": 809028.0354633053,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902082,
+      "training_seed": 12028,
+      "profit": 827926.365774494,
+      "references": {
+        "best_tuned_drill_rule": 881028.0354633053,
+        "no_drill": 977028.0354633053,
+        "original_drill_rule": 809028.0354633053,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902083,
+      "training_seed": 12026,
+      "profit": 4758978.867842592,
+      "references": {
+        "best_tuned_drill_rule": 4662978.867842592,
+        "no_drill": 4758978.867842592,
+        "original_drill_rule": 4410740.632793968,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902083,
+      "training_seed": 12027,
+      "profit": 4758978.867842592,
+      "references": {
+        "best_tuned_drill_rule": 4662978.867842592,
+        "no_drill": 4758978.867842592,
+        "original_drill_rule": 4410740.632793968,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902083,
+      "training_seed": 12028,
+      "profit": 4614978.867842592,
+      "references": {
+        "best_tuned_drill_rule": 4662978.867842592,
+        "no_drill": 4758978.867842592,
+        "original_drill_rule": 4410740.632793968,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902084,
+      "training_seed": 12026,
+      "profit": 620542.8147501034,
+      "references": {
+        "best_tuned_drill_rule": 500542.81475010345,
+        "no_drill": 620542.8147501034,
+        "original_drill_rule": 538182.6392862475,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902084,
+      "training_seed": 12027,
+      "profit": 620542.8147501034,
+      "references": {
+        "best_tuned_drill_rule": 500542.81475010345,
+        "no_drill": 620542.8147501034,
+        "original_drill_rule": 538182.6392862475,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902084,
+      "training_seed": 12028,
+      "profit": 620542.8147501034,
+      "references": {
+        "best_tuned_drill_rule": 500542.81475010345,
+        "no_drill": 620542.8147501034,
+        "original_drill_rule": 538182.6392862475,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902085,
+      "training_seed": 12026,
+      "profit": 1320054.5786902327,
+      "references": {
+        "best_tuned_drill_rule": 1200054.5786902327,
+        "no_drill": 1320054.5786902327,
+        "original_drill_rule": 1270573.7151625603,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902085,
+      "training_seed": 12027,
+      "profit": 1320054.5786902327,
+      "references": {
+        "best_tuned_drill_rule": 1200054.5786902327,
+        "no_drill": 1320054.5786902327,
+        "original_drill_rule": 1270573.7151625603,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902085,
+      "training_seed": 12028,
+      "profit": 1320054.5786902327,
+      "references": {
+        "best_tuned_drill_rule": 1200054.5786902327,
+        "no_drill": 1320054.5786902327,
+        "original_drill_rule": 1270573.7151625603,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902086,
+      "training_seed": 12026,
+      "profit": 1835943.34753073,
+      "references": {
+        "best_tuned_drill_rule": 1650591.6236217995,
+        "no_drill": 1835943.34753073,
+        "original_drill_rule": 1590591.6236217993,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902086,
+      "training_seed": 12027,
+      "profit": 1835943.34753073,
+      "references": {
+        "best_tuned_drill_rule": 1650591.6236217995,
+        "no_drill": 1835943.34753073,
+        "original_drill_rule": 1590591.6236217993,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902086,
+      "training_seed": 12028,
+      "profit": 1835943.34753073,
+      "references": {
+        "best_tuned_drill_rule": 1650591.6236217995,
+        "no_drill": 1835943.34753073,
+        "original_drill_rule": 1590591.6236217993,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902087,
+      "training_seed": 12026,
+      "profit": 4780130.087864701,
+      "references": {
+        "best_tuned_drill_rule": 4696130.0878647,
+        "no_drill": 4780130.087864701,
+        "original_drill_rule": 4855057.59790179,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902087,
+      "training_seed": 12027,
+      "profit": 4780130.087864701,
+      "references": {
+        "best_tuned_drill_rule": 4696130.0878647,
+        "no_drill": 4780130.087864701,
+        "original_drill_rule": 4855057.59790179,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902087,
+      "training_seed": 12028,
+      "profit": 4780130.087864701,
+      "references": {
+        "best_tuned_drill_rule": 4696130.0878647,
+        "no_drill": 4780130.087864701,
+        "original_drill_rule": 4855057.59790179,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902088,
+      "training_seed": 12026,
+      "profit": 5279121.389182381,
+      "references": {
+        "best_tuned_drill_rule": 5195121.389182381,
+        "no_drill": 5315121.389182383,
+        "original_drill_rule": 5147121.389182381,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902088,
+      "training_seed": 12027,
+      "profit": 5171121.389182381,
+      "references": {
+        "best_tuned_drill_rule": 5195121.389182381,
+        "no_drill": 5315121.389182383,
+        "original_drill_rule": 5147121.389182381,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902088,
+      "training_seed": 12028,
+      "profit": 5135121.389182381,
+      "references": {
+        "best_tuned_drill_rule": 5195121.389182381,
+        "no_drill": 5315121.389182383,
+        "original_drill_rule": 5147121.389182381,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902089,
+      "training_seed": 12026,
+      "profit": 3089552.798648632,
+      "references": {
+        "best_tuned_drill_rule": 2981552.798648632,
+        "no_drill": 3089552.798648632,
+        "original_drill_rule": 2921552.7986486326,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902089,
+      "training_seed": 12027,
+      "profit": 3089552.798648632,
+      "references": {
+        "best_tuned_drill_rule": 2981552.798648632,
+        "no_drill": 3089552.798648632,
+        "original_drill_rule": 2921552.7986486326,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902089,
+      "training_seed": 12028,
+      "profit": 3089552.798648632,
+      "references": {
+        "best_tuned_drill_rule": 2981552.798648632,
+        "no_drill": 3089552.798648632,
+        "original_drill_rule": 2921552.7986486326,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902090,
+      "training_seed": 12026,
+      "profit": 1931918.2369569025,
+      "references": {
+        "best_tuned_drill_rule": 1835918.2369569028,
+        "no_drill": 1931918.2369569025,
+        "original_drill_rule": 2626166.7679814845,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902090,
+      "training_seed": 12027,
+      "profit": 1931918.2369569025,
+      "references": {
+        "best_tuned_drill_rule": 1835918.2369569028,
+        "no_drill": 1931918.2369569025,
+        "original_drill_rule": 2626166.7679814845,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902090,
+      "training_seed": 12028,
+      "profit": 1931918.2369569025,
+      "references": {
+        "best_tuned_drill_rule": 1835918.2369569028,
+        "no_drill": 1931918.2369569025,
+        "original_drill_rule": 2626166.7679814845,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902091,
+      "training_seed": 12026,
+      "profit": 2098918.88888886,
+      "references": {
+        "best_tuned_drill_rule": 2014918.8888888606,
+        "no_drill": 2098918.88888886,
+        "original_drill_rule": 2026086.958210528,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902091,
+      "training_seed": 12027,
+      "profit": 2098918.88888886,
+      "references": {
+        "best_tuned_drill_rule": 2014918.8888888606,
+        "no_drill": 2098918.88888886,
+        "original_drill_rule": 2026086.958210528,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902091,
+      "training_seed": 12028,
+      "profit": 2074918.8888888606,
+      "references": {
+        "best_tuned_drill_rule": 2014918.8888888606,
+        "no_drill": 2098918.88888886,
+        "original_drill_rule": 2026086.958210528,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902092,
+      "training_seed": 12026,
+      "profit": 1903575.4904018026,
+      "references": {
+        "best_tuned_drill_rule": 1403532.3995713433,
+        "no_drill": 1903575.4904018026,
+        "original_drill_rule": 1367532.3995713433,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902092,
+      "training_seed": 12027,
+      "profit": 1879575.4904018026,
+      "references": {
+        "best_tuned_drill_rule": 1403532.3995713433,
+        "no_drill": 1903575.4904018026,
+        "original_drill_rule": 1367532.3995713433,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902092,
+      "training_seed": 12028,
+      "profit": 1903575.4904018026,
+      "references": {
+        "best_tuned_drill_rule": 1403532.3995713433,
+        "no_drill": 1903575.4904018026,
+        "original_drill_rule": 1367532.3995713433,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902093,
+      "training_seed": 12026,
+      "profit": 5660513.056735475,
+      "references": {
+        "best_tuned_drill_rule": 4673112.586543317,
+        "no_drill": 5696513.056735475,
+        "original_drill_rule": 4625112.586543316,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902093,
+      "training_seed": 12027,
+      "profit": 5564513.056735475,
+      "references": {
+        "best_tuned_drill_rule": 4673112.586543317,
+        "no_drill": 5696513.056735475,
+        "original_drill_rule": 4625112.586543316,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902093,
+      "training_seed": 12028,
+      "profit": 5516513.056735475,
+      "references": {
+        "best_tuned_drill_rule": 4673112.586543317,
+        "no_drill": 5696513.056735475,
+        "original_drill_rule": 4625112.586543316,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902094,
+      "training_seed": 12026,
+      "profit": 1831269.4885444753,
+      "references": {
+        "best_tuned_drill_rule": 1723269.4885444753,
+        "no_drill": 1831269.4885444753,
+        "original_drill_rule": 1796040.920961337,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902094,
+      "training_seed": 12027,
+      "profit": 1831269.4885444753,
+      "references": {
+        "best_tuned_drill_rule": 1723269.4885444753,
+        "no_drill": 1831269.4885444753,
+        "original_drill_rule": 1796040.920961337,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902094,
+      "training_seed": 12028,
+      "profit": 1831269.4885444753,
+      "references": {
+        "best_tuned_drill_rule": 1723269.4885444753,
+        "no_drill": 1831269.4885444753,
+        "original_drill_rule": 1796040.920961337,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902095,
+      "training_seed": 12026,
+      "profit": 3492383.493716806,
+      "references": {
+        "best_tuned_drill_rule": 3396383.493716806,
+        "no_drill": 3492383.493716806,
+        "original_drill_rule": 3614385.668707375,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902095,
+      "training_seed": 12027,
+      "profit": 3492383.493716806,
+      "references": {
+        "best_tuned_drill_rule": 3396383.493716806,
+        "no_drill": 3492383.493716806,
+        "original_drill_rule": 3614385.668707375,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902095,
+      "training_seed": 12028,
+      "profit": 3492383.493716806,
+      "references": {
+        "best_tuned_drill_rule": 3396383.493716806,
+        "no_drill": 3492383.493716806,
+        "original_drill_rule": 3614385.668707375,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902096,
+      "training_seed": 12026,
+      "profit": 2305165.718824868,
+      "references": {
+        "best_tuned_drill_rule": 2197165.7188248676,
+        "no_drill": 2305165.718824868,
+        "original_drill_rule": 1283802.0577477643,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902096,
+      "training_seed": 12027,
+      "profit": 2268600.3409631657,
+      "references": {
+        "best_tuned_drill_rule": 2197165.7188248676,
+        "no_drill": 2305165.718824868,
+        "original_drill_rule": 1283802.0577477643,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902096,
+      "training_seed": 12028,
+      "profit": 2293165.718824868,
+      "references": {
+        "best_tuned_drill_rule": 2197165.7188248676,
+        "no_drill": 2305165.718824868,
+        "original_drill_rule": 1283802.0577477643,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902097,
+      "training_seed": 12026,
+      "profit": 5986895.770994745,
+      "references": {
+        "best_tuned_drill_rule": 5866895.770994743,
+        "no_drill": 5986895.770994745,
+        "original_drill_rule": 5818895.770994743,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902097,
+      "training_seed": 12027,
+      "profit": 5986895.770994745,
+      "references": {
+        "best_tuned_drill_rule": 5866895.770994743,
+        "no_drill": 5986895.770994745,
+        "original_drill_rule": 5818895.770994743,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902097,
+      "training_seed": 12028,
+      "profit": 5986895.770994745,
+      "references": {
+        "best_tuned_drill_rule": 5866895.770994743,
+        "no_drill": 5986895.770994745,
+        "original_drill_rule": 5818895.770994743,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902098,
+      "training_seed": 12026,
+      "profit": 3469630.8820868284,
+      "references": {
+        "best_tuned_drill_rule": 3222252.860242567,
+        "no_drill": 3469630.8820868284,
+        "original_drill_rule": 3174252.8602425675,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902098,
+      "training_seed": 12027,
+      "profit": 3469630.8820868284,
+      "references": {
+        "best_tuned_drill_rule": 3222252.860242567,
+        "no_drill": 3469630.8820868284,
+        "original_drill_rule": 3174252.8602425675,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902098,
+      "training_seed": 12028,
+      "profit": 3469630.8820868284,
+      "references": {
+        "best_tuned_drill_rule": 3222252.860242567,
+        "no_drill": 3469630.8820868284,
+        "original_drill_rule": 3174252.8602425675,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902099,
+      "training_seed": 12026,
+      "profit": 3615076.4251982835,
+      "references": {
+        "best_tuned_drill_rule": 3531076.4251982826,
+        "no_drill": 3615076.4251982835,
+        "original_drill_rule": 3555809.1075449213,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902099,
+      "training_seed": 12027,
+      "profit": 3615076.4251982835,
+      "references": {
+        "best_tuned_drill_rule": 3531076.4251982826,
+        "no_drill": 3615076.4251982835,
+        "original_drill_rule": 3555809.1075449213,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902099,
+      "training_seed": 12028,
+      "profit": 3615076.4251982835,
+      "references": {
+        "best_tuned_drill_rule": 3531076.4251982826,
+        "no_drill": 3615076.4251982835,
+        "original_drill_rule": 3555809.1075449213,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902100,
+      "training_seed": 12026,
+      "profit": 1855892.762302264,
+      "references": {
+        "best_tuned_drill_rule": 1759892.762302264,
+        "no_drill": 1855892.762302264,
+        "original_drill_rule": 1687892.762302264,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902100,
+      "training_seed": 12027,
+      "profit": 1855892.762302264,
+      "references": {
+        "best_tuned_drill_rule": 1759892.762302264,
+        "no_drill": 1855892.762302264,
+        "original_drill_rule": 1687892.762302264,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902100,
+      "training_seed": 12028,
+      "profit": 1855892.762302264,
+      "references": {
+        "best_tuned_drill_rule": 1759892.762302264,
+        "no_drill": 1855892.762302264,
+        "original_drill_rule": 1687892.762302264,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902101,
+      "training_seed": 12026,
+      "profit": 2705843.0377023756,
+      "references": {
+        "best_tuned_drill_rule": 2573843.037702375,
+        "no_drill": 2705843.0377023756,
+        "original_drill_rule": 2537843.037702375,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902101,
+      "training_seed": 12027,
+      "profit": 2705843.0377023756,
+      "references": {
+        "best_tuned_drill_rule": 2573843.037702375,
+        "no_drill": 2705843.0377023756,
+        "original_drill_rule": 2537843.037702375,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902101,
+      "training_seed": 12028,
+      "profit": 2705843.0377023756,
+      "references": {
+        "best_tuned_drill_rule": 2573843.037702375,
+        "no_drill": 2705843.0377023756,
+        "original_drill_rule": 2537843.037702375,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902102,
+      "training_seed": 12026,
+      "profit": 1903374.8823600956,
+      "references": {
+        "best_tuned_drill_rule": 1785306.1629306204,
+        "no_drill": 1903374.8823600956,
+        "original_drill_rule": 1723241.2440449332,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902102,
+      "training_seed": 12027,
+      "profit": 1903374.8823600956,
+      "references": {
+        "best_tuned_drill_rule": 1785306.1629306204,
+        "no_drill": 1903374.8823600956,
+        "original_drill_rule": 1723241.2440449332,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902102,
+      "training_seed": 12028,
+      "profit": 1903374.8823600956,
+      "references": {
+        "best_tuned_drill_rule": 1785306.1629306204,
+        "no_drill": 1903374.8823600956,
+        "original_drill_rule": 1723241.2440449332,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902103,
+      "training_seed": 12026,
+      "profit": 4801389.8963259,
+      "references": {
+        "best_tuned_drill_rule": 4729389.896325899,
+        "no_drill": 4801389.8963259,
+        "original_drill_rule": 5505867.277578168,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902103,
+      "training_seed": 12027,
+      "profit": 4801389.8963259,
+      "references": {
+        "best_tuned_drill_rule": 4729389.896325899,
+        "no_drill": 4801389.8963259,
+        "original_drill_rule": 5505867.277578168,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902103,
+      "training_seed": 12028,
+      "profit": 4801389.8963259,
+      "references": {
+        "best_tuned_drill_rule": 4729389.896325899,
+        "no_drill": 4801389.8963259,
+        "original_drill_rule": 5505867.277578168,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902104,
+      "training_seed": 12026,
+      "profit": 3463440.3919648426,
+      "references": {
+        "best_tuned_drill_rule": 4817435.759031997,
+        "no_drill": 3463440.3919648426,
+        "original_drill_rule": 4759683.899651796,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902104,
+      "training_seed": 12027,
+      "profit": 3463440.3919648426,
+      "references": {
+        "best_tuned_drill_rule": 4817435.759031997,
+        "no_drill": 3463440.3919648426,
+        "original_drill_rule": 4759683.899651796,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902104,
+      "training_seed": 12028,
+      "profit": 3463440.3919648426,
+      "references": {
+        "best_tuned_drill_rule": 4817435.759031997,
+        "no_drill": 3463440.3919648426,
+        "original_drill_rule": 4759683.899651796,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902105,
+      "training_seed": 12026,
+      "profit": 6495718.111458349,
+      "references": {
+        "best_tuned_drill_rule": 6399718.111458349,
+        "no_drill": 6495718.111458349,
+        "original_drill_rule": 6487428.514561183,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902105,
+      "training_seed": 12027,
+      "profit": 6483718.111458349,
+      "references": {
+        "best_tuned_drill_rule": 6399718.111458349,
+        "no_drill": 6495718.111458349,
+        "original_drill_rule": 6487428.514561183,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902105,
+      "training_seed": 12028,
+      "profit": 6495718.111458349,
+      "references": {
+        "best_tuned_drill_rule": 6399718.111458349,
+        "no_drill": 6495718.111458349,
+        "original_drill_rule": 6487428.514561183,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902106,
+      "training_seed": 12026,
+      "profit": 4059999.5058611897,
+      "references": {
+        "best_tuned_drill_rule": 2144300.281513348,
+        "no_drill": 2252300.281513349,
+        "original_drill_rule": 2317467.2283920106,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902106,
+      "training_seed": 12027,
+      "profit": 2594629.0194076165,
+      "references": {
+        "best_tuned_drill_rule": 2144300.281513348,
+        "no_drill": 2252300.281513349,
+        "original_drill_rule": 2317467.2283920106,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902106,
+      "training_seed": 12028,
+      "profit": 3782602.379412693,
+      "references": {
+        "best_tuned_drill_rule": 2144300.281513348,
+        "no_drill": 2252300.281513349,
+        "original_drill_rule": 2317467.2283920106,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902107,
+      "training_seed": 12026,
+      "profit": 4383968.771083283,
+      "references": {
+        "best_tuned_drill_rule": 4251968.771083283,
+        "no_drill": 4383968.771083283,
+        "original_drill_rule": 4252122.496920318,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902107,
+      "training_seed": 12027,
+      "profit": 4383968.771083283,
+      "references": {
+        "best_tuned_drill_rule": 4251968.771083283,
+        "no_drill": 4383968.771083283,
+        "original_drill_rule": 4252122.496920318,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902107,
+      "training_seed": 12028,
+      "profit": 4383968.771083283,
+      "references": {
+        "best_tuned_drill_rule": 4251968.771083283,
+        "no_drill": 4383968.771083283,
+        "original_drill_rule": 4252122.496920318,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902108,
+      "training_seed": 12026,
+      "profit": 3806821.2546648034,
+      "references": {
+        "best_tuned_drill_rule": 3710821.2546648034,
+        "no_drill": 3806821.2546648034,
+        "original_drill_rule": 6410955.1272651795,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902108,
+      "training_seed": 12027,
+      "profit": 3806821.2546648034,
+      "references": {
+        "best_tuned_drill_rule": 3710821.2546648034,
+        "no_drill": 3806821.2546648034,
+        "original_drill_rule": 6410955.1272651795,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902108,
+      "training_seed": 12028,
+      "profit": 3806821.2546648034,
+      "references": {
+        "best_tuned_drill_rule": 3710821.2546648034,
+        "no_drill": 3806821.2546648034,
+        "original_drill_rule": 6410955.1272651795,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902109,
+      "training_seed": 12026,
+      "profit": 1162464.443494354,
+      "references": {
+        "best_tuned_drill_rule": 1071173.6470634094,
+        "no_drill": 1162464.443494354,
+        "original_drill_rule": 999173.6470634094,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902109,
+      "training_seed": 12027,
+      "profit": 1162464.443494354,
+      "references": {
+        "best_tuned_drill_rule": 1071173.6470634094,
+        "no_drill": 1162464.443494354,
+        "original_drill_rule": 999173.6470634094,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902109,
+      "training_seed": 12028,
+      "profit": 1162464.443494354,
+      "references": {
+        "best_tuned_drill_rule": 1071173.6470634094,
+        "no_drill": 1162464.443494354,
+        "original_drill_rule": 999173.6470634094,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902110,
+      "training_seed": 12026,
+      "profit": 2330886.9320272002,
+      "references": {
+        "best_tuned_drill_rule": 2246886.9320272002,
+        "no_drill": 2330886.9320272002,
+        "original_drill_rule": 2043928.5620556565,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902110,
+      "training_seed": 12027,
+      "profit": 2330886.9320272002,
+      "references": {
+        "best_tuned_drill_rule": 2246886.9320272002,
+        "no_drill": 2330886.9320272002,
+        "original_drill_rule": 2043928.5620556565,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902110,
+      "training_seed": 12028,
+      "profit": 2330886.9320272002,
+      "references": {
+        "best_tuned_drill_rule": 2246886.9320272002,
+        "no_drill": 2330886.9320272002,
+        "original_drill_rule": 2043928.5620556565,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902111,
+      "training_seed": 12026,
+      "profit": 1670322.4455446526,
+      "references": {
+        "best_tuned_drill_rule": 1574322.4455446522,
+        "no_drill": 1670322.4455446526,
+        "original_drill_rule": 1959514.696897977,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902111,
+      "training_seed": 12027,
+      "profit": 1670322.4455446526,
+      "references": {
+        "best_tuned_drill_rule": 1574322.4455446522,
+        "no_drill": 1670322.4455446526,
+        "original_drill_rule": 1959514.696897977,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902111,
+      "training_seed": 12028,
+      "profit": 1670322.4455446526,
+      "references": {
+        "best_tuned_drill_rule": 1574322.4455446522,
+        "no_drill": 1670322.4455446526,
+        "original_drill_rule": 1959514.696897977,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902112,
+      "training_seed": 12026,
+      "profit": 7378874.9157252405,
+      "references": {
+        "best_tuned_drill_rule": 7270874.9157252405,
+        "no_drill": 7378874.9157252405,
+        "original_drill_rule": 7264981.272128827,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902112,
+      "training_seed": 12027,
+      "profit": 7378874.9157252405,
+      "references": {
+        "best_tuned_drill_rule": 7270874.9157252405,
+        "no_drill": 7378874.9157252405,
+        "original_drill_rule": 7264981.272128827,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902112,
+      "training_seed": 12028,
+      "profit": 7378874.9157252405,
+      "references": {
+        "best_tuned_drill_rule": 7270874.9157252405,
+        "no_drill": 7378874.9157252405,
+        "original_drill_rule": 7264981.272128827,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902113,
+      "training_seed": 12026,
+      "profit": 2334585.5201318483,
+      "references": {
+        "best_tuned_drill_rule": 2234554.6003988427,
+        "no_drill": 2334585.5201318483,
+        "original_drill_rule": 2160379.205171648,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902113,
+      "training_seed": 12027,
+      "profit": 2334585.5201318483,
+      "references": {
+        "best_tuned_drill_rule": 2234554.6003988427,
+        "no_drill": 2334585.5201318483,
+        "original_drill_rule": 2160379.205171648,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902113,
+      "training_seed": 12028,
+      "profit": 2334585.5201318483,
+      "references": {
+        "best_tuned_drill_rule": 2234554.6003988427,
+        "no_drill": 2334585.5201318483,
+        "original_drill_rule": 2160379.205171648,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902114,
+      "training_seed": 12026,
+      "profit": 2647323.8147756313,
+      "references": {
+        "best_tuned_drill_rule": 2551323.8147756318,
+        "no_drill": 2647323.8147756313,
+        "original_drill_rule": 2427034.7096750536,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902114,
+      "training_seed": 12027,
+      "profit": 2647323.8147756313,
+      "references": {
+        "best_tuned_drill_rule": 2551323.8147756318,
+        "no_drill": 2647323.8147756313,
+        "original_drill_rule": 2427034.7096750536,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902114,
+      "training_seed": 12028,
+      "profit": 2647323.8147756313,
+      "references": {
+        "best_tuned_drill_rule": 2551323.8147756318,
+        "no_drill": 2647323.8147756313,
+        "original_drill_rule": 2427034.7096750536,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902115,
+      "training_seed": 12026,
+      "profit": 5155920.952948306,
+      "references": {
+        "best_tuned_drill_rule": 5095920.952948305,
+        "no_drill": 5155920.952948306,
+        "original_drill_rule": 5011920.952948305,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902115,
+      "training_seed": 12027,
+      "profit": 5155920.952948306,
+      "references": {
+        "best_tuned_drill_rule": 5095920.952948305,
+        "no_drill": 5155920.952948306,
+        "original_drill_rule": 5011920.952948305,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902115,
+      "training_seed": 12028,
+      "profit": 5155920.952948306,
+      "references": {
+        "best_tuned_drill_rule": 5095920.952948305,
+        "no_drill": 5155920.952948306,
+        "original_drill_rule": 5011920.952948305,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902116,
+      "training_seed": 12026,
+      "profit": 2626279.4178223126,
+      "references": {
+        "best_tuned_drill_rule": 2566279.4178223126,
+        "no_drill": 2662279.4178223126,
+        "original_drill_rule": 2187311.26721897,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902116,
+      "training_seed": 12027,
+      "profit": 2662279.4178223126,
+      "references": {
+        "best_tuned_drill_rule": 2566279.4178223126,
+        "no_drill": 2662279.4178223126,
+        "original_drill_rule": 2187311.26721897,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902116,
+      "training_seed": 12028,
+      "profit": 2662279.4178223126,
+      "references": {
+        "best_tuned_drill_rule": 2566279.4178223126,
+        "no_drill": 2662279.4178223126,
+        "original_drill_rule": 2187311.26721897,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902117,
+      "training_seed": 12026,
+      "profit": 2257343.340192275,
+      "references": {
+        "best_tuned_drill_rule": 2161343.340192275,
+        "no_drill": 2257343.340192275,
+        "original_drill_rule": 2101343.340192275,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902117,
+      "training_seed": 12027,
+      "profit": 2257343.340192275,
+      "references": {
+        "best_tuned_drill_rule": 2161343.340192275,
+        "no_drill": 2257343.340192275,
+        "original_drill_rule": 2101343.340192275,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902117,
+      "training_seed": 12028,
+      "profit": 2257343.340192275,
+      "references": {
+        "best_tuned_drill_rule": 2161343.340192275,
+        "no_drill": 2257343.340192275,
+        "original_drill_rule": 2101343.340192275,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902118,
+      "training_seed": 12026,
+      "profit": 4401040.033650198,
+      "references": {
+        "best_tuned_drill_rule": 4281040.033650198,
+        "no_drill": 4401040.033650198,
+        "original_drill_rule": 4233040.033650197,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902118,
+      "training_seed": 12027,
+      "profit": 4401040.033650198,
+      "references": {
+        "best_tuned_drill_rule": 4281040.033650198,
+        "no_drill": 4401040.033650198,
+        "original_drill_rule": 4233040.033650197,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902118,
+      "training_seed": 12028,
+      "profit": 4401040.033650198,
+      "references": {
+        "best_tuned_drill_rule": 4281040.033650198,
+        "no_drill": 4401040.033650198,
+        "original_drill_rule": 4233040.033650197,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902119,
+      "training_seed": 12026,
+      "profit": 5648362.63646031,
+      "references": {
+        "best_tuned_drill_rule": 5564362.636460308,
+        "no_drill": 5648362.63646031,
+        "original_drill_rule": 5451804.239908279,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902119,
+      "training_seed": 12027,
+      "profit": 5648362.63646031,
+      "references": {
+        "best_tuned_drill_rule": 5564362.636460308,
+        "no_drill": 5648362.63646031,
+        "original_drill_rule": 5451804.239908279,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902119,
+      "training_seed": 12028,
+      "profit": 5648362.63646031,
+      "references": {
+        "best_tuned_drill_rule": 5564362.636460308,
+        "no_drill": 5648362.63646031,
+        "original_drill_rule": 5451804.239908279,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902120,
+      "training_seed": 12026,
+      "profit": 4534520.060476102,
+      "references": {
+        "best_tuned_drill_rule": 4450520.060476103,
+        "no_drill": 4534520.060476102,
+        "original_drill_rule": 1637860.1620555182,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902120,
+      "training_seed": 12027,
+      "profit": 4534520.060476102,
+      "references": {
+        "best_tuned_drill_rule": 4450520.060476103,
+        "no_drill": 4534520.060476102,
+        "original_drill_rule": 1637860.1620555182,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902120,
+      "training_seed": 12028,
+      "profit": 4534520.060476102,
+      "references": {
+        "best_tuned_drill_rule": 4450520.060476103,
+        "no_drill": 4534520.060476102,
+        "original_drill_rule": 1637860.1620555182,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902121,
+      "training_seed": 12026,
+      "profit": 1387415.5824259883,
+      "references": {
+        "best_tuned_drill_rule": 1267415.5824259885,
+        "no_drill": 1387415.5824259883,
+        "original_drill_rule": 1219415.5824259887,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902121,
+      "training_seed": 12027,
+      "profit": 1387415.5824259883,
+      "references": {
+        "best_tuned_drill_rule": 1267415.5824259885,
+        "no_drill": 1387415.5824259883,
+        "original_drill_rule": 1219415.5824259887,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902121,
+      "training_seed": 12028,
+      "profit": 1387415.5824259883,
+      "references": {
+        "best_tuned_drill_rule": 1267415.5824259885,
+        "no_drill": 1387415.5824259883,
+        "original_drill_rule": 1219415.5824259887,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902122,
+      "training_seed": 12026,
+      "profit": 3813182.600025208,
+      "references": {
+        "best_tuned_drill_rule": 3485771.3890880663,
+        "no_drill": 3813182.600025208,
+        "original_drill_rule": 3473062.0248011732,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902122,
+      "training_seed": 12027,
+      "profit": 3813182.600025208,
+      "references": {
+        "best_tuned_drill_rule": 3485771.3890880663,
+        "no_drill": 3813182.600025208,
+        "original_drill_rule": 3473062.0248011732,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902122,
+      "training_seed": 12028,
+      "profit": 3813182.600025208,
+      "references": {
+        "best_tuned_drill_rule": 3485771.3890880663,
+        "no_drill": 3813182.600025208,
+        "original_drill_rule": 3473062.0248011732,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902123,
+      "training_seed": 12026,
+      "profit": 2327444.9508407167,
+      "references": {
+        "best_tuned_drill_rule": 2243444.950840717,
+        "no_drill": 2363444.950840717,
+        "original_drill_rule": 2626796.628093476,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902123,
+      "training_seed": 12027,
+      "profit": 2339444.9508407167,
+      "references": {
+        "best_tuned_drill_rule": 2243444.950840717,
+        "no_drill": 2363444.950840717,
+        "original_drill_rule": 2626796.628093476,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902123,
+      "training_seed": 12028,
+      "profit": 2159444.950840717,
+      "references": {
+        "best_tuned_drill_rule": 2243444.950840717,
+        "no_drill": 2363444.950840717,
+        "original_drill_rule": 2626796.628093476,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902124,
+      "training_seed": 12026,
+      "profit": 3568816.633990568,
+      "references": {
+        "best_tuned_drill_rule": 3460816.633990568,
+        "no_drill": 3568816.633990568,
+        "original_drill_rule": 3702057.3564219205,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902124,
+      "training_seed": 12027,
+      "profit": 3568816.633990568,
+      "references": {
+        "best_tuned_drill_rule": 3460816.633990568,
+        "no_drill": 3568816.633990568,
+        "original_drill_rule": 3702057.3564219205,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902124,
+      "training_seed": 12028,
+      "profit": 3568816.633990568,
+      "references": {
+        "best_tuned_drill_rule": 3460816.633990568,
+        "no_drill": 3568816.633990568,
+        "original_drill_rule": 3702057.3564219205,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902125,
+      "training_seed": 12026,
+      "profit": 2137808.9343699235,
+      "references": {
+        "best_tuned_drill_rule": 2029808.9343699233,
+        "no_drill": 2137808.9343699235,
+        "original_drill_rule": 1981808.9343699228,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902125,
+      "training_seed": 12027,
+      "profit": 2137808.9343699235,
+      "references": {
+        "best_tuned_drill_rule": 2029808.9343699233,
+        "no_drill": 2137808.9343699235,
+        "original_drill_rule": 1981808.9343699228,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902125,
+      "training_seed": 12028,
+      "profit": 2137808.9343699235,
+      "references": {
+        "best_tuned_drill_rule": 2029808.9343699233,
+        "no_drill": 2137808.9343699235,
+        "original_drill_rule": 1981808.9343699228,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902126,
+      "training_seed": 12026,
+      "profit": 5477061.02912542,
+      "references": {
+        "best_tuned_drill_rule": 7048872.255507324,
+        "no_drill": 5477061.02912542,
+        "original_drill_rule": 4953584.250982875,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902126,
+      "training_seed": 12027,
+      "profit": 5477061.02912542,
+      "references": {
+        "best_tuned_drill_rule": 7048872.255507324,
+        "no_drill": 5477061.02912542,
+        "original_drill_rule": 4953584.250982875,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902126,
+      "training_seed": 12028,
+      "profit": 5477061.02912542,
+      "references": {
+        "best_tuned_drill_rule": 7048872.255507324,
+        "no_drill": 5477061.02912542,
+        "original_drill_rule": 4953584.250982875,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902127,
+      "training_seed": 12026,
+      "profit": 1696853.241004285,
+      "references": {
+        "best_tuned_drill_rule": 1576853.241004285,
+        "no_drill": 1696853.241004285,
+        "original_drill_rule": 1528853.241004285,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902127,
+      "training_seed": 12027,
+      "profit": 1696853.241004285,
+      "references": {
+        "best_tuned_drill_rule": 1576853.241004285,
+        "no_drill": 1696853.241004285,
+        "original_drill_rule": 1528853.241004285,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902127,
+      "training_seed": 12028,
+      "profit": 1696853.241004285,
+      "references": {
+        "best_tuned_drill_rule": 1576853.241004285,
+        "no_drill": 1696853.241004285,
+        "original_drill_rule": 1528853.241004285,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902128,
+      "training_seed": 12026,
+      "profit": 1892818.4358528338,
+      "references": {
+        "best_tuned_drill_rule": 1760818.435852834,
+        "no_drill": 1892818.4358528338,
+        "original_drill_rule": 1724818.435852834,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902128,
+      "training_seed": 12027,
+      "profit": 1844818.4358528338,
+      "references": {
+        "best_tuned_drill_rule": 1760818.435852834,
+        "no_drill": 1892818.4358528338,
+        "original_drill_rule": 1724818.435852834,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902128,
+      "training_seed": 12028,
+      "profit": 1421535.9209150805,
+      "references": {
+        "best_tuned_drill_rule": 1760818.435852834,
+        "no_drill": 1892818.4358528338,
+        "original_drill_rule": 1724818.435852834,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902129,
+      "training_seed": 12026,
+      "profit": 4212633.5173292095,
+      "references": {
+        "best_tuned_drill_rule": 4092633.517329211,
+        "no_drill": 4212633.5173292095,
+        "original_drill_rule": 4044633.51732921,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902129,
+      "training_seed": 12027,
+      "profit": 4212633.5173292095,
+      "references": {
+        "best_tuned_drill_rule": 4092633.517329211,
+        "no_drill": 4212633.5173292095,
+        "original_drill_rule": 4044633.51732921,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902129,
+      "training_seed": 12028,
+      "profit": 4212633.5173292095,
+      "references": {
+        "best_tuned_drill_rule": 4092633.517329211,
+        "no_drill": 4212633.5173292095,
+        "original_drill_rule": 4044633.51732921,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902130,
+      "training_seed": 12026,
+      "profit": 1578403.4735602771,
+      "references": {
+        "best_tuned_drill_rule": 1470403.4735602776,
+        "no_drill": 1578403.4735602771,
+        "original_drill_rule": 1410403.4735602776,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902130,
+      "training_seed": 12027,
+      "profit": 1578403.4735602771,
+      "references": {
+        "best_tuned_drill_rule": 1470403.4735602776,
+        "no_drill": 1578403.4735602771,
+        "original_drill_rule": 1410403.4735602776,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902130,
+      "training_seed": 12028,
+      "profit": 1578403.4735602771,
+      "references": {
+        "best_tuned_drill_rule": 1470403.4735602776,
+        "no_drill": 1578403.4735602771,
+        "original_drill_rule": 1410403.4735602776,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902131,
+      "training_seed": 12026,
+      "profit": -171137.96770277384,
+      "references": {
+        "best_tuned_drill_rule": -291137.9677027737,
+        "no_drill": -171137.96770277384,
+        "original_drill_rule": -357510.57370660146,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902131,
+      "training_seed": 12027,
+      "profit": -171137.96770277384,
+      "references": {
+        "best_tuned_drill_rule": -291137.9677027737,
+        "no_drill": -171137.96770277384,
+        "original_drill_rule": -357510.57370660146,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902131,
+      "training_seed": 12028,
+      "profit": -171137.96770277384,
+      "references": {
+        "best_tuned_drill_rule": -291137.9677027737,
+        "no_drill": -171137.96770277384,
+        "original_drill_rule": -357510.57370660146,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902132,
+      "training_seed": 12026,
+      "profit": 3179435.8440820053,
+      "references": {
+        "best_tuned_drill_rule": 3236968.8940015463,
+        "no_drill": 3179435.8440820053,
+        "original_drill_rule": 3011435.8440820053,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902132,
+      "training_seed": 12027,
+      "profit": 3143435.8440820053,
+      "references": {
+        "best_tuned_drill_rule": 3236968.8940015463,
+        "no_drill": 3179435.8440820053,
+        "original_drill_rule": 3011435.8440820053,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902132,
+      "training_seed": 12028,
+      "profit": 3179435.8440820053,
+      "references": {
+        "best_tuned_drill_rule": 3236968.8940015463,
+        "no_drill": 3179435.8440820053,
+        "original_drill_rule": 3011435.8440820053,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902133,
+      "training_seed": 12026,
+      "profit": 3641678.0010513547,
+      "references": {
+        "best_tuned_drill_rule": 3545678.0010513547,
+        "no_drill": 3641678.0010513547,
+        "original_drill_rule": 3539214.05041975,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902133,
+      "training_seed": 12027,
+      "profit": 3641678.0010513547,
+      "references": {
+        "best_tuned_drill_rule": 3545678.0010513547,
+        "no_drill": 3641678.0010513547,
+        "original_drill_rule": 3539214.05041975,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902133,
+      "training_seed": 12028,
+      "profit": 3641678.0010513547,
+      "references": {
+        "best_tuned_drill_rule": 3545678.0010513547,
+        "no_drill": 3641678.0010513547,
+        "original_drill_rule": 3539214.05041975,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902134,
+      "training_seed": 12026,
+      "profit": 2186571.535802873,
+      "references": {
+        "best_tuned_drill_rule": 2114571.535802873,
+        "no_drill": 2273596.2262286483,
+        "original_drill_rule": 2544487.70159536,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902134,
+      "training_seed": 12027,
+      "profit": 2532487.70159536,
+      "references": {
+        "best_tuned_drill_rule": 2114571.535802873,
+        "no_drill": 2273596.2262286483,
+        "original_drill_rule": 2544487.70159536,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902134,
+      "training_seed": 12028,
+      "profit": 2531439.6156957876,
+      "references": {
+        "best_tuned_drill_rule": 2114571.535802873,
+        "no_drill": 2273596.2262286483,
+        "original_drill_rule": 2544487.70159536,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902135,
+      "training_seed": 12026,
+      "profit": 3109927.7785518416,
+      "references": {
+        "best_tuned_drill_rule": 3013927.778551842,
+        "no_drill": 3109927.7785518416,
+        "original_drill_rule": 2804960.2368220356,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902135,
+      "training_seed": 12027,
+      "profit": 3109927.7785518416,
+      "references": {
+        "best_tuned_drill_rule": 3013927.778551842,
+        "no_drill": 3109927.7785518416,
+        "original_drill_rule": 2804960.2368220356,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902135,
+      "training_seed": 12028,
+      "profit": 3109927.7785518416,
+      "references": {
+        "best_tuned_drill_rule": 3013927.778551842,
+        "no_drill": 3109927.7785518416,
+        "original_drill_rule": 2804960.2368220356,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902136,
+      "training_seed": 12026,
+      "profit": 1744148.945470418,
+      "references": {
+        "best_tuned_drill_rule": 1612148.945470418,
+        "no_drill": 1744148.945470418,
+        "original_drill_rule": 1576148.945470418,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902136,
+      "training_seed": 12027,
+      "profit": 1744148.945470418,
+      "references": {
+        "best_tuned_drill_rule": 1612148.945470418,
+        "no_drill": 1744148.945470418,
+        "original_drill_rule": 1576148.945470418,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902136,
+      "training_seed": 12028,
+      "profit": 1744148.945470418,
+      "references": {
+        "best_tuned_drill_rule": 1612148.945470418,
+        "no_drill": 1744148.945470418,
+        "original_drill_rule": 1576148.945470418,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902137,
+      "training_seed": 12026,
+      "profit": 1080287.7626022585,
+      "references": {
+        "best_tuned_drill_rule": 1008287.7626022585,
+        "no_drill": 1116287.7626022585,
+        "original_drill_rule": 948287.7626022585,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902137,
+      "training_seed": 12027,
+      "profit": 1116287.7626022585,
+      "references": {
+        "best_tuned_drill_rule": 1008287.7626022585,
+        "no_drill": 1116287.7626022585,
+        "original_drill_rule": 948287.7626022585,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902137,
+      "training_seed": 12028,
+      "profit": 1020287.7626022585,
+      "references": {
+        "best_tuned_drill_rule": 1008287.7626022585,
+        "no_drill": 1116287.7626022585,
+        "original_drill_rule": 948287.7626022585,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902138,
+      "training_seed": 12026,
+      "profit": 3133917.308393913,
+      "references": {
+        "best_tuned_drill_rule": 3049917.308393913,
+        "no_drill": 3133917.308393913,
+        "original_drill_rule": 2986430.510536052,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902138,
+      "training_seed": 12027,
+      "profit": 3133917.308393913,
+      "references": {
+        "best_tuned_drill_rule": 3049917.308393913,
+        "no_drill": 3133917.308393913,
+        "original_drill_rule": 2986430.510536052,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902138,
+      "training_seed": 12028,
+      "profit": 3133917.308393913,
+      "references": {
+        "best_tuned_drill_rule": 3049917.308393913,
+        "no_drill": 3133917.308393913,
+        "original_drill_rule": 2986430.510536052,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902139,
+      "training_seed": 12026,
+      "profit": 416348.88641172193,
+      "references": {
+        "best_tuned_drill_rule": 1035454.17129561,
+        "no_drill": 416348.88641172193,
+        "original_drill_rule": 1035461.2902410503,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902139,
+      "training_seed": 12027,
+      "profit": 416348.88641172193,
+      "references": {
+        "best_tuned_drill_rule": 1035454.17129561,
+        "no_drill": 416348.88641172193,
+        "original_drill_rule": 1035461.2902410503,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902139,
+      "training_seed": 12028,
+      "profit": 416348.88641172193,
+      "references": {
+        "best_tuned_drill_rule": 1035454.17129561,
+        "no_drill": 416348.88641172193,
+        "original_drill_rule": 1035461.2902410503,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902140,
+      "training_seed": 12026,
+      "profit": 2791323.4775514468,
+      "references": {
+        "best_tuned_drill_rule": 2695323.477551446,
+        "no_drill": 2815323.4775514468,
+        "original_drill_rule": 2647323.477551446,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902140,
+      "training_seed": 12027,
+      "profit": 2635323.477551446,
+      "references": {
+        "best_tuned_drill_rule": 2695323.477551446,
+        "no_drill": 2815323.4775514468,
+        "original_drill_rule": 2647323.477551446,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902140,
+      "training_seed": 12028,
+      "profit": 2791323.4775514468,
+      "references": {
+        "best_tuned_drill_rule": 2695323.477551446,
+        "no_drill": 2815323.4775514468,
+        "original_drill_rule": 2647323.477551446,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902141,
+      "training_seed": 12026,
+      "profit": 3436392.7244746587,
+      "references": {
+        "best_tuned_drill_rule": 3489603.3237353126,
+        "no_drill": 3472392.7244746587,
+        "original_drill_rule": 3429603.3237353126,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902141,
+      "training_seed": 12027,
+      "profit": 3472392.7244746587,
+      "references": {
+        "best_tuned_drill_rule": 3489603.3237353126,
+        "no_drill": 3472392.7244746587,
+        "original_drill_rule": 3429603.3237353126,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902141,
+      "training_seed": 12028,
+      "profit": 3472392.7244746587,
+      "references": {
+        "best_tuned_drill_rule": 3489603.3237353126,
+        "no_drill": 3472392.7244746587,
+        "original_drill_rule": 3429603.3237353126,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902142,
+      "training_seed": 12026,
+      "profit": 4545501.169327045,
+      "references": {
+        "best_tuned_drill_rule": 4449501.169327045,
+        "no_drill": 4569501.169327045,
+        "original_drill_rule": 4406839.83925941,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902142,
+      "training_seed": 12027,
+      "profit": 4569501.169327045,
+      "references": {
+        "best_tuned_drill_rule": 4449501.169327045,
+        "no_drill": 4569501.169327045,
+        "original_drill_rule": 4406839.83925941,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902142,
+      "training_seed": 12028,
+      "profit": 4545501.169327045,
+      "references": {
+        "best_tuned_drill_rule": 4449501.169327045,
+        "no_drill": 4569501.169327045,
+        "original_drill_rule": 4406839.83925941,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902143,
+      "training_seed": 12026,
+      "profit": 918836.9278491203,
+      "references": {
+        "best_tuned_drill_rule": 810836.9278491205,
+        "no_drill": 918836.9278491203,
+        "original_drill_rule": 738836.9278491202,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902143,
+      "training_seed": 12027,
+      "profit": 918836.9278491203,
+      "references": {
+        "best_tuned_drill_rule": 810836.9278491205,
+        "no_drill": 918836.9278491203,
+        "original_drill_rule": 738836.9278491202,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902143,
+      "training_seed": 12028,
+      "profit": 918836.9278491203,
+      "references": {
+        "best_tuned_drill_rule": 810836.9278491205,
+        "no_drill": 918836.9278491203,
+        "original_drill_rule": 738836.9278491202,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902144,
+      "training_seed": 12026,
+      "profit": 9047645.706286654,
+      "references": {
+        "best_tuned_drill_rule": 8939645.706286654,
+        "no_drill": 9047645.706286654,
+        "original_drill_rule": 9503743.085564211,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902144,
+      "training_seed": 12027,
+      "profit": 9023645.706286654,
+      "references": {
+        "best_tuned_drill_rule": 8939645.706286654,
+        "no_drill": 9047645.706286654,
+        "original_drill_rule": 9503743.085564211,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902144,
+      "training_seed": 12028,
+      "profit": 9047645.706286654,
+      "references": {
+        "best_tuned_drill_rule": 8939645.706286654,
+        "no_drill": 9047645.706286654,
+        "original_drill_rule": 9503743.085564211,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902145,
+      "training_seed": 12026,
+      "profit": 3275892.751588352,
+      "references": {
+        "best_tuned_drill_rule": 4481149.333006042,
+        "no_drill": 3275892.751588352,
+        "original_drill_rule": 4653961.489608068,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902145,
+      "training_seed": 12027,
+      "profit": 3275892.751588352,
+      "references": {
+        "best_tuned_drill_rule": 4481149.333006042,
+        "no_drill": 3275892.751588352,
+        "original_drill_rule": 4653961.489608068,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902145,
+      "training_seed": 12028,
+      "profit": 3275892.751588352,
+      "references": {
+        "best_tuned_drill_rule": 4481149.333006042,
+        "no_drill": 3275892.751588352,
+        "original_drill_rule": 4653961.489608068,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902146,
+      "training_seed": 12026,
+      "profit": 5259461.908591271,
+      "references": {
+        "best_tuned_drill_rule": 5175461.908591271,
+        "no_drill": 5259461.908591271,
+        "original_drill_rule": 5103461.908591271,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902146,
+      "training_seed": 12027,
+      "profit": 5259461.908591271,
+      "references": {
+        "best_tuned_drill_rule": 5175461.908591271,
+        "no_drill": 5259461.908591271,
+        "original_drill_rule": 5103461.908591271,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902146,
+      "training_seed": 12028,
+      "profit": 5259461.908591271,
+      "references": {
+        "best_tuned_drill_rule": 5175461.908591271,
+        "no_drill": 5259461.908591271,
+        "original_drill_rule": 5103461.908591271,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902147,
+      "training_seed": 12026,
+      "profit": 3884101.1681765276,
+      "references": {
+        "best_tuned_drill_rule": 3764101.1681765276,
+        "no_drill": 3884101.1681765276,
+        "original_drill_rule": 3838924.9376232307,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902147,
+      "training_seed": 12027,
+      "profit": 3884101.1681765276,
+      "references": {
+        "best_tuned_drill_rule": 3764101.1681765276,
+        "no_drill": 3884101.1681765276,
+        "original_drill_rule": 3838924.9376232307,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902147,
+      "training_seed": 12028,
+      "profit": 3884101.1681765276,
+      "references": {
+        "best_tuned_drill_rule": 3764101.1681765276,
+        "no_drill": 3884101.1681765276,
+        "original_drill_rule": 3838924.9376232307,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902148,
+      "training_seed": 12026,
+      "profit": 2575658.0520712673,
+      "references": {
+        "best_tuned_drill_rule": 2467658.052071267,
+        "no_drill": 2575658.0520712673,
+        "original_drill_rule": 2338312.456790905,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902148,
+      "training_seed": 12027,
+      "profit": 2575658.0520712673,
+      "references": {
+        "best_tuned_drill_rule": 2467658.052071267,
+        "no_drill": 2575658.0520712673,
+        "original_drill_rule": 2338312.456790905,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902148,
+      "training_seed": 12028,
+      "profit": 2575658.0520712673,
+      "references": {
+        "best_tuned_drill_rule": 2467658.052071267,
+        "no_drill": 2575658.0520712673,
+        "original_drill_rule": 2338312.456790905,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902149,
+      "training_seed": 12026,
+      "profit": 3404510.954322801,
+      "references": {
+        "best_tuned_drill_rule": 3320510.9543228005,
+        "no_drill": 3404510.954322801,
+        "original_drill_rule": 3158511.446358194,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902149,
+      "training_seed": 12027,
+      "profit": 3404510.954322801,
+      "references": {
+        "best_tuned_drill_rule": 3320510.9543228005,
+        "no_drill": 3404510.954322801,
+        "original_drill_rule": 3158511.446358194,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902149,
+      "training_seed": 12028,
+      "profit": 3404510.954322801,
+      "references": {
+        "best_tuned_drill_rule": 3320510.9543228005,
+        "no_drill": 3404510.954322801,
+        "original_drill_rule": 3158511.446358194,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902150,
+      "training_seed": 12026,
+      "profit": 3829750.3053132407,
+      "references": {
+        "best_tuned_drill_rule": 1569506.1934348873,
+        "no_drill": 3829750.3053132407,
+        "original_drill_rule": 1509506.1934348873,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902150,
+      "training_seed": 12027,
+      "profit": 3829750.3053132407,
+      "references": {
+        "best_tuned_drill_rule": 1569506.1934348873,
+        "no_drill": 3829750.3053132407,
+        "original_drill_rule": 1509506.1934348873,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902150,
+      "training_seed": 12028,
+      "profit": 3829750.3053132407,
+      "references": {
+        "best_tuned_drill_rule": 1569506.1934348873,
+        "no_drill": 3829750.3053132407,
+        "original_drill_rule": 1509506.1934348873,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902151,
+      "training_seed": 12026,
+      "profit": 3458326.688678367,
+      "references": {
+        "best_tuned_drill_rule": 3350326.688678367,
+        "no_drill": 3458326.688678367,
+        "original_drill_rule": 3302326.688678367,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902151,
+      "training_seed": 12027,
+      "profit": 3458326.688678367,
+      "references": {
+        "best_tuned_drill_rule": 3350326.688678367,
+        "no_drill": 3458326.688678367,
+        "original_drill_rule": 3302326.688678367,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902151,
+      "training_seed": 12028,
+      "profit": 3458326.688678367,
+      "references": {
+        "best_tuned_drill_rule": 3350326.688678367,
+        "no_drill": 3458326.688678367,
+        "original_drill_rule": 3302326.688678367,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902152,
+      "training_seed": 12026,
+      "profit": 2435716.384745246,
+      "references": {
+        "best_tuned_drill_rule": 1462379.2163251028,
+        "no_drill": 2435716.384745246,
+        "original_drill_rule": 1153033.5345548214,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902152,
+      "training_seed": 12027,
+      "profit": 2387716.3847452453,
+      "references": {
+        "best_tuned_drill_rule": 1462379.2163251028,
+        "no_drill": 2435716.384745246,
+        "original_drill_rule": 1153033.5345548214,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902152,
+      "training_seed": 12028,
+      "profit": 2423716.384745246,
+      "references": {
+        "best_tuned_drill_rule": 1462379.2163251028,
+        "no_drill": 2435716.384745246,
+        "original_drill_rule": 1153033.5345548214,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902153,
+      "training_seed": 12026,
+      "profit": 1327877.9782797953,
+      "references": {
+        "best_tuned_drill_rule": 484459.776821362,
+        "no_drill": 1327877.9782797953,
+        "original_drill_rule": 411867.4880162393,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902153,
+      "training_seed": 12027,
+      "profit": 1327877.9782797953,
+      "references": {
+        "best_tuned_drill_rule": 484459.776821362,
+        "no_drill": 1327877.9782797953,
+        "original_drill_rule": 411867.4880162393,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902153,
+      "training_seed": 12028,
+      "profit": 1327877.9782797953,
+      "references": {
+        "best_tuned_drill_rule": 484459.776821362,
+        "no_drill": 1327877.9782797953,
+        "original_drill_rule": 411867.4880162393,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902154,
+      "training_seed": 12026,
+      "profit": 2496560.6047040997,
+      "references": {
+        "best_tuned_drill_rule": 2342825.1495448686,
+        "no_drill": 2496560.6047040997,
+        "original_drill_rule": 2306825.1495448686,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902154,
+      "training_seed": 12027,
+      "profit": 2496560.6047040997,
+      "references": {
+        "best_tuned_drill_rule": 2342825.1495448686,
+        "no_drill": 2496560.6047040997,
+        "original_drill_rule": 2306825.1495448686,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902154,
+      "training_seed": 12028,
+      "profit": 2496560.6047040997,
+      "references": {
+        "best_tuned_drill_rule": 2342825.1495448686,
+        "no_drill": 2496560.6047040997,
+        "original_drill_rule": 2306825.1495448686,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902155,
+      "training_seed": 12026,
+      "profit": 2823233.6466100235,
+      "references": {
+        "best_tuned_drill_rule": 1853915.4734072806,
+        "no_drill": 2823233.6466100235,
+        "original_drill_rule": 1817915.4734072806,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902155,
+      "training_seed": 12027,
+      "profit": 2823233.6466100235,
+      "references": {
+        "best_tuned_drill_rule": 1853915.4734072806,
+        "no_drill": 2823233.6466100235,
+        "original_drill_rule": 1817915.4734072806,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902155,
+      "training_seed": 12028,
+      "profit": 2823233.6466100235,
+      "references": {
+        "best_tuned_drill_rule": 1853915.4734072806,
+        "no_drill": 2823233.6466100235,
+        "original_drill_rule": 1817915.4734072806,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902156,
+      "training_seed": 12026,
+      "profit": 3962243.083871083,
+      "references": {
+        "best_tuned_drill_rule": 3854243.083871083,
+        "no_drill": 3962243.083871083,
+        "original_drill_rule": 3791531.7345381584,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902156,
+      "training_seed": 12027,
+      "profit": 3962243.083871083,
+      "references": {
+        "best_tuned_drill_rule": 3854243.083871083,
+        "no_drill": 3962243.083871083,
+        "original_drill_rule": 3791531.7345381584,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902156,
+      "training_seed": 12028,
+      "profit": 3962243.083871083,
+      "references": {
+        "best_tuned_drill_rule": 3854243.083871083,
+        "no_drill": 3962243.083871083,
+        "original_drill_rule": 3791531.7345381584,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902157,
+      "training_seed": 12026,
+      "profit": 2692628.747551888,
+      "references": {
+        "best_tuned_drill_rule": 2596628.747551888,
+        "no_drill": 2692628.747551888,
+        "original_drill_rule": 2436779.007721829,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902157,
+      "training_seed": 12027,
+      "profit": 2692628.747551888,
+      "references": {
+        "best_tuned_drill_rule": 2596628.747551888,
+        "no_drill": 2692628.747551888,
+        "original_drill_rule": 2436779.007721829,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902157,
+      "training_seed": 12028,
+      "profit": 2692628.747551888,
+      "references": {
+        "best_tuned_drill_rule": 2596628.747551888,
+        "no_drill": 2692628.747551888,
+        "original_drill_rule": 2436779.007721829,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902158,
+      "training_seed": 12026,
+      "profit": 5704836.851832109,
+      "references": {
+        "best_tuned_drill_rule": 5867386.001127464,
+        "no_drill": 5716836.851832109,
+        "original_drill_rule": 6015724.513051431,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902158,
+      "training_seed": 12027,
+      "profit": 5716836.851832109,
+      "references": {
+        "best_tuned_drill_rule": 5867386.001127464,
+        "no_drill": 5716836.851832109,
+        "original_drill_rule": 6015724.513051431,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902158,
+      "training_seed": 12028,
+      "profit": 5716836.851832109,
+      "references": {
+        "best_tuned_drill_rule": 5867386.001127464,
+        "no_drill": 5716836.851832109,
+        "original_drill_rule": 6015724.513051431,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902159,
+      "training_seed": 12026,
+      "profit": 3409273.892849083,
+      "references": {
+        "best_tuned_drill_rule": 2578835.7409466966,
+        "no_drill": 3409273.892849083,
+        "original_drill_rule": 2755410.0743380548,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902159,
+      "training_seed": 12027,
+      "profit": 3409273.892849083,
+      "references": {
+        "best_tuned_drill_rule": 2578835.7409466966,
+        "no_drill": 3409273.892849083,
+        "original_drill_rule": 2755410.0743380548,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902159,
+      "training_seed": 12028,
+      "profit": 3409273.892849083,
+      "references": {
+        "best_tuned_drill_rule": 2578835.7409466966,
+        "no_drill": 3409273.892849083,
+        "original_drill_rule": 2755410.0743380548,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902160,
+      "training_seed": 12026,
+      "profit": 4243580.963300879,
+      "references": {
+        "best_tuned_drill_rule": 3452800.5244216747,
+        "no_drill": 4243580.963300879,
+        "original_drill_rule": 3404800.5244216756,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902160,
+      "training_seed": 12027,
+      "profit": 4243580.963300879,
+      "references": {
+        "best_tuned_drill_rule": 3452800.5244216747,
+        "no_drill": 4243580.963300879,
+        "original_drill_rule": 3404800.5244216756,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902160,
+      "training_seed": 12028,
+      "profit": 4243580.963300879,
+      "references": {
+        "best_tuned_drill_rule": 3452800.5244216747,
+        "no_drill": 4243580.963300879,
+        "original_drill_rule": 3404800.5244216756,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902161,
+      "training_seed": 12026,
+      "profit": 4500356.497003331,
+      "references": {
+        "best_tuned_drill_rule": 4428356.497003331,
+        "no_drill": 4500356.497003331,
+        "original_drill_rule": 5206686.967499633,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902161,
+      "training_seed": 12027,
+      "profit": 4500356.497003331,
+      "references": {
+        "best_tuned_drill_rule": 4428356.497003331,
+        "no_drill": 4500356.497003331,
+        "original_drill_rule": 5206686.967499633,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902161,
+      "training_seed": 12028,
+      "profit": 4500356.497003331,
+      "references": {
+        "best_tuned_drill_rule": 4428356.497003331,
+        "no_drill": 4500356.497003331,
+        "original_drill_rule": 5206686.967499633,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902162,
+      "training_seed": 12026,
+      "profit": 8673785.301335962,
+      "references": {
+        "best_tuned_drill_rule": 8589785.301335962,
+        "no_drill": 8673785.301335962,
+        "original_drill_rule": 8505785.301335962,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902162,
+      "training_seed": 12027,
+      "profit": 8673785.301335962,
+      "references": {
+        "best_tuned_drill_rule": 8589785.301335962,
+        "no_drill": 8673785.301335962,
+        "original_drill_rule": 8505785.301335962,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902162,
+      "training_seed": 12028,
+      "profit": 8673785.301335962,
+      "references": {
+        "best_tuned_drill_rule": 8589785.301335962,
+        "no_drill": 8673785.301335962,
+        "original_drill_rule": 8505785.301335962,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902163,
+      "training_seed": 12026,
+      "profit": 3521601.052725809,
+      "references": {
+        "best_tuned_drill_rule": 3413601.0527258087,
+        "no_drill": 3521601.052725809,
+        "original_drill_rule": 3377601.0527258087,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902163,
+      "training_seed": 12027,
+      "profit": 3521601.052725809,
+      "references": {
+        "best_tuned_drill_rule": 3413601.0527258087,
+        "no_drill": 3521601.052725809,
+        "original_drill_rule": 3377601.0527258087,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902163,
+      "training_seed": 12028,
+      "profit": 3521601.052725809,
+      "references": {
+        "best_tuned_drill_rule": 3413601.0527258087,
+        "no_drill": 3521601.052725809,
+        "original_drill_rule": 3377601.0527258087,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902164,
+      "training_seed": 12026,
+      "profit": 3154174.0255766255,
+      "references": {
+        "best_tuned_drill_rule": 3046174.025576626,
+        "no_drill": 3154174.0255766255,
+        "original_drill_rule": 2986174.025576626,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902164,
+      "training_seed": 12027,
+      "profit": 3154174.0255766255,
+      "references": {
+        "best_tuned_drill_rule": 3046174.025576626,
+        "no_drill": 3154174.0255766255,
+        "original_drill_rule": 2986174.025576626,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902164,
+      "training_seed": 12028,
+      "profit": 3154174.0255766255,
+      "references": {
+        "best_tuned_drill_rule": 3046174.025576626,
+        "no_drill": 3154174.0255766255,
+        "original_drill_rule": 2986174.025576626,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902165,
+      "training_seed": 12026,
+      "profit": 1572042.6204037468,
+      "references": {
+        "best_tuned_drill_rule": 1452042.6204037468,
+        "no_drill": 1572042.6204037468,
+        "original_drill_rule": 1404042.6204037473,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902165,
+      "training_seed": 12027,
+      "profit": 1572042.6204037468,
+      "references": {
+        "best_tuned_drill_rule": 1452042.6204037468,
+        "no_drill": 1572042.6204037468,
+        "original_drill_rule": 1404042.6204037473,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902165,
+      "training_seed": 12028,
+      "profit": 1572042.6204037468,
+      "references": {
+        "best_tuned_drill_rule": 1452042.6204037468,
+        "no_drill": 1572042.6204037468,
+        "original_drill_rule": 1404042.6204037473,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902166,
+      "training_seed": 12026,
+      "profit": 3418526.5727801207,
+      "references": {
+        "best_tuned_drill_rule": 3310526.572780121,
+        "no_drill": 3418526.5727801207,
+        "original_drill_rule": 3473909.890582371,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902166,
+      "training_seed": 12027,
+      "profit": 3418526.5727801207,
+      "references": {
+        "best_tuned_drill_rule": 3310526.572780121,
+        "no_drill": 3418526.5727801207,
+        "original_drill_rule": 3473909.890582371,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902166,
+      "training_seed": 12028,
+      "profit": 3418526.5727801207,
+      "references": {
+        "best_tuned_drill_rule": 3310526.572780121,
+        "no_drill": 3418526.5727801207,
+        "original_drill_rule": 3473909.890582371,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902167,
+      "training_seed": 12026,
+      "profit": 766304.8728918061,
+      "references": {
+        "best_tuned_drill_rule": -536939.0974538599,
+        "no_drill": 814304.8728918061,
+        "original_drill_rule": -584939.09745386,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902167,
+      "training_seed": 12027,
+      "profit": 1548908.7413973664,
+      "references": {
+        "best_tuned_drill_rule": -536939.0974538599,
+        "no_drill": 814304.8728918061,
+        "original_drill_rule": -584939.09745386,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902167,
+      "training_seed": 12028,
+      "profit": 693989.235990472,
+      "references": {
+        "best_tuned_drill_rule": -536939.0974538599,
+        "no_drill": 814304.8728918061,
+        "original_drill_rule": -584939.09745386,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902168,
+      "training_seed": 12026,
+      "profit": 3603546.562122079,
+      "references": {
+        "best_tuned_drill_rule": 3525247.3867430794,
+        "no_drill": 3603546.562122079,
+        "original_drill_rule": 3823594.260716913,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902168,
+      "training_seed": 12027,
+      "profit": 3603546.562122079,
+      "references": {
+        "best_tuned_drill_rule": 3525247.3867430794,
+        "no_drill": 3603546.562122079,
+        "original_drill_rule": 3823594.260716913,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902168,
+      "training_seed": 12028,
+      "profit": 3603546.562122079,
+      "references": {
+        "best_tuned_drill_rule": 3525247.3867430794,
+        "no_drill": 3603546.562122079,
+        "original_drill_rule": 3823594.260716913,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902169,
+      "training_seed": 12026,
+      "profit": 1335659.592228577,
+      "references": {
+        "best_tuned_drill_rule": 1227659.592228577,
+        "no_drill": 1335659.592228577,
+        "original_drill_rule": 1195306.988089866,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902169,
+      "training_seed": 12027,
+      "profit": 1335659.592228577,
+      "references": {
+        "best_tuned_drill_rule": 1227659.592228577,
+        "no_drill": 1335659.592228577,
+        "original_drill_rule": 1195306.988089866,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902169,
+      "training_seed": 12028,
+      "profit": 1335659.592228577,
+      "references": {
+        "best_tuned_drill_rule": 1227659.592228577,
+        "no_drill": 1335659.592228577,
+        "original_drill_rule": 1195306.988089866,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902170,
+      "training_seed": 12026,
+      "profit": 6263271.848924623,
+      "references": {
+        "best_tuned_drill_rule": 6155271.848924624,
+        "no_drill": 6263271.848924623,
+        "original_drill_rule": 5921903.121288916,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902170,
+      "training_seed": 12027,
+      "profit": 6263271.848924623,
+      "references": {
+        "best_tuned_drill_rule": 6155271.848924624,
+        "no_drill": 6263271.848924623,
+        "original_drill_rule": 5921903.121288916,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902170,
+      "training_seed": 12028,
+      "profit": 6263271.848924623,
+      "references": {
+        "best_tuned_drill_rule": 6155271.848924624,
+        "no_drill": 6263271.848924623,
+        "original_drill_rule": 5921903.121288916,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902171,
+      "training_seed": 12026,
+      "profit": -41134.048112290795,
+      "references": {
+        "best_tuned_drill_rule": 609786.3314210139,
+        "no_drill": -41134.048112290795,
+        "original_drill_rule": 2546241.9079734026,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902171,
+      "training_seed": 12027,
+      "profit": -41134.048112290795,
+      "references": {
+        "best_tuned_drill_rule": 609786.3314210139,
+        "no_drill": -41134.048112290795,
+        "original_drill_rule": 2546241.9079734026,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902171,
+      "training_seed": 12028,
+      "profit": -41134.048112290795,
+      "references": {
+        "best_tuned_drill_rule": 609786.3314210139,
+        "no_drill": -41134.048112290795,
+        "original_drill_rule": 2546241.9079734026,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902172,
+      "training_seed": 12026,
+      "profit": 4182727.1836148202,
+      "references": {
+        "best_tuned_drill_rule": 4096319.4980730424,
+        "no_drill": 4182727.1836148202,
+        "original_drill_rule": 4197716.8516341355,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902172,
+      "training_seed": 12027,
+      "profit": 4180319.498073042,
+      "references": {
+        "best_tuned_drill_rule": 4096319.4980730424,
+        "no_drill": 4182727.1836148202,
+        "original_drill_rule": 4197716.8516341355,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902172,
+      "training_seed": 12028,
+      "profit": 4158727.1836148202,
+      "references": {
+        "best_tuned_drill_rule": 4096319.4980730424,
+        "no_drill": 4182727.1836148202,
+        "original_drill_rule": 4197716.8516341355,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902173,
+      "training_seed": 12026,
+      "profit": 5234487.424394031,
+      "references": {
+        "best_tuned_drill_rule": 5114487.424394031,
+        "no_drill": 5234487.424394031,
+        "original_drill_rule": 4929763.91346949,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902173,
+      "training_seed": 12027,
+      "profit": 5234487.424394031,
+      "references": {
+        "best_tuned_drill_rule": 5114487.424394031,
+        "no_drill": 5234487.424394031,
+        "original_drill_rule": 4929763.91346949,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902173,
+      "training_seed": 12028,
+      "profit": 5234487.424394031,
+      "references": {
+        "best_tuned_drill_rule": 5114487.424394031,
+        "no_drill": 5234487.424394031,
+        "original_drill_rule": 4929763.91346949,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902174,
+      "training_seed": 12026,
+      "profit": 6240999.860681347,
+      "references": {
+        "best_tuned_drill_rule": 6168999.860681347,
+        "no_drill": 6240999.860681347,
+        "original_drill_rule": 5669019.020468727,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902174,
+      "training_seed": 12027,
+      "profit": 6240999.860681347,
+      "references": {
+        "best_tuned_drill_rule": 6168999.860681347,
+        "no_drill": 6240999.860681347,
+        "original_drill_rule": 5669019.020468727,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902174,
+      "training_seed": 12028,
+      "profit": 6240999.860681347,
+      "references": {
+        "best_tuned_drill_rule": 6168999.860681347,
+        "no_drill": 6240999.860681347,
+        "original_drill_rule": 5669019.020468727,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902175,
+      "training_seed": 12026,
+      "profit": 6538860.925967926,
+      "references": {
+        "best_tuned_drill_rule": 6454860.925967926,
+        "no_drill": 6538860.925967926,
+        "original_drill_rule": 6358860.925967927,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902175,
+      "training_seed": 12027,
+      "profit": 6538860.925967926,
+      "references": {
+        "best_tuned_drill_rule": 6454860.925967926,
+        "no_drill": 6538860.925967926,
+        "original_drill_rule": 6358860.925967927,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902175,
+      "training_seed": 12028,
+      "profit": 6538860.925967926,
+      "references": {
+        "best_tuned_drill_rule": 6454860.925967926,
+        "no_drill": 6538860.925967926,
+        "original_drill_rule": 6358860.925967927,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902176,
+      "training_seed": 12026,
+      "profit": 1451060.4096753148,
+      "references": {
+        "best_tuned_drill_rule": 1367060.4096753146,
+        "no_drill": 1451060.4096753148,
+        "original_drill_rule": 1611099.8969207502,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902176,
+      "training_seed": 12027,
+      "profit": 1451060.4096753148,
+      "references": {
+        "best_tuned_drill_rule": 1367060.4096753146,
+        "no_drill": 1451060.4096753148,
+        "original_drill_rule": 1611099.8969207502,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902176,
+      "training_seed": 12028,
+      "profit": 1451060.4096753148,
+      "references": {
+        "best_tuned_drill_rule": 1367060.4096753146,
+        "no_drill": 1451060.4096753148,
+        "original_drill_rule": 1611099.8969207502,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902177,
+      "training_seed": 12026,
+      "profit": 2679625.123324092,
+      "references": {
+        "best_tuned_drill_rule": 2559625.1233240925,
+        "no_drill": 2679625.123324092,
+        "original_drill_rule": 2511625.123324092,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902177,
+      "training_seed": 12027,
+      "profit": 2679625.123324092,
+      "references": {
+        "best_tuned_drill_rule": 2559625.1233240925,
+        "no_drill": 2679625.123324092,
+        "original_drill_rule": 2511625.123324092,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902177,
+      "training_seed": 12028,
+      "profit": 2679625.123324092,
+      "references": {
+        "best_tuned_drill_rule": 2559625.1233240925,
+        "no_drill": 2679625.123324092,
+        "original_drill_rule": 2511625.123324092,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902178,
+      "training_seed": 12026,
+      "profit": 1815270.0125027401,
+      "references": {
+        "best_tuned_drill_rule": 1731270.0125027406,
+        "no_drill": 1815270.0125027401,
+        "original_drill_rule": 1901022.223490958,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902178,
+      "training_seed": 12027,
+      "profit": 1815270.0125027401,
+      "references": {
+        "best_tuned_drill_rule": 1731270.0125027406,
+        "no_drill": 1815270.0125027401,
+        "original_drill_rule": 1901022.223490958,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902178,
+      "training_seed": 12028,
+      "profit": 1815270.0125027401,
+      "references": {
+        "best_tuned_drill_rule": 1731270.0125027406,
+        "no_drill": 1815270.0125027401,
+        "original_drill_rule": 1901022.223490958,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902179,
+      "training_seed": 12026,
+      "profit": 3003615.713306216,
+      "references": {
+        "best_tuned_drill_rule": 2919615.713306216,
+        "no_drill": 3003615.713306216,
+        "original_drill_rule": 2859615.7133062165,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902179,
+      "training_seed": 12027,
+      "profit": 3003615.713306216,
+      "references": {
+        "best_tuned_drill_rule": 2919615.713306216,
+        "no_drill": 3003615.713306216,
+        "original_drill_rule": 2859615.7133062165,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902179,
+      "training_seed": 12028,
+      "profit": 3003615.713306216,
+      "references": {
+        "best_tuned_drill_rule": 2919615.713306216,
+        "no_drill": 3003615.713306216,
+        "original_drill_rule": 2859615.7133062165,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902180,
+      "training_seed": 12026,
+      "profit": 1530306.1060716175,
+      "references": {
+        "best_tuned_drill_rule": -25831.56319509943,
+        "no_drill": 701506.0592783656,
+        "original_drill_rule": -49831.563195099305,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902180,
+      "training_seed": 12027,
+      "profit": 641506.0592783656,
+      "references": {
+        "best_tuned_drill_rule": -25831.56319509943,
+        "no_drill": 701506.0592783656,
+        "original_drill_rule": -49831.563195099305,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902180,
+      "training_seed": 12028,
+      "profit": 521506.05927836546,
+      "references": {
+        "best_tuned_drill_rule": -25831.56319509943,
+        "no_drill": 701506.0592783656,
+        "original_drill_rule": -49831.563195099305,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902181,
+      "training_seed": 12026,
+      "profit": 2093577.758418717,
+      "references": {
+        "best_tuned_drill_rule": 1985577.7584187167,
+        "no_drill": 2093577.758418717,
+        "original_drill_rule": 1937577.7584187167,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902181,
+      "training_seed": 12027,
+      "profit": 2093577.758418717,
+      "references": {
+        "best_tuned_drill_rule": 1985577.7584187167,
+        "no_drill": 2093577.758418717,
+        "original_drill_rule": 1937577.7584187167,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902181,
+      "training_seed": 12028,
+      "profit": 2093577.758418717,
+      "references": {
+        "best_tuned_drill_rule": 1985577.7584187167,
+        "no_drill": 2093577.758418717,
+        "original_drill_rule": 1937577.7584187167,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902182,
+      "training_seed": 12026,
+      "profit": 2885836.0632822346,
+      "references": {
+        "best_tuned_drill_rule": 2801836.0632822346,
+        "no_drill": 2885836.0632822346,
+        "original_drill_rule": 2753095.459042645,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902182,
+      "training_seed": 12027,
+      "profit": 2885836.0632822346,
+      "references": {
+        "best_tuned_drill_rule": 2801836.0632822346,
+        "no_drill": 2885836.0632822346,
+        "original_drill_rule": 2753095.459042645,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902182,
+      "training_seed": 12028,
+      "profit": 2885836.0632822346,
+      "references": {
+        "best_tuned_drill_rule": 2801836.0632822346,
+        "no_drill": 2885836.0632822346,
+        "original_drill_rule": 2753095.459042645,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902183,
+      "training_seed": 12026,
+      "profit": 4027025.466381664,
+      "references": {
+        "best_tuned_drill_rule": 1643727.2936229578,
+        "no_drill": 4075025.466381663,
+        "original_drill_rule": 1607727.2936229575,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902183,
+      "training_seed": 12027,
+      "profit": 3895025.466381664,
+      "references": {
+        "best_tuned_drill_rule": 1643727.2936229578,
+        "no_drill": 4075025.466381663,
+        "original_drill_rule": 1607727.2936229575,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902183,
+      "training_seed": 12028,
+      "profit": 3916959.815020758,
+      "references": {
+        "best_tuned_drill_rule": 1643727.2936229578,
+        "no_drill": 4075025.466381663,
+        "original_drill_rule": 1607727.2936229575,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902184,
+      "training_seed": 12026,
+      "profit": 5474804.33262596,
+      "references": {
+        "best_tuned_drill_rule": 5402804.33262596,
+        "no_drill": 5474804.33262596,
+        "original_drill_rule": 5809065.232069535,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902184,
+      "training_seed": 12027,
+      "profit": 5474804.33262596,
+      "references": {
+        "best_tuned_drill_rule": 5402804.33262596,
+        "no_drill": 5474804.33262596,
+        "original_drill_rule": 5809065.232069535,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902184,
+      "training_seed": 12028,
+      "profit": 5474804.33262596,
+      "references": {
+        "best_tuned_drill_rule": 5402804.33262596,
+        "no_drill": 5474804.33262596,
+        "original_drill_rule": 5809065.232069535,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902185,
+      "training_seed": 12026,
+      "profit": 4810093.32987392,
+      "references": {
+        "best_tuned_drill_rule": 4726093.32987392,
+        "no_drill": 4810093.32987392,
+        "original_drill_rule": 4338317.515361467,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902185,
+      "training_seed": 12027,
+      "profit": 4810093.32987392,
+      "references": {
+        "best_tuned_drill_rule": 4726093.32987392,
+        "no_drill": 4810093.32987392,
+        "original_drill_rule": 4338317.515361467,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902185,
+      "training_seed": 12028,
+      "profit": 4810093.32987392,
+      "references": {
+        "best_tuned_drill_rule": 4726093.32987392,
+        "no_drill": 4810093.32987392,
+        "original_drill_rule": 4338317.515361467,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902186,
+      "training_seed": 12026,
+      "profit": 3936296.2172498973,
+      "references": {
+        "best_tuned_drill_rule": 3852296.2172498973,
+        "no_drill": 3936296.2172498973,
+        "original_drill_rule": 3264633.6213822085,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902186,
+      "training_seed": 12027,
+      "profit": 3936296.2172498973,
+      "references": {
+        "best_tuned_drill_rule": 3852296.2172498973,
+        "no_drill": 3936296.2172498973,
+        "original_drill_rule": 3264633.6213822085,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902186,
+      "training_seed": 12028,
+      "profit": 3936296.2172498973,
+      "references": {
+        "best_tuned_drill_rule": 3852296.2172498973,
+        "no_drill": 3936296.2172498973,
+        "original_drill_rule": 3264633.6213822085,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902187,
+      "training_seed": 12026,
+      "profit": 5986052.205417635,
+      "references": {
+        "best_tuned_drill_rule": 5914052.205417635,
+        "no_drill": 6022052.205417635,
+        "original_drill_rule": 5854052.205417634,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902187,
+      "training_seed": 12027,
+      "profit": 5962052.205417635,
+      "references": {
+        "best_tuned_drill_rule": 5914052.205417635,
+        "no_drill": 6022052.205417635,
+        "original_drill_rule": 5854052.205417634,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902187,
+      "training_seed": 12028,
+      "profit": 5914052.205417635,
+      "references": {
+        "best_tuned_drill_rule": 5914052.205417635,
+        "no_drill": 6022052.205417635,
+        "original_drill_rule": 5854052.205417634,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902188,
+      "training_seed": 12026,
+      "profit": 2535860.0295274453,
+      "references": {
+        "best_tuned_drill_rule": 2439860.0295274444,
+        "no_drill": 2535860.0295274453,
+        "original_drill_rule": 2367860.029527445,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902188,
+      "training_seed": 12027,
+      "profit": 2535860.0295274453,
+      "references": {
+        "best_tuned_drill_rule": 2439860.0295274444,
+        "no_drill": 2535860.0295274453,
+        "original_drill_rule": 2367860.029527445,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902188,
+      "training_seed": 12028,
+      "profit": 2535860.0295274453,
+      "references": {
+        "best_tuned_drill_rule": 2439860.0295274444,
+        "no_drill": 2535860.0295274453,
+        "original_drill_rule": 2367860.029527445,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902189,
+      "training_seed": 12026,
+      "profit": 7523119.77564541,
+      "references": {
+        "best_tuned_drill_rule": 7427119.77564541,
+        "no_drill": 7523119.77564541,
+        "original_drill_rule": 7545749.463240056,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902189,
+      "training_seed": 12027,
+      "profit": 7523119.77564541,
+      "references": {
+        "best_tuned_drill_rule": 7427119.77564541,
+        "no_drill": 7523119.77564541,
+        "original_drill_rule": 7545749.463240056,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902189,
+      "training_seed": 12028,
+      "profit": 7523119.77564541,
+      "references": {
+        "best_tuned_drill_rule": 7427119.77564541,
+        "no_drill": 7523119.77564541,
+        "original_drill_rule": 7545749.463240056,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902190,
+      "training_seed": 12026,
+      "profit": 2134728.3695935803,
+      "references": {
+        "best_tuned_drill_rule": 2002728.36959358,
+        "no_drill": 2134728.3695935803,
+        "original_drill_rule": 1966728.36959358,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902190,
+      "training_seed": 12027,
+      "profit": 2134728.3695935803,
+      "references": {
+        "best_tuned_drill_rule": 2002728.36959358,
+        "no_drill": 2134728.3695935803,
+        "original_drill_rule": 1966728.36959358,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902190,
+      "training_seed": 12028,
+      "profit": 2134728.3695935803,
+      "references": {
+        "best_tuned_drill_rule": 2002728.36959358,
+        "no_drill": 2134728.3695935803,
+        "original_drill_rule": 1966728.36959358,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902191,
+      "training_seed": 12026,
+      "profit": 3589607.7813970465,
+      "references": {
+        "best_tuned_drill_rule": 6258553.235360808,
+        "no_drill": 3589607.7813970465,
+        "original_drill_rule": 3515769.2701623463,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902191,
+      "training_seed": 12027,
+      "profit": 3589607.7813970465,
+      "references": {
+        "best_tuned_drill_rule": 6258553.235360808,
+        "no_drill": 3589607.7813970465,
+        "original_drill_rule": 3515769.2701623463,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902191,
+      "training_seed": 12028,
+      "profit": 3589607.7813970465,
+      "references": {
+        "best_tuned_drill_rule": 6258553.235360808,
+        "no_drill": 3589607.7813970465,
+        "original_drill_rule": 3515769.2701623463,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902192,
+      "training_seed": 12026,
+      "profit": 1241865.8365136434,
+      "references": {
+        "best_tuned_drill_rule": 1142397.0754467116,
+        "no_drill": 1241865.8365136434,
+        "original_drill_rule": 812115.4569637853,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902192,
+      "training_seed": 12027,
+      "profit": 1241865.8365136434,
+      "references": {
+        "best_tuned_drill_rule": 1142397.0754467116,
+        "no_drill": 1241865.8365136434,
+        "original_drill_rule": 812115.4569637853,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902192,
+      "training_seed": 12028,
+      "profit": 1241865.8365136434,
+      "references": {
+        "best_tuned_drill_rule": 1142397.0754467116,
+        "no_drill": 1241865.8365136434,
+        "original_drill_rule": 812115.4569637853,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902193,
+      "training_seed": 12026,
+      "profit": 3853899.9927201406,
+      "references": {
+        "best_tuned_drill_rule": 3889899.9927201406,
+        "no_drill": 4009899.9927201406,
+        "original_drill_rule": 3882286.3071740987,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902193,
+      "training_seed": 12027,
+      "profit": 4009899.9927201406,
+      "references": {
+        "best_tuned_drill_rule": 3889899.9927201406,
+        "no_drill": 4009899.9927201406,
+        "original_drill_rule": 3882286.3071740987,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902193,
+      "training_seed": 12028,
+      "profit": 4009899.9927201406,
+      "references": {
+        "best_tuned_drill_rule": 3889899.9927201406,
+        "no_drill": 4009899.9927201406,
+        "original_drill_rule": 3882286.3071740987,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902194,
+      "training_seed": 12026,
+      "profit": 4979220.836657088,
+      "references": {
+        "best_tuned_drill_rule": 4883220.836657087,
+        "no_drill": 4979220.836657088,
+        "original_drill_rule": 6739301.016156326,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902194,
+      "training_seed": 12027,
+      "profit": 4979220.836657088,
+      "references": {
+        "best_tuned_drill_rule": 4883220.836657087,
+        "no_drill": 4979220.836657088,
+        "original_drill_rule": 6739301.016156326,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902194,
+      "training_seed": 12028,
+      "profit": 4979220.836657088,
+      "references": {
+        "best_tuned_drill_rule": 4883220.836657087,
+        "no_drill": 4979220.836657088,
+        "original_drill_rule": 6739301.016156326,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902195,
+      "training_seed": 12026,
+      "profit": 2679514.8306751926,
+      "references": {
+        "best_tuned_drill_rule": 2595514.8306751926,
+        "no_drill": 2679514.8306751926,
+        "original_drill_rule": 2716473.487952136,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902195,
+      "training_seed": 12027,
+      "profit": 2679514.8306751926,
+      "references": {
+        "best_tuned_drill_rule": 2595514.8306751926,
+        "no_drill": 2679514.8306751926,
+        "original_drill_rule": 2716473.487952136,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902195,
+      "training_seed": 12028,
+      "profit": 2679514.8306751926,
+      "references": {
+        "best_tuned_drill_rule": 2595514.8306751926,
+        "no_drill": 2679514.8306751926,
+        "original_drill_rule": 2716473.487952136,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902196,
+      "training_seed": 12026,
+      "profit": 7764584.013092716,
+      "references": {
+        "best_tuned_drill_rule": 7680584.013092716,
+        "no_drill": 7764584.013092716,
+        "original_drill_rule": 8448456.297476524,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902196,
+      "training_seed": 12027,
+      "profit": 7764584.013092716,
+      "references": {
+        "best_tuned_drill_rule": 7680584.013092716,
+        "no_drill": 7764584.013092716,
+        "original_drill_rule": 8448456.297476524,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902196,
+      "training_seed": 12028,
+      "profit": 7764584.013092716,
+      "references": {
+        "best_tuned_drill_rule": 7680584.013092716,
+        "no_drill": 7764584.013092716,
+        "original_drill_rule": 8448456.297476524,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902197,
+      "training_seed": 12026,
+      "profit": 1733648.9500932256,
+      "references": {
+        "best_tuned_drill_rule": 1673648.9500932256,
+        "no_drill": 1769648.9500932256,
+        "original_drill_rule": 3198400.723614307,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902197,
+      "training_seed": 12027,
+      "profit": 1745648.9500932256,
+      "references": {
+        "best_tuned_drill_rule": 1673648.9500932256,
+        "no_drill": 1769648.9500932256,
+        "original_drill_rule": 3198400.723614307,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902197,
+      "training_seed": 12028,
+      "profit": 1637648.9500932256,
+      "references": {
+        "best_tuned_drill_rule": 1673648.9500932256,
+        "no_drill": 1769648.9500932256,
+        "original_drill_rule": 3198400.723614307,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902198,
+      "training_seed": 12026,
+      "profit": 2161434.2124738786,
+      "references": {
+        "best_tuned_drill_rule": 2041434.2124738784,
+        "no_drill": 2161434.2124738786,
+        "original_drill_rule": 1974270.279684718,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902198,
+      "training_seed": 12027,
+      "profit": 2704641.106032315,
+      "references": {
+        "best_tuned_drill_rule": 2041434.2124738784,
+        "no_drill": 2161434.2124738786,
+        "original_drill_rule": 1974270.279684718,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902198,
+      "training_seed": 12028,
+      "profit": 2003300.5485018943,
+      "references": {
+        "best_tuned_drill_rule": 2041434.2124738784,
+        "no_drill": 2161434.2124738786,
+        "original_drill_rule": 1974270.279684718,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902199,
+      "training_seed": 12026,
+      "profit": 2415911.992748047,
+      "references": {
+        "best_tuned_drill_rule": 2295911.992748048,
+        "no_drill": 2415911.992748047,
+        "original_drill_rule": 2539153.248687961,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902199,
+      "training_seed": 12027,
+      "profit": 2415911.992748047,
+      "references": {
+        "best_tuned_drill_rule": 2295911.992748048,
+        "no_drill": 2415911.992748047,
+        "original_drill_rule": 2539153.248687961,
+        "idle": 0.0
+      }
+    },
+    {
+      "seed": 902199,
+      "training_seed": 12028,
+      "profit": 2415911.992748047,
+      "references": {
+        "best_tuned_drill_rule": 2295911.992748048,
+        "no_drill": 2415911.992748047,
+        "original_drill_rule": 2539153.248687961,
+        "idle": 0.0
+      }
+    }
+  ]
+}
