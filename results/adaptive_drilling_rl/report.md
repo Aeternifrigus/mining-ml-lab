@@ -1,6 +1,10 @@
-# Adaptive drilling RL results
+# Adaptive drilling: PPO for geological information acquisition
 
-RL controls only whether and where to drill for geological information. The frozen tuned rule handles digging, assignment, and reclaim. This is a new exploratory role, not a reopening of dispatch results.
+## Executive summary
+
+PPO is used as a bounded information-acquisition policy. It chooses no drill or one unrevealed face; the frozen tuned rule controls digging, assignment, and reclaim. The study uses only generated simulator mines and follows the separate exploratory protocol in the [preregistration](../../PREREGISTRATION_ADAPTIVE_DRILLING_RL.md).
+
+On 200 fresh final mines, all three PPO seeds passed the registered mean, median, confidence-interval, and loss-rate gate against the tuning-selected thresholded drilling rule. The lift was +2.88% to +4.38% on mean and +5.34% to +5.50% on median. The no-drill policy was nearly tied and had higher mean profit than one PPO seed, so the result is a scoped win over the selected drilling rule, not evidence that RL beats every baseline.
 
 Final mines were opened once after the study code and selected checkpoints were frozen. Each training seed is compared on identical final mines with the tuning-selected drill rule. The registered gate is against that selected rule. No-drill and original-drill comparisons are reported separately so a pass against the selected reference is not mistaken for winning against every baseline.
 

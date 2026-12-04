@@ -1,15 +1,26 @@
 # mine-stockpile-rl
 
-Shift-by-shift ore stockpile and blending control for an open-pit mine, solved three ways inside
-one simulator: simple rules, a rolling-horizon MILP built from the published mining-optimization
-literature, and a PPO agent. A hindsight MILP (perfect knowledge of the future) provides the
-yardstick.
+An experimental open-pit mine simulator for sequential decisions about digging, blending, equipment, and information gathering. It compares hand-built operating rules, planning methods, supervised models, and PPO policies on generated mine scenarios.
 
 Author: Aeternifrigus. Plain-language background documents are in [`docs/`](docs).
 
-## RL case studies
+## Featured case study: learning when to drill
 
-The historical [RL Hero claim](RL_HERO_RESULTS.md) is withdrawn. The newer comparisons below distinguish exploratory findings, opportunity gates and held-out RL results. [Phase 5 chronology](PREREGISTRATION_RL_FAIR_TEST.md)
+RL has a bounded operational role in this study. At each shift it chooses whether to drill for geological information and, if so, which face to sample. A frozen conventional policy continues to handle digging, stockpile assignment, and reclaim. The study was selected after earlier dispatch and PPO gates failed, and was registered as a separate exploratory test. The complete chronology and protocol remain in the history table below and in the [preregistration](PREREGISTRATION_ADAPTIVE_DRILLING_RL.md).
+
+The model trained only on synthetic simulator episodes. It used 200 tuning mines, 200 validation mines for checkpoint selection, and 200 fresh final mines opened once. Three PPO seeds completed 300 updates each. Against the tuning-selected thresholded drilling rule, all three passed the registered gate:
+
+| PPO seed | Mean lift | Median lift | 95% lower bounds, mean and median | Final mines lost |
+|---:|---:|---:|---:|---:|
+| 12026 | +3.77% | +5.50% | +1.34%, +2.24% | 7.0% |
+| 12027 | +4.38% | +5.50% | +1.92%, +1.90% | 7.5% |
+| 12028 | +2.88% | +5.34% | +0.57%, +1.35% | 14.0% |
+
+The scope matters: a simple no-drill policy was nearly tied with the learned policy and had higher mean profit than one PPO seed. This supports a narrow win over the selected drilling rule, not a general claim that RL beats every baseline. The [full report](results/adaptive_drilling_rl/report.md) includes paired comparisons, losses, worst mines, and reference-policy results. All data are synthetic, not real mine records.
+
+## Research history and case studies
+
+The historical [RL Hero claim](RL_HERO_RESULTS.md) is withdrawn. The table keeps prior opportunities, failed gates, and held-out results visible. See the [Phase 5 chronology](PREREGISTRATION_RL_FAIR_TEST.md) and [adaptive drilling preregistration](PREREGISTRATION_ADAPTIVE_DRILLING_RL.md).
 
 | World or attempt | Opponent | Gate or comparison | Result | Lesson |
 |---|---|---|---|---|
