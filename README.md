@@ -1,4 +1,6 @@
-# Mining ML study: where does learning help in open-pit planning?
+# mine-stockpile-ml
+
+## Where does learning help in open-pit planning?
 
 This project tests where machine learning adds value in open-pit mine planning, using synthetic mines and conventional baselines. It covers grade estimation and adaptive rules, learned congestion forecasting, and reinforcement learning for specific decisions such as drilling for geological information.
 
