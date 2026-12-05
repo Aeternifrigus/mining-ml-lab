@@ -2,7 +2,7 @@
 
 ## Chronology
 
-This is exploratory and follows several failed gates. The historical "RL Hero" claim is withdrawn. The original Moderate 3 comparison used a weak rule. The checkpoint audit beat the retuned rule by 0.361M on mean and failed idle and constant-draw comparisons. The bounded-cost calibration passed the loss-size requirement and failed the per-mine idle gate. Moderate 3 tail calibration passed the validation gate, then failed the final RL criterion with zero of three seeds passing.
+This is exploratory and follows several failed gates. The initial Moderate 3 comparison was withdrawn because it used a weak rule. The checkpoint audit beat the retuned rule by 0.361M on mean and failed idle and constant-draw comparisons. The bounded-cost calibration passed the loss-size requirement and failed the per-mine idle gate. Moderate 3 tail calibration passed the validation gate, then failed the final RL criterion with zero of three seeds passing.
 
 Drift V1 failed the oracle opportunity gate (-33.45% mean, -33.54% median), the regime-informed amendment (2.65%, 1.85%) and Route 1 (2.84%, 1.97%, below its 5% thresholds). Drift V2 Route 2 failed (2.96%, 1.53%). These failures kept PPO and final evaluation closed.
 

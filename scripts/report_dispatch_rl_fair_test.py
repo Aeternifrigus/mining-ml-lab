@@ -156,7 +156,7 @@ def report():
         writer.writeheader()
         writer.writerows(business)
     lines += ["", "Regenerate with `python scripts/report_dispatch_rl_fair_test.py`.", "",
-              "[Preregistration and chronology](../../PREREGISTRATION_RL_FAIR_TEST.md) · "
+              "[Preregistration and chronology](../../docs/experiments/PREREGISTRATION_RL_FAIR_TEST.md) · "
               "[Final paired results](final.json) · [Frozen manifest](manifest.json)"]
     (OUT / "report.md").write_text("\n".join(lines) + "\n")
 

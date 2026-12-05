@@ -600,9 +600,9 @@ def policy_validation(rows, params, settings):
 
 
 def config_hashes():
-    paths = ("PREREGISTRATION_LEARNED_CONGESTION_FORECASTER.md",
-             "PREREGISTRATION_LEARNED_CONGESTION_FORECASTER_AMENDMENT.md",
-             "PREREGISTRATION_LEARNED_CONGESTION_FORECASTER_EXECUTION_AMENDMENT.md",
+    paths = ("docs/experiments/PREREGISTRATION_LEARNED_CONGESTION_FORECASTER.md",
+             "docs/experiments/PREREGISTRATION_LEARNED_CONGESTION_FORECASTER_AMENDMENT.md",
+             "docs/experiments/PREREGISTRATION_LEARNED_CONGESTION_FORECASTER_EXECUTION_AMENDMENT.md",
              "scripts/learned_congestion_forecaster.py", "scripts/report_learned_congestion_forecaster.py",
              "src/minerl/dispatch_v3.py",
              "src/minerl/dispatch_rom_control.py", "src/minerl/dispatch_rom_confirm.py",

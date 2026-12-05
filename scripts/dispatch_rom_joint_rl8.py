@@ -162,7 +162,7 @@ def sha(path):
 
 
 def config():
-    files = ("PREREGISTRATION_ROM_JOINT_RL8.md", "scripts/dispatch_rom_joint_rl8.py",
+    files = ("docs/experiments/PREREGISTRATION_ROM_JOINT_RL8.md", "scripts/dispatch_rom_joint_rl8.py",
              "src/minerl/rom_joint_synthetic.py", "src/minerl/dispatch_v3.py",
              "src/minerl/dispatch_rom_control.py", "src/minerl/dispatch_rom_confirm.py",
              "scripts/dispatch_rl_fair_sim.py", "scripts/dispatch_rom_rl_exploratory.py",

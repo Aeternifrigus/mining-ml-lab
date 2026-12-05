@@ -13,4 +13,4 @@ The planner evaluates exact simulator steps with privileged regime information. 
 
 The run was restarted after a performance-only change to state cloning and mining-plan caching. It retained the completed horizon-4 sweep. The optimized implementation reproduced the stored actions' resulting profits and accepted-change counts on four tuning mines checked against the original implementation. The interruption log is retained.
 
-[Preregistration](../../../PREREGISTRATION_DRIFT_ROUTE1.md) · [Validation data](validation.json) · [Run log](run.log)
+[Preregistration](../../../docs/experiments/PREREGISTRATION_DRIFT_ROUTE1.md) · [Validation data](validation.json) · [Run log](run.log)

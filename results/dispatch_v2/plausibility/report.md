@@ -17,4 +17,4 @@ The long-outage column counts failures that started in the episode and had repai
 
 No opponents were tuned, no ceiling or gate ran, and no PPO or final evaluation was run. V1 and V2 final seeds remain unopened.
 
-[ROM preregistration](../../../PREREGISTRATION_DISPATCH_V2_ROM.md) · [V1 plausibility](../../dispatch_v1/plausibility/report.md) · [Summary](plausibility_summary.csv) · [Per-mine results](plausibility_by_mine.csv) · [Worst five](worst_five_by_size.csv) · [Checkpoint](plausibility_checkpoint.json)
+[ROM preregistration](../../../docs/experiments/PREREGISTRATION_DISPATCH_V2_ROM.md) · [V1 plausibility](../../dispatch_v1/plausibility/report.md) · [Summary](plausibility_summary.csv) · [Per-mine results](plausibility_by_mine.csv) · [Worst five](worst_five_by_size.csv) · [Checkpoint](plausibility_checkpoint.json)

@@ -53,7 +53,7 @@ def main():
         "Dispatch V3.2 previously failed its adaptive-versus-static opportunity condition at "
         "4, 6 and 8 shovels. Dispatch V1, V2 ROM, V3 and V3.1 reached only plausibility. "
         "The exploratory six-shovel ROM pilot passed its own gate. "
-        "[Protocol history](../../PREREGISTRATION_ROM_CONFIRM.md)", "",
+        "[Protocol history](../../docs/experiments/PREREGISTRATION_ROM_CONFIRM.md)", "",
         "## Public-information replay", "",
         "| Condition | Pilot reference | Mean lift | Below 3% | Exact planner profit parity |",
         "|---|---|---:|---|---|",
@@ -117,7 +117,7 @@ def main():
                              f"{latency(group, 'reclaim'):.1f} |")
     else:
         raise RuntimeError("The passing confirmation needs its registered RL final stage")
-    lines += ["", "[Protocol](../../PREREGISTRATION_ROM_CONFIRM.md) · "
+    lines += ["", "[Protocol](../../docs/experiments/PREREGISTRATION_ROM_CONFIRM.md) · "
               "[Confirmation rows and intervals](confirmation.json) · "
               "[Public replay](information_replay.json) · [Tuning selections](selected.json)"]
     (OUT / "report.md").write_text("\n".join(lines) + "\n")

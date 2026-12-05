@@ -4,13 +4,13 @@ import sys
 from pathlib import Path
 sys.path.insert(0, 'src')
 
-from minerl.multispec_config import MultiSpecParams, multispec_rl_hero
+from minerl.multispec_config import MultiSpecParams, multispec_high_uncertainty
 from minerl.multispec import make_multispec_mine_and_scenario, MultiSpecSim
 from minerl.rl_multispec import MultiSpecRLAgent, MultiSpecRLConfig, run_rl_episode
 
 def create_moderate3_params():
     """Create Moderate 3 calibrated parameters."""
-    base = multispec_rl_hero().to_dict()
+    base = multispec_high_uncertainty().to_dict()
     test = dict(
         base_price=110.0, proc_cost=3.0,
         band_lo=50.0, band_hi=70.0, band_penalty=5.0,

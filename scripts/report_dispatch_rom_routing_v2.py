@@ -164,7 +164,7 @@ def main():
                   "[Final per-mine results](final.json) · [Frozen checkpoint manifest](rl_manifest.json)"]
     else:
         raise RuntimeError("Passing sizes require the registered RL and final phases")
-    lines += ["", "[Preregistration](../../PREREGISTRATION_ROM_ROUTING_V2.md) · "
+    lines += ["", "[Preregistration](../../docs/experiments/PREREGISTRATION_ROM_ROUTING_V2.md) · "
               "[Archived replay rows](diagnosis.json) · [Fresh per-mine rows](gate.json) · "
               "[Frozen tuning selections](selected.json)"]
     (OUT / "report.md").write_text("\n".join(lines) + "\n")

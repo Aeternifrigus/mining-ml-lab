@@ -1428,7 +1428,7 @@ wheels = [
 ]
 
 [[package]]
-name = "minerl"
+name = "mining-ml-lab"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

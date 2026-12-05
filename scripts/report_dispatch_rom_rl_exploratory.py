@@ -101,7 +101,7 @@ def main():
         for row in cell["worst"]:
             lines.append(f"| {cell['size']} | {cell['seed']} | {row['seed']} | {row['planner']:,.0f} | "
                          f"{row['reference']:,.0f} | {row['delta']:+,.0f} |")
-    lines += ["", "[Preregistration](../../PREREGISTRATION_ROM_RL_EXPLORATORY.md) · "
+    lines += ["", "[Preregistration](../../docs/experiments/PREREGISTRATION_ROM_RL_EXPLORATORY.md) · "
               "[Final paired results](final.json) · [Frozen manifest](manifest.json) · [Tuning](tuning.json)"]
     (OUT / "report.md").write_text("\n".join(lines) + "\n")
 

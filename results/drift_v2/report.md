@@ -29,4 +29,4 @@ No third world was built. Drift V1 final seeds also remained unopened.
 
 [Validation data](validation.json) · [Run log](run.log)
 
-[Drift V2 preregistration and source notes](../../PREREGISTRATION_DRIFT_V2.md) · [Drift V1 Route 1 report](../drift_v1/route1/report.md)
+[Drift V2 preregistration and source notes](../../docs/experiments/PREREGISTRATION_DRIFT_V2.md) · [Drift V1 Route 1 report](../drift_v1/route1/report.md)

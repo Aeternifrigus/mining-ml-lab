@@ -127,4 +127,4 @@ Timings include public-state transfer and controller execution during concurrent
 | 2 | Severe | joint | 10329 | 13,913,712 | 26,007,522 | -12,093,810 |
 | 2 | Severe | joint | 10367 | 18,254,648 | 29,470,585 | -11,215,938 |
 
-[Preregistration](../../PREREGISTRATION_ROM_JOINT_RL8.md) · [Final paired results](final.json) · [Frozen manifest](manifest.json)
+[Preregistration](../../docs/experiments/PREREGISTRATION_ROM_JOINT_RL8.md) · [Final paired results](final.json) · [Frozen manifest](manifest.json)

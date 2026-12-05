@@ -29,4 +29,4 @@ The regime-informed reference receives the true current regime and uses its tune
 
 Run the amendment with `python scripts/drift_amendment.py --workers 8` using the original Drift V1 tuned and gate files. The amendment reuses the original conventional validation profits and never reads the final split unless its own gate passes.
 
-[Amendment](../../PREREGISTRATION_DRIFT_AMENDMENT.md) · [Validation data](drift_v1_amendment_gate.json) · [Run log](drift_v1_amendment_run.log)
+[Amendment](../../docs/experiments/PREREGISTRATION_DRIFT_AMENDMENT.md) · [Validation data](drift_v1_amendment_gate.json) · [Run log](drift_v1_amendment_run.log)

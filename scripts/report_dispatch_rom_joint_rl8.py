@@ -89,7 +89,7 @@ def main():
         for pair in row["worst"]:
             lines.append(f"| {row['seed']} | {condition(row['severe'])} | {row['reference']} | {pair['seed']} | "
                          f"{pair['planner']:,.0f} | {pair['reference']:,.0f} | {pair['delta']:+,.0f} |")
-    lines += ["", "[Preregistration](../../PREREGISTRATION_ROM_JOINT_RL8.md) · "
+    lines += ["", "[Preregistration](../../docs/experiments/PREREGISTRATION_ROM_JOINT_RL8.md) · "
               "[Final paired results](final.json) · [Frozen manifest](manifest.json)"]
     (OUT / "report.md").write_text("\n".join(lines) + "\n")
 

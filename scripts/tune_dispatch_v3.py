@@ -66,9 +66,9 @@ def make_policy(name, params):
 
 
 def config(size, name):
-    files = ("PREREGISTRATION_DISPATCH_V3.md", "PREREGISTRATION_DISPATCH_V3_AMENDMENT.md",
-             "PREREGISTRATION_DISPATCH_V3_AMENDMENT2.md", "PREREGISTRATION_DISPATCH_V3_AMENDMENT3.md",
-             "DISPATCH_V3_SCENARIO.md", "src/minerl/dispatch_v3.py", "scripts/tune_dispatch_v3.py")
+    files = ("docs/experiments/PREREGISTRATION_DISPATCH_V3.md", "docs/experiments/PREREGISTRATION_DISPATCH_V3_AMENDMENT.md",
+             "docs/experiments/PREREGISTRATION_DISPATCH_V3_AMENDMENT2.md", "docs/experiments/PREREGISTRATION_DISPATCH_V3_AMENDMENT3.md",
+             "docs/experiments/DISPATCH_V3_SCENARIO.md", "src/minerl/dispatch_v3.py", "scripts/tune_dispatch_v3.py")
     hashes = {path: __import__("hashlib").sha256((ROOT / path).read_bytes()).hexdigest()
               for path in files}
     return dict(world=WORLD, size=size, policy=name, tune_seeds=TUNE_SEEDS.tolist(),

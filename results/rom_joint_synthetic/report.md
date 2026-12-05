@@ -57,4 +57,4 @@ Profit is in simulator currency. Timings include public-state transfer and contr
 
 The failed opportunity gate kept PPO, the history ablation and the final splits closed.
 
-[Preregistration](../../PREREGISTRATION_ROM_JOINT_SYNTHETIC.md) · [Paired mine data](gate.json) · [Frozen tuning selections](selected.json)
+[Preregistration](../../docs/experiments/PREREGISTRATION_ROM_JOINT_SYNTHETIC.md) · [Paired mine data](gate.json) · [Frozen tuning selections](selected.json)

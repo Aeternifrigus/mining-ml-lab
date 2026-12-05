@@ -31,9 +31,9 @@ def atomic_json(path, data):
 
 
 def fingerprint():
-    names = ("PREREGISTRATION_DISPATCH_V3.md", "PREREGISTRATION_DISPATCH_V3_AMENDMENT.md",
-             "PREREGISTRATION_DISPATCH_V3_AMENDMENT2.md",
-             "DISPATCH_V3_SCENARIO.md",
+    names = ("docs/experiments/PREREGISTRATION_DISPATCH_V3.md", "docs/experiments/PREREGISTRATION_DISPATCH_V3_AMENDMENT.md",
+             "docs/experiments/PREREGISTRATION_DISPATCH_V3_AMENDMENT2.md",
+             "docs/experiments/DISPATCH_V3_SCENARIO.md",
              "src/minerl/dispatch_v3.py", "scripts/dispatch_v3_plausibility.py")
     files = {name: sha256((ROOT / name).read_bytes()).hexdigest() for name in names}
     return dict(files=files, seeds=list(SEEDS), sizes=list(SIZES), integration_step_minutes=STEP,

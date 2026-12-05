@@ -18,7 +18,7 @@ ROM_METRICS = ("direct_dumped", "rom_deposited", "rom_reclaimed", "rehandle_cost
 
 
 def configuration():
-    names = ("PREREGISTRATION_DISPATCH.md", "PREREGISTRATION_DISPATCH_V2_ROM.md",
+    names = ("docs/experiments/PREREGISTRATION_DISPATCH.md", "docs/experiments/PREREGISTRATION_DISPATCH_V2_ROM.md",
              "src/minerl/dispatch.py", "src/minerl/dispatch_rom.py",
              "scripts/dispatch_plausibility.py", "scripts/dispatch_rom_plausibility.py")
     files = {name: sha256((ROOT / name).read_bytes()).hexdigest() for name in names}

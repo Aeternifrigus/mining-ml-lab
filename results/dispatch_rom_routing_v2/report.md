@@ -205,4 +205,4 @@ Each cell has 60 fresh paired mines. A size requires both conditions to pass.
 
 Every size failed. RL training and final evaluation stayed closed. The Dispatch study is closed.
 
-[Preregistration](../../PREREGISTRATION_ROM_ROUTING_V2.md) · [Archived replay rows](diagnosis.json) · [Fresh per-mine rows](gate.json) · [Frozen tuning selections](selected.json)
+[Preregistration](../../docs/experiments/PREREGISTRATION_ROM_ROUTING_V2.md) · [Archived replay rows](diagnosis.json) · [Fresh per-mine rows](gate.json) · [Frozen tuning selections](selected.json)

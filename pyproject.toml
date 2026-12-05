@@ -1,5 +1,5 @@
 [project]
-name = "mine-stockpile-ml"
+name = "mining-ml-lab"
 version = "0.1.0"
 description = "Machine learning for open-pit mine planning, including grade estimation, forecasting, and adaptive drilling"
 requires-python = ">=3.10"

@@ -1,4 +1,4 @@
-"""Pre-registered evaluation of the v2 experiment (see EXPERIMENT_PLAN.md). Test seeds 0-199 per level."""
+"""Pre-registered evaluation of the v2 experiment (see docs/experiments/EXPERIMENT_PLAN.md). Test seeds 0-199 per level."""
 import argparse, json
 from pathlib import Path
 import numpy as np

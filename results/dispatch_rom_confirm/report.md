@@ -2,7 +2,7 @@
 
 **Primary gate FAIL.** 40 fresh seeds at each of 4, 6 and 8 shovels in each condition. Each pooled comparison includes 120 paired outcomes.
 
-Dispatch V3.2 previously failed its adaptive-versus-static opportunity condition at 4, 6 and 8 shovels. Dispatch V1, V2 ROM, V3 and V3.1 reached only plausibility. The exploratory six-shovel ROM pilot passed its own gate. [Protocol history](../../PREREGISTRATION_ROM_CONFIRM.md)
+Dispatch V3.2 previously failed its adaptive-versus-static opportunity condition at 4, 6 and 8 shovels. Dispatch V1, V2 ROM, V3 and V3.1 reached only plausibility. The exploratory six-shovel ROM pilot passed its own gate. [Protocol history](../../docs/experiments/PREREGISTRATION_ROM_CONFIRM.md)
 
 ## Public-information replay
 
@@ -100,4 +100,4 @@ Decision times include the public-state copy and exclude truck assignment. Mean 
 
 The failed primary gate stopped the study before imitation, PPO and final evaluation. ROM final seeds 6800 through 6839 and Dispatch V3.2 final seeds 5200 through 5279 stayed closed.
 
-[Protocol](../../PREREGISTRATION_ROM_CONFIRM.md) · [Confirmation rows and intervals](confirmation.json) · [Public replay](information_replay.json) · [Tuning selections](selected.json)
+[Protocol](../../docs/experiments/PREREGISTRATION_ROM_CONFIRM.md) · [Confirmation rows and intervals](confirmation.json) · [Public replay](information_replay.json) · [Tuning selections](selected.json)

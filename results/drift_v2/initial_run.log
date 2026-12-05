@@ -33,7 +33,7 @@ Traceback (most recent call last):
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 14, in <module>
     from train_multispec_rl_v3 import create_moderate3_params
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/train_multispec_rl_v3.py", line 7, in <module>
-    from minerl.multispec_config import MultiSpecParams, multispec_rl_hero
+    from minerl.multispec_config import MultiSpecParams, <former scenario name>
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/__init__.py", line 60, in <module>
     from .rl_residual import (
     ...<3 lines>...
@@ -56,7 +56,7 @@ Traceback (most recent call last):
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 14, in <module>
     from train_multispec_rl_v3 import create_moderate3_params
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/train_multispec_rl_v3.py", line 7, in <module>
-    from minerl.multispec_config import MultiSpecParams, multispec_rl_hero
+    from minerl.multispec_config import MultiSpecParams, <former scenario name>
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/__init__.py", line 60, in <module>
     from .rl_residual import (
     ...<3 lines>...
@@ -133,7 +133,7 @@ Traceback (most recent call last):
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 14, in <module>
     from train_multispec_rl_v3 import create_moderate3_params
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/train_multispec_rl_v3.py", line 7, in <module>
-    from minerl.multispec_config import MultiSpecParams, multispec_rl_hero
+    from minerl.multispec_config import MultiSpecParams, <former scenario name>
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/__init__.py", line 60, in <module>
     from .rl_residual import (
     ...<3 lines>...
@@ -167,7 +167,7 @@ Traceback (most recent call last):
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 14, in <module>
     from train_multispec_rl_v3 import create_moderate3_params
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/train_multispec_rl_v3.py", line 7, in <module>
-    from minerl.multispec_config import MultiSpecParams, multispec_rl_hero
+    from minerl.multispec_config import MultiSpecParams, <former scenario name>
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/__init__.py", line 60, in <module>
     from .rl_residual import (
     ...<3 lines>...
@@ -201,7 +201,7 @@ Traceback (most recent call last):
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 14, in <module>
     from train_multispec_rl_v3 import create_moderate3_params
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/train_multispec_rl_v3.py", line 7, in <module>
-    from minerl.multispec_config import MultiSpecParams, multispec_rl_hero
+    from minerl.multispec_config import MultiSpecParams, <former scenario name>
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/__init__.py", line 60, in <module>
     from .rl_residual import (
     ...<3 lines>...
@@ -235,7 +235,7 @@ Traceback (most recent call last):
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 14, in <module>
     from train_multispec_rl_v3 import create_moderate3_params
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/train_multispec_rl_v3.py", line 7, in <module>
-    from minerl.multispec_config import MultiSpecParams, multispec_rl_hero
+    from minerl.multispec_config import MultiSpecParams, <former scenario name>
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/__init__.py", line 60, in <module>
     from .rl_residual import (
     ...<3 lines>...
@@ -269,7 +269,7 @@ Traceback (most recent call last):
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 14, in <module>
     from train_multispec_rl_v3 import create_moderate3_params
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/train_multispec_rl_v3.py", line 7, in <module>
-    from minerl.multispec_config import MultiSpecParams, multispec_rl_hero
+    from minerl.multispec_config import MultiSpecParams, <former scenario name>
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/__init__.py", line 60, in <module>
     from .rl_residual import (
     ...<3 lines>...
@@ -304,7 +304,7 @@ Traceback (most recent call last):
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/drift_experiment.py", line 14, in <module>
     from train_multispec_rl_v3 import create_moderate3_params
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/scripts/train_multispec_rl_v3.py", line 7, in <module>
-    from minerl.multispec_config import MultiSpecParams, multispec_rl_hero
+    from minerl.multispec_config import MultiSpecParams, <former scenario name>
   File "/Users/kumarkaustuvdas/Projects/mine-stockpile-rl-v5 (1)/src/minerl/__init__.py", line 60, in <module>
     from .rl_residual import (
     ...<3 lines>...

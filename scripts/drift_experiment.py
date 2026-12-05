@@ -275,7 +275,7 @@ def main():
     if (OUT / f"{ID}_final_opened.json").exists():
         raise SystemExit("Final seeds already opened")
     if not (OUT / f"{ID}_parameters.json").exists():
-        save("parameters", {"base_parameters": params().to_dict(), "scenario_document": "DRIFT_V1_SCENARIO.md"})
+        save("parameters", {"base_parameters": params().to_dict(), "scenario_document": "docs/experiments/DRIFT_V1_SCENARIO.md"})
     with ProcessPoolExecutor(max_workers=args.workers, mp_context=multiprocessing.get_context("spawn")) as pool:
         tuned = OUT / f"{ID}_tuned.json"
         best = json.loads(tuned.read_text())["policies"] if tuned.exists() else tune(pool)

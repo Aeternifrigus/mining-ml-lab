@@ -116,7 +116,7 @@ def report():
     lines += ["", "Eight-shovel RL training, checkpoint validation and final seeds remained closed."
               if not gate["success"] else
               "The gate qualifies a conditional eight-shovel RL stage. See the separate stage report."]
-    lines += ["", "[Preregistration and chronology](../../PREREGISTRATION_PHASE6.md) · "
+    lines += ["", "[Preregistration and chronology](../../docs/experiments/PREREGISTRATION_PHASE6.md) · "
               "[Replication per-mine results](replication.json) · [Gate per-mine results](gate.json)"]
     (OUT / "report.md").write_text("\n".join(lines) + "\n")
 

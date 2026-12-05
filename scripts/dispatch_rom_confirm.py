@@ -98,7 +98,7 @@ def compare(rows, stress, names, sizes, relative):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     params = {str(size): selected_parameters(size, "weighted")[0] for size in SIZES}
-    files = ("PREREGISTRATION_ROM_CONFIRM.md", "scripts/dispatch_rom_confirm.py",
+    files = ("docs/experiments/PREREGISTRATION_ROM_CONFIRM.md", "scripts/dispatch_rom_confirm.py",
              "src/minerl/dispatch_rom_confirm.py", "src/minerl/dispatch_rom_control.py",
              "src/minerl/dispatch_v3.py", "scripts/tune_dispatch_v3.py",
              "scripts/evaluate_dispatch_v3_validation.py",

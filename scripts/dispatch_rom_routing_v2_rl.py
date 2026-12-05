@@ -107,7 +107,7 @@ def config():
         source={path: sha256((ROOT / path).read_bytes()).hexdigest() for path in
                 ("scripts/dispatch_rom_confirm_rl.py", "scripts/dispatch_rom_routing_v2_rl.py",
                  "scripts/dispatch_rom_routing_v2.py", "src/minerl/dispatch_rom_routing_v2.py",
-                 "PREREGISTRATION_ROM_ROUTING_V2.md", "results/dispatch_rom_routing_v2/gate.json")},
+                 "docs/experiments/PREREGISTRATION_ROM_ROUTING_V2.md", "results/dispatch_rom_routing_v2/gate.json")},
     )
 
 

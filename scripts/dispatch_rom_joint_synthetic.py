@@ -72,7 +72,7 @@ def main():
     if (OUT / "gate.json").exists():
         raise RuntimeError("The fixed development gate already ran")
     params, _ = selected_parameters(6, "weighted")
-    files = ("PREREGISTRATION_ROM_JOINT_SYNTHETIC.md", "scripts/dispatch_rom_joint_synthetic.py",
+    files = ("docs/experiments/PREREGISTRATION_ROM_JOINT_SYNTHETIC.md", "scripts/dispatch_rom_joint_synthetic.py",
              "src/minerl/rom_joint_synthetic.py", "src/minerl/dispatch_v3.py",
              "src/minerl/dispatch_rom_control.py", "src/minerl/dispatch_rom_confirm.py",
              "scripts/dispatch_rom_routing_v2.py", "scripts/dispatch_rom_confirm.py",

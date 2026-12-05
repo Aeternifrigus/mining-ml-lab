@@ -2,7 +2,7 @@
 
 This post-failure exploratory algorithm test followed the failed eight-shovel joint PPO. It uses the same synthetic persistent-regime world and frozen opponents, with the strongest tuned rule as the imitation teacher and a confidence-based tuned-rule fallback shield.
 
-The first invocation stopped during initial checkpoint validation because of a runner defect in the fallback shield. It opened no final seeds and saved no checkpoint. The defect and restart are recorded in the [execution amendment](../../PREREGISTRATION_ROM_JOINT_RL8_V2_AMENDMENT.md). The corrected run restarted imitation and completed all 300 updates for each seed.
+The first invocation stopped during initial checkpoint validation because of a runner defect in the fallback shield. It opened no final seeds and saved no checkpoint. The defect and restart are recorded in the [execution amendment](../../docs/experiments/PREREGISTRATION_ROM_JOINT_RL8_V2_AMENDMENT.md). The corrected run restarted imitation and completed all 300 updates for each seed.
 
 **Final result FAIL.** Qualifying PPO seeds []. Every comparison uses 100 fresh paired mines in its condition.
 
@@ -129,4 +129,4 @@ Timings include public-state transfer and controller execution during concurrent
 | 2 | Severe | joint | 11306 | 13,803,316 | 19,852,978 | -6,049,662 |
 | 2 | Severe | joint | 11322 | 11,850,623 | 17,596,913 | -5,746,290 |
 
-[Preregistration](../../PREREGISTRATION_ROM_JOINT_RL8_V2.md) · [Final paired results](final.json) · [Frozen manifest](manifest.json)
+[Preregistration](../../docs/experiments/PREREGISTRATION_ROM_JOINT_RL8_V2.md) · [Final paired results](final.json) · [Frozen manifest](manifest.json)

@@ -30,7 +30,7 @@ def atomic_json(path, data):
 
 
 def identity():
-    files = ("PREREGISTRATION_DISPATCH.md", "src/minerl/dispatch.py", "scripts/dispatch_plausibility.py")
+    files = ("docs/experiments/PREREGISTRATION_DISPATCH.md", "src/minerl/dispatch.py", "scripts/dispatch_plausibility.py")
     hashes = {name: sha256((ROOT / name).read_bytes()).hexdigest() for name in files}
     return dict(files=hashes, numpy=np.__version__, reserve_hours=.75, queue_cap=3, seeds=list(SEEDS),
                 size_order=list(SIZES))

@@ -188,8 +188,8 @@ def multispec_truck_shovel(**overrides) -> MultiSpecParams:
     return MultiSpecParams(**base)
 
 
-def multispec_rl_hero(**overrides) -> MultiSpecParams:
-    """Scenario designed for RL to shine: high uncertainty, complex payable, many stockpiles."""
+def multispec_high_uncertainty(**overrides) -> MultiSpecParams:
+    """Multi-spec blending scenario with uncertain grades, payable penalties, and 12 stockpiles by default."""
     base = dict(
         T=100,
         K=12,

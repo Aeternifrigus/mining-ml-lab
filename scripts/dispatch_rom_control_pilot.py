@@ -46,7 +46,7 @@ def run_stage(pool, candidates, seeds, weighted_params):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     weighted_params, _ = selected_parameters(6, "weighted")
-    files = ("DISPATCH_ROM_CONTROL_PILOT.md", "src/minerl/dispatch_rom_control.py",
+    files = ("docs/experiments/DISPATCH_ROM_CONTROL_PILOT.md", "src/minerl/dispatch_rom_control.py",
              "src/minerl/dispatch_v3.py", "scripts/dispatch_rom_control_pilot.py",
              "scripts/tune_dispatch_v3.py", "scripts/evaluate_dispatch_v3_validation.py")
     hashes = {name: sha256((ROOT / name).read_bytes()).hexdigest() for name in files}

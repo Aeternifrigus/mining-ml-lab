@@ -84,7 +84,7 @@ class MineParams:
 
 
 def v2_params(**overrides) -> "MineParams":
-    """The harder, more realistic mine used in the v2 experiment (fixed in EXPERIMENT_PLAN.md).
+    """The harder, more realistic mine used in the v2 experiment (fixed in docs/experiments/EXPERIMENT_PLAN.md).
 
     rev_per_gt is raised so that revenue at a typical feed grade (1.5, recovery about 0.916) equals the v1
     value; the planners keep believing in that linear v1 revenue.
@@ -96,14 +96,14 @@ def v2_params(**overrides) -> "MineParams":
 
 
 def v3_params(**overrides) -> "MineParams":
-    """v2 plus hidden per-episode plant parameters and an 8-shift feedback window (EXPERIMENT_PLAN_V3.md)."""
+    """v2 plus hidden per-episode plant parameters and an 8-shift feedback window (docs/experiments/EXPERIMENT_PLAN_V3.md)."""
     base = dict(plant_unknown=True, history=8, fb_noise=0.03)
     base.update(overrides)
     return v2_params(**base)
 
 
 def v4_params(**overrides) -> "MineParams":
-    """v1 economics plus spatially correlated grade error and drilling (EXPERIMENT_PLAN_V4.md)."""
+    """v1 economics plus spatially correlated grade error and drilling (docs/experiments/EXPERIMENT_PLAN_V4.md)."""
     base = dict(face_corr=0.3, grade_ar_rho=0.7, drill=True)
     base.update(overrides)
     return MineParams(**base)

@@ -24,4 +24,4 @@ Episode wall times include world generation and concurrent worker execution.
 The slowdown is synthetic and the pilot covers one mine size.
 ROM mass and reclaim cost reconciled in every tuning and validation episode.
 
-[Pilot protocol](../../DISPATCH_ROM_CONTROL_PILOT.md) · [Tuning records](tuning.json) · [Validation records](validation.json)
+[Pilot protocol](../../docs/experiments/DISPATCH_ROM_CONTROL_PILOT.md) · [Tuning records](tuning.json) · [Validation records](validation.json)

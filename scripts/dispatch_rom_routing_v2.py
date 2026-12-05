@@ -129,7 +129,7 @@ def differences(rows, size, stress, policy, reference):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     params = {str(size): selected_parameters(size, "weighted")[0] for size in SIZES}
-    files = ("PREREGISTRATION_ROM_ROUTING_V2.md", "scripts/dispatch_rom_routing_v2.py",
+    files = ("docs/experiments/PREREGISTRATION_ROM_ROUTING_V2.md", "scripts/dispatch_rom_routing_v2.py",
              "src/minerl/dispatch_rom_routing_v2.py", "src/minerl/dispatch_rom_confirm.py",
              "src/minerl/dispatch_rom_control.py", "src/minerl/dispatch_v3.py",
              "scripts/dispatch_rom_confirm.py", "scripts/tune_dispatch_v3.py",

@@ -2,7 +2,7 @@
 
 ## Chronology
 
-The historical "RL Hero" claim remains withdrawn. The README case-study table and Phase 5 chronology record the earlier attempts. Stockpile V1 showed a small gain at low uncertainty and ties at higher uncertainty. V2 failed all preregistered PPO criteria. V3 failed the hidden-parameter opportunity gate at −0.2%. V4 passed both information gates and failed all three final PPO criteria. V5 selected zero learned correction. V5b PPO intervals included zero against the corrected rule.
+The README case-study table and Phase 5 chronology record the earlier attempts. Stockpile V1 showed a small gain at low uncertainty and ties at higher uncertainty. V2 failed all preregistered PPO criteria. V3 failed the hidden-parameter opportunity gate at −0.2%. V4 passed both information gates and failed all three final PPO criteria. V5 selected zero learned correction. V5b PPO intervals included zero against the corrected rule.
 
 The Moderate 3 checkpoint audit beat the retuned rule by 0.361M in paired mean and failed idle and constant-draw checks. The bounded-cost calibration passed the loss-size requirement and failed the per-mine idle gate. Moderate 3 tail calibration passed validation and failed final RL with zero of three seeds passing. Drift V1 failed the oracle gate at −33.45% mean and −33.54% median, the regime-informed amendment at +2.65% and +1.85%, and Route 1 at +2.84% and +1.97%. Drift V2 Route 2 failed at +2.96% and +1.53%. These Drift failures kept RL and the final splits closed.
 

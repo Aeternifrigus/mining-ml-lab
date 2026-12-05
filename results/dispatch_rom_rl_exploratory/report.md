@@ -107,4 +107,4 @@ Decision timings include feature extraction and public state copying. Times are 
 | 6 | 2 | 7615 | 16,784,052 | 19,693,015 | -2,908,962 |
 | 6 | 2 | 7610 | 16,222,580 | 18,650,078 | -2,427,498 |
 
-[Preregistration](../../PREREGISTRATION_ROM_RL_EXPLORATORY.md) · [Final paired results](final.json) · [Frozen manifest](manifest.json) · [Tuning](tuning.json)
+[Preregistration](../../docs/experiments/PREREGISTRATION_ROM_RL_EXPLORATORY.md) · [Final paired results](final.json) · [Frozen manifest](manifest.json) · [Tuning](tuning.json)

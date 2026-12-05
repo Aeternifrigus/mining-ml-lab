@@ -20,7 +20,7 @@ OUT = ROOT / "results" / "dispatch_phase6"
 CONDITIONS = (False, True)
 GRID = [(), *product((10, 30), (5, 15))]
 FROZEN_COMMIT = "5612517"
-GIT_FILES = ("PREREGISTRATION_PHASE6.md", "scripts/dispatch_phase6.py", "scripts/report_dispatch_phase6.py")
+GIT_FILES = ("docs/experiments/PREREGISTRATION_PHASE6.md", "scripts/dispatch_phase6.py", "scripts/report_dispatch_phase6.py")
 
 
 def read(name):

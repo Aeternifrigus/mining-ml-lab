@@ -157,4 +157,4 @@ Tertiles use the frozen tuned rule's mean shovel queue within each condition. Al
 
 Eight-shovel RL training, checkpoint validation and final seeds remained closed.
 
-[Preregistration and chronology](../../PREREGISTRATION_PHASE6.md) · [Replication per-mine results](replication.json) · [Gate per-mine results](gate.json)
+[Preregistration and chronology](../../docs/experiments/PREREGISTRATION_PHASE6.md) · [Replication per-mine results](replication.json) · [Gate per-mine results](gate.json)

@@ -1,71 +1,65 @@
-# mine-stockpile-ml
+# mining-ml-lab
 
-## Where does learning help in open-pit planning?
+A staged simulation study of machine learning in open-pit mining. The work starts with conventional mine-planning benchmarks and tests learning at specific decisions: estimating grade, choosing stockpile draw, forecasting haulage queues, and deciding when to drill.
 
-This project tests where machine learning adds value in open-pit mine planning, using synthetic mines and conventional baselines. It covers grade estimation and adaptive rules, learned congestion forecasting, and reinforcement learning for specific decisions such as drilling for geological information.
+The financial results are simulated. The early stockpile experiments use MineLib Newman1 geometry with generated operating conditions. Later studies use synthetic mines. The later protocols separate tuning, validation, and final evaluation and compare policies on the same mine seeds. Depending on the study, the decision criteria include profit, downside, throughput, and compute time.
 
-The later confirmatory studies compare against tuned conventional policies on fresh mine seeds with gates registered before evaluation. Earlier exploratory studies are also retained and labeled in the chronology below. All data are simulator-generated, not real mine records.
+Author: Aeternifrigus.
 
-Author: Aeternifrigus. Plain-language background documents are in [`docs/`](docs).
+[Run the simulations](#run-it) · [Repository layout](#layout) · [Background on the planning models](docs)
 
-## Key findings
+## Study stages
 
-- **Adaptive rule (Drift V1):** It raised validation mean profit by 2.11% over the static rule. This was a validation result, not a final test, and the overall information gate failed.
-- **Learned congestion forecaster:** Queue-wait MAE fell 76% and route-arrival MAE fell 78% against deterministic projections. Replacing projections did not improve routing profits.
-- **RL for drilling:** All three PPO seeds passed the registered gate against the tuned thresholded drilling rule on 200 fresh final mines. Their mean lifts were 2.88% to 4.38%, and median lifts were 5.34% to 5.50%. The simple no-drill policy was a near tie: one PPO seed had lower mean profit, and none established a 2% advantage over no-drill.
+### 1. Establish the planning baseline
 
-## Case study: learning when to drill
+| Experiment | Plan and results | Business rationale and finding |
+|---|---|---|
+| Stockpile V1 | [Methods](#methods-compared) · [Benchmarks](#results) | Compare simple rules, a rolling mixed-integer planner, and PPO on digging and reclaim. Low-uncertainty PPO gained about 2.6% over the blend-aware rule. Results were close at higher uncertainty, and the nine-scenario rolling-planner comparison showed better downside protection at lower average profit. The rule was developed during exploration. |
+| Stockpile V2 | [Experiment plan](docs/experiments/EXPERIMENT_PLAN.md) · [Results](results/v2/summary.md) | Hidden hardness and nonlinear plant throughput can change the best blend. Compare every PPO seed with a tuned rule before paying for training and maintenance. All three seeds failed the registered criteria. |
+| Stockpile V3 | [Experiment plan](docs/experiments/EXPERIMENT_PLAN_V3.md) · [Opportunity gate](results/v3/headroom.json) | Estimate the value of learning hidden plant parameters before training a model. Giving the parameters to a tuned rule yielded −0.2% profit, so the study stopped at the information gate. |
 
-RL has a bounded operational role in this study. At each shift it chooses whether to drill for geological information and, if so, which face to sample. A frozen conventional policy continues to handle digging, stockpile assignment, and reclaim. The study was selected after earlier dispatch and PPO gates failed, and was registered as a separate exploratory test. The complete chronology and protocol remain in the history table below and in the [preregistration](PREREGISTRATION_ADAPTIVE_DRILLING_RL.md).
+### 2. Improve grade information and stockpile decisions
 
-The model trained only on synthetic simulator episodes. It used 200 tuning mines, 200 validation mines for checkpoint selection, and 200 fresh final mines opened once. Three PPO seeds completed 300 updates each. Against the tuning-selected thresholded drilling rule, all three passed the registered gate:
+| Experiment | Plan and results | Business rationale and finding |
+|---|---|---|
+| Stockpile V4 | [Experiment plan](docs/experiments/EXPERIMENT_PLAN_V4.md) · [Results](results/v4/summary.md) | Test whether grade-control drilling pays for itself through better dig and blend decisions. The information gates passed, and the final PPO criteria failed against tuned drilling and no-drilling rules. |
+| Stockpile V5 | [Experiment plan](docs/experiments/EXPERIMENT_PLAN_V5.md) · [Results](results/v5/summary.json) | Test whether a learned grade correction prevents costly routing and blending errors. Log-grade RMSE fell 18%, while validation selected zero correction for the profit objective. |
+| Stockpile V5b | [Experiment plan](docs/experiments/EXPERIMENT_PLAN_V5B.md) · [Results](results/v5b/RL_RESULTS_SUMMARY.md) | Correct the Bayesian grade beliefs used for waste stripping before evaluating a residual policy. The rule correction increased simulated profit 5.7% to 11.3% across two uncertainty levels. Intervals for extra PPO lift included zero. |
+| Multi-spec Moderate 3 | [Tail-calibration protocol](docs/experiments/PREREGISTRATION.md) · [Tail results](results/multispec/moderate3_tail_v1/moderate3_tail_v1_report.md) | Check whether FIFO blending across several piles creates enough value to justify learned reclaim. The untuned-rule comparison was withdrawn. The checkpoint gained 0.361M over the retuned rule and failed the idle and constant-draw comparisons. The bounded-cost case failed its per-mine idle gate, and zero of three PPO seeds passed the final tail-calibration criteria. |
 
-| PPO seed | Mean lift | Median lift | 95% lower bounds, mean and median | Final mines lost |
-|---:|---:|---:|---:|---:|
-| 12026 | +3.77% | +5.50% | +1.34%, +2.24% | 7.0% |
-| 12027 | +4.38% | +5.50% | +1.92%, +1.90% | 7.5% |
-| 12028 | +2.88% | +5.34% | +0.57%, +1.35% | 14.0% |
+### 3. Adapt plans as conditions drift
 
-The scope matters: a simple no-drill policy was nearly tied with the learned policy and had higher mean profit than one PPO seed. This supports a narrow win over the selected drilling rule, not a general claim that RL beats every baseline. The [full report](results/adaptive_drilling_rl/report.md) includes paired comparisons, losses, worst mines, and reference-policy results. All data are synthetic, not real mine records.
+| Experiment | Plan and results | Business rationale and finding |
+|---|---|---|
+| Drift V1 | [Scenario](docs/experiments/DRIFT_V1_SCENARIO.md) · [Protocol](docs/experiments/PREREGISTRATION_DRIFT.md) · [Amendment](docs/experiments/PREREGISTRATION_DRIFT_AMENDMENT.md) · [Results](results/drift_v1/drift_v1_report.md) · [Amendment results](results/drift_v1/drift_v1_amendment_report.md) | Adapt a rule as ore and plant conditions change. The adaptive rule gained 2.11% on validation. The opportunity gate still failed, including under the amended regime-informed comparison. |
+| Drift routes | [Route 1 protocol](docs/experiments/PREREGISTRATION_DRIFT_ROUTE1.md) · [Results](results/drift_v1/route1/report.md) · [Route 2 protocol](docs/experiments/PREREGISTRATION_DRIFT_V2.md) · [Results](results/drift_v2/report.md) | Test whether improved forecasts or longer-horizon plans earn enough to justify added complexity. The mean lifts of 2.84% and 2.96% fell short of the respective opportunity gates. |
 
-## Research history and case studies
+### 4. Build and validate the dispatch simulator
 
-The historical [RL Hero claim](RL_HERO_RESULTS.md) is withdrawn. The table keeps prior opportunities, failed gates, and held-out results visible. See the [Phase 5 chronology](PREREGISTRATION_RL_FAIR_TEST.md) and [adaptive drilling preregistration](PREREGISTRATION_ADAPTIVE_DRILLING_RL.md).
+| Experiment | Plan and results | Business rationale and finding |
+|---|---|---|
+| Dispatch V1 and V2 | [V1 protocol](docs/experiments/PREREGISTRATION_DISPATCH.md) · [V1 results](results/dispatch_v1/plausibility/report.md) · [V2 protocol](docs/experiments/PREREGISTRATION_DISPATCH_V2_ROM.md) · [V2 results](results/dispatch_v2/plausibility/report.md) | Check whether dump slots, crusher capacity, and run-of-mine (ROM) inventory drive truck queues and throughput. V1 exposed a single dump-slot bottleneck. V2 tested extra receiving positions and a ROM buffer before comparing more complex policies. |
+| Dispatch V3–V3.2 | [Scenario](docs/experiments/DISPATCH_V3_SCENARIO.md) · [Protocol](docs/experiments/PREREGISTRATION_DISPATCH_V3.md) · [Event amendment](docs/experiments/PREREGISTRATION_DISPATCH_V3_AMENDMENT.md) · [Observation amendment](docs/experiments/PREREGISTRATION_DISPATCH_V3_AMENDMENT2.md) · [Tuning amendment](docs/experiments/PREREGISTRATION_DISPATCH_V3_AMENDMENT3.md) · [V3 plausibility](results/dispatch_v3/plausibility/report.md) · [V3.1 plausibility](results/dispatch_v3_1/plausibility/report.md) · [V3.2 validation](results/dispatch_v3_2/validation/report.md) | Resolve service timing at one-minute intervals, restrict controllers to observable data, and tune the dispatch baseline before testing adaptation. The adaptive opportunity gate failed at all tested fleet sizes. |
 
-| World or attempt | Opponent | Gate or comparison | Result | Lesson |
-|---|---|---|---|---|
-| Stockpile V1 | Blend-aware rule | Held-out profit | Small low-uncertainty PPO gain and ties at higher uncertainty | The comparison used a rule designed after early results. |
-| Stockpile V2 | Tuned rule | Preregistered PPO criteria | Failed all criteria | Hidden hardness and nonlinear processing were insufficient for PPO to beat the tuned rule. |
-| Stockpile V3 | Per-parameter rules | Parameter information opportunity | Failed, −0.2% | Knowing the hidden parameters yielded little value in that setting. |
-| Stockpile V4 | Tuned drilling and no-drilling rules | Information gates and final RL criteria | Opportunity gates passed, final criteria failed | Information was valuable, and the drilling rule was weak at low uncertainty. |
-| Stockpile V5 | Frozen rules | Validation of learned grade correction | Selected zero correction | Better prediction error did not yield higher simulated profit. |
-| Stockpile V5b | Corrected Bayesian rule | Held-out PPO uplift | Intervals included zero | Correcting the baseline recovered most of the available gain. |
-| Multi-spec Moderate 3 original comparison | Untuned stockpile rule | Exploratory curriculum claim | RL Hero claim withdrawn | A weak reference inflated apparent headroom. |
-| Moderate 3 checkpoint audit | Retuned rule, constant draw, idle | Paired profit | +0.361M versus retuned rule, failed constant-draw and idle checks | Multiple credible references changed the result. |
-| Moderate 3 bounded costs | Transferred tuned rule versus idle | Loss size and per-mine idle | Loss size passed, idle gate failed | Bounding penalties still left negative mines. |
-| Moderate 3 tail calibration | Tuned rule and constant draw | Validation and final RL | Validation passed, 0 of 3 final seeds passed | Small oracle gains offered little material margin. |
-| Drift V1 oracle | Static rule | Relative mean and median | Failed, −33.45% and −33.54% | The oracle policy underperformed the baseline. |
-| Drift V1 regime-informed amendment | Static rule | Relative mean and median | Failed, +2.65% and +1.85% | Extra regime information yielded limited profit. |
-| Drift V1 Route 1 | Adaptive rule | Paired 5% opportunity | Failed, +2.84% mean and +1.97% median | Positive intervals alone left the gain below threshold. |
-| Drift V2 Route 2 | Adaptive rule | Planner opportunity | Failed, +2.96% mean and +1.53% median | A longer-horizon planner yielded modest gains. |
-| Dispatch V1 | Nearest-truck heuristic | Simulator plausibility | Receiving bottleneck identified | One dump slot throttled the crusher. |
-| Dispatch V2 ROM | Nearest-truck heuristic | Simulator plausibility | Plausibility only | Extra receiving positions and ROM changed the simulated bottleneck. |
-| Dispatch V3 | Nearest-truck heuristic | Simulator plausibility | Service-step defect identified | A five-minute integration step distorted dump service. |
-| Dispatch V3.1 | Nearest-truck heuristic | Corrected plausibility | Plausibility only | One-minute events supported separate availability diagnostics. |
-| Dispatch V3.2 | Tuned weighted rule | Adaptive opportunity | Failed at all sizes | The observed adaptive gains did not justify old-protocol PPO. |
-| Dispatch ROM pilot | Weighted and inventory rules | Six-shovel exploratory opportunity | Passed | The pilot isolated a tractable routing and reclaim question. |
-| Dispatch ROM confirmation | Tuning-selected weighted rule | Public planner mean and median | Normal passed, slowdown failed | Public replay matched exactly. Routing explained most of the pilot lift. |
-| Dispatch routing V2 | Tuned forecast or weighted rule | Two conditions per size | Every size failed | Stronger forecast rules and slowdown tests narrowed apparent gains. |
-| Dispatch exploratory PPO | Best tuned forecast rule | Final relative mean and median | 0 of 3 at each size, with update zero selected throughout | A million routing actions yielded only 19 to 29 updates. |
-| [Dispatch Phase 5 fair test](results/dispatch_rl_fair_test/report.md) | Tuned forecast rule and public planner | Final Tier A profit and Tier B lift/latency | Both tiers failed at both sizes | After 300 updates, two six-shovel policies gained on mean in both conditions. Their median gains and decision times fell short of the gates. |
-| [Phase 6 six-shovel replication](results/dispatch_phase6/report.md#part-a-six-shovel-replication) | Frozen tuned forecast rule and public planner | Frozen-policy Tier A and Tier B on 200 fresh mines per condition | Both tiers failed | Mean gains remained positive. All medians fell below 2%, and learned routing took 34.6% to 37.9% of planner time. |
-| [Phase 6 eight-shovel gate](results/dispatch_phase6/report.md#part-b-eight-shovel-gate) | Tuning-selected forecast rule and weighted rule | Public planner or forecast rule above the 3% mean and median gate in both conditions | Failed. Eight-shovel RL stayed closed. | The planner lost on mean to the selected forecast rule in both conditions. |
-| [Learned congestion forecaster, 4 shovels](results/learned_congestion_forecaster/report.md) | Frozen tuned rule | Forecast MAE gate passed; final mean and median lift above 2%, positive intervals, under 40% mines lost | Failed in normal and slowdown | MAE improved substantially, but the forecast-backed routing rule lost on 62.5% and 60.0% of mines. |
-| [Learned congestion forecaster, 6 shovels](results/learned_congestion_forecaster/report.md) | Frozen tuned rule | Forecast MAE gate passed; final mean and median lift above 2%, positive intervals, under 40% mines lost | Failed in normal and slowdown | Better ETA predictions did not produce policy lift; the selected rule lost on 75.0% and 70.0% of mines. |
-| [Learned congestion forecaster, 8 shovels](results/learned_congestion_forecaster/report.md) | Frozen weighted rule | Forecast MAE gate passed; final mean and median lift above 2%, positive intervals, under 40% mines lost | Failed in normal and slowdown | The forecast-backed routing rule lost on 65.8% and 67.5% of mines, while the planner integration did worse. |
-| [Adaptive drilling RL](results/adaptive_drilling_rl/report.md) | Tuning-selected drill rule | More than 2% lift on mean and median, positive 95% lower bounds, under 40% mines lost | Registered gate passed on 3 of 3 PPO seeds against the tuned drill rule | RL learned a selective drilling role, but the no-drill reference was nearly tied or better. The result does not establish a general RL advantage. |
+### 5. Test dispatch, ROM control, and congestion forecasting
 
-## What the results say (read this first)
+| Experiment | Plan and results | Business rationale and finding |
+|---|---|---|
+| ROM pilot and confirmation | [Pilot plan](docs/experiments/DISPATCH_ROM_CONTROL_PILOT.md) · [Pilot results](results/dispatch_rom_control_pilot_v1/report.md) · [Confirmation protocol](docs/experiments/PREREGISTRATION_ROM_CONFIRM.md) · [Confirmation results](results/dispatch_rom_confirm/report.md) | Use ROM inventory as a buffer and coordinate reclaim with truck routing to protect plant feed. The six-shovel pilot passed. In confirmation, the public planner passed under normal conditions, failed during slowdown, and routing accounted for most of the pilot lift. |
+| Routing and exploratory PPO | [Routing protocol](docs/experiments/PREREGISTRATION_ROM_ROUTING_V2.md) · [Routing results](results/dispatch_rom_routing_v2/report.md) · [PPO protocol](docs/experiments/PREREGISTRATION_ROM_RL_EXPLORATORY.md) · [PPO results](results/dispatch_rom_rl_exploratory/report.md) | Compare routing against tuned forecast and weighted rules under normal service and slowdown before integrating it into dispatch. The routing gates failed at every tested size, and zero of three PPO seeds qualified at each size. |
+| Dispatch fair test and replication | [Phase 5 protocol](docs/experiments/PREREGISTRATION_RL_FAIR_TEST.md) · [Results](results/dispatch_rl_fair_test/report.md) · [Phase 6 protocol](docs/experiments/PREREGISTRATION_PHASE6.md) · [Results](results/dispatch_phase6/report.md) | Test whether learned routing can match a public planner's gains within a practical decision-time budget. Profit and latency gates failed in the fair test and six-shovel replication. The eight-shovel opportunity gate also failed. |
+| Joint routing and reclaim | [Mechanism protocol](docs/experiments/PREREGISTRATION_ROM_JOINT_SYNTHETIC.md) · [Mechanism results](results/rom_joint_synthetic/report.md) · [Eight-shovel PPO plan](docs/experiments/PREREGISTRATION_ROM_JOINT_RL8.md) · [Results](results/rom_joint_rl8/report.md) · [Imitation and fallback plan](docs/experiments/PREREGISTRATION_ROM_JOINT_RL8_V2.md) · [Execution amendment](docs/experiments/PREREGISTRATION_ROM_JOINT_RL8_V2_AMENDMENT.md) · [Results](results/rom_joint_rl8_v2/report.md) | Measure the added value of adjusting reclaim and dispatch together. The synthetic development gate failed against routing-only planning under severe conditions. Neither eight-shovel PPO study produced a qualifying seed. |
+| Learned congestion forecasting | [Protocol](docs/experiments/PREREGISTRATION_LEARNED_CONGESTION_FORECASTER.md) · [Decision criteria amendment](docs/experiments/PREREGISTRATION_LEARNED_CONGESTION_FORECASTER_AMENDMENT.md) · [Results and execution amendments](results/learned_congestion_forecaster/report.md) | Use supervised forecasts to improve the queue and arrival estimates feeding conventional dispatch. Validation error fell 76% for queue wait and 78% for route arrival. All six final fleet-size and operating-condition comparisons failed the profit gate. |
+
+### 6. Learn when to drill
+
+[Experiment plan](docs/experiments/PREREGISTRATION_ADAPTIVE_DRILLING_RL.md) · [Rule grid amendment](docs/experiments/PREREGISTRATION_ADAPTIVE_DRILLING_RL_AMENDMENT.md) · [Metric amendment](docs/experiments/PREREGISTRATION_ADAPTIVE_DRILLING_RL_METRIC_AMENDMENT.md) · [Final report](results/adaptive_drilling_rl/report.md)
+
+A drilling decision incurs a direct cost. It earns that cost back only if the new grade information improves later production decisions. The experiment gives PPO control over whether and where to drill for each shift. A frozen conventional policy handles digging, stockpile assignment, and reclaim. The study used separate sets of 200 mines each for tuning, validation, and final testing.
+
+On the final mines, three of three PPO seeds passed the registered gate against the tuned threshold drilling rule. Mean lift ranged from 2.88% to 4.38% and median lift from 5.34% to 5.50%. The no-drill policy was nearly tied and had higher mean profit than one PPO seed. Any business case for selective drilling depends on clearing that reference as well as a threshold rule.
+
+## Initial stockpile studies
 
 * **The PPO agent ties a good hand-built rule; it does not beat it.** Over 100 unseen scenarios per
   uncertainty level, the 500k-step PPO earns +66k per scenario over the blend-aware rule at low grade
@@ -84,7 +78,7 @@ The historical [RL Hero claim](RL_HERO_RESULTS.md) is withdrawn. The table keeps
 * **v4 (grade-control drilling): the closest attempt, still not shown to be necessary.** PPO ended roughly level
   with the tuned rules at uncertainty 0.5 and 5% to 13% below the drilling rule at 0.8; every pre-registered
   criterion failed. All controllers capture only a small share of the value of information. See the v4 section.
-* Everything runs on one pit (MineLib Newman1) with synthetic rain, prices, breakdowns and grade error.
+* The initial stockpile studies use the MineLib Newman1 pit with synthetic rain, prices, breakdowns and grade error.
 
 ## The problem
 
@@ -153,7 +147,7 @@ Mean percentage of hindsight profit. Standard errors are 5 to 170 points; see th
 ## v2: a harder mine and a pre-registered test of whether RL is needed
 
 v1 was a mine that rules and optimization handle well, so RL had little to add. v2 adds two things
-that such methods describe badly, then asks the question properly. [`EXPERIMENT_PLAN.md`](EXPERIMENT_PLAN.md)
+that such methods describe badly, then asks the question properly. [`EXPERIMENT_PLAN.md`](docs/experiments/EXPERIMENT_PLAN.md)
 was committed **before any v2 result existed** (commit `a140ef2`), with the hypotheses, baselines, tuning
 budgets, seeds and a decision rule fixed in advance.
 
@@ -223,7 +217,7 @@ The tuned rule also has no online hardness estimator; one might widen its lead.
 
 ## v3: hidden plant parameters, stopped by a pre-registered gate
 
-Goal: a setting where RL is necessary. [`EXPERIMENT_PLAN_V3.md`](EXPERIMENT_PLAN_V3.md) (committed before any
+Goal: a setting where RL is necessary. [`EXPERIMENT_PLAN_V3.md`](docs/experiments/EXPERIMENT_PLAN_V3.md) (committed before any
 v3 code) draws three hidden plant parameters per episode (where the recovery curve bends, how steep it is,
 how much running near capacity costs) that the controller can only infer from noisy feedback, and set a
 **gate before any RL**: if rules tuned per parameter bin (as if the parameters were known) are not at
@@ -246,7 +240,7 @@ What this does and does not show:
 
 ## v4: grade-control drilling, a pre-registered test
 
-[`EXPERIMENT_PLAN_V4.md`](EXPERIMENT_PLAN_V4.md) was committed before any v4 code (commit `f94b1f4`).
+[`EXPERIMENT_PLAN_V4.md`](docs/experiments/EXPERIMENT_PLAN_V4.md) was committed before any v4 code (commit `f94b1f4`).
 
 **Setting:** v1 mine and economics, but grade error is now spatially correlated (face-shared part 0.3, AR(1) along
 the face with rho 0.7) at uncertainty 0.5 (base) and 0.8 (high). Each shift the controller may drill one segment
@@ -414,12 +408,12 @@ Developed with Python 3.12, Pyomo 6.10 with HiGHS, Gymnasium 1.4, Stable-Baselin
 ## Layout
 
 ```
-src/minerl/   config (v1 and v2 params), mine, scenario, sim (shared simulator), milp, planners, rules (tuned rule), env
-scripts/      fetchers, PPO training, both benchmarks
-tests/        simulator, MILP-simulator agreement, data loaders
-results/      v1 tables, plot and models; results/v2 holds the pre-registered experiment
-docs/         plain-language PDFs on the MILP models and the benchmark
-EXPERIMENT_PLAN.md, _V3.md, _V4.md   the pre-registrations for v2, v3 and v4
+src/minerl/          mine models, stockpiles, dispatch, planning rules, and learning environments
+scripts/             data preparation, tuning, training, evaluation, and reporting
+tests/               simulator, planner, environment, and data-loader checks
+results/             experiment reports, metrics, and selected model artifacts
+docs/                background on the planning models and MILP benchmarks
+docs/experiments/   experiment plans, preregistrations, scenarios, and amendments
 ```
 
 ## References
@@ -436,13 +430,13 @@ MIT, see `LICENSE`. MineLib data keeps its own terms.
 
 ## V5 — Data-driven residual optimization
 
-See [protocol](EXPERIMENT_PLAN_V5.md), `src/minerl/residual.py`, and `results/v5/summary.json`.
+See [protocol](docs/experiments/EXPERIMENT_PLAN_V5.md), `src/minerl/residual.py`, and `results/v5/summary.json`.
 Run `python scripts/v5_evaluate.py` and `PYTHONPATH=src pytest -q tests/test_residual.py`.
 The frozen experiment used 6,828 training labels from 240 policy episodes and 2,489 held-out labels. Log-grade RMSE fell from 0.5784 to 0.4743 (18.0%). However, validation selected zero correction: neither nonzero correction improved either rule's validation mean. The selected policy is identical to baseline, so paired test profit differences are zero by construction, not evidence that all learned policies fail. Free-information reference remains higher but is not an achievable bound. The learned model is evaluated on selectively revealed grades, not all ore; the simulation is synthetic and exact revelations and pile assays are assumptions. No residual PPO was trained. Next: compare uncertainty-aware, cost-sensitive drilling and stockpile lookahead against the existing rules, then test residual PPO only if sequential headroom is demonstrated. Two new unit tests passed; the full legacy suite was not run because gymnasium is unavailable in the execution environment. Existing v1–v4 code and results are preserved.
 
 ### V5b — Residual PPO on Bayesian grade beliefs (Phase 5)
 
-[`EXPERIMENT_PLAN_V5B.md`](EXPERIMENT_PLAN_V5B.md) pre-registered the protocol for Phase 5: build a stronger Bayesian + VOI + MILP baseline, then test residual PPO against it.
+[`EXPERIMENT_PLAN_V5B.md`](docs/experiments/EXPERIMENT_PLAN_V5B.md) pre-registered the protocol for Phase 5: build a stronger Bayesian + VOI + MILP baseline, then test residual PPO against it.
 
 **Result: RL is not shown to be necessary.**
 
@@ -452,10 +446,10 @@ The frozen experiment used 6,828 training labels from 240 policy episodes and 2,
 
 The bias-correction channel has very little headroom left; the rule fix captured most of it.
 
-**Problems in earlier "RL wins" claim:**
+**Limitations of the initial V5b comparison**
 1. Unfair baseline: RL used corrected rule, baseline used original rule.
 2. Test leakage: validation seeds overlapped test seeds.
 3. Training stopped early (~27k of 300k steps), entropy constant at ~10.1.
 4. Selection bias from evaluating multiple RL variants on same test seeds.
 
-**Honest status remains: "RL ties or loses to strong rules."** The one real finding: correcting the rule's inputs (waste-stripping beliefs) is worth 6-11% on its own.
+The corrected waste-stripping beliefs accounted for most of the measured increase in simulated profit.

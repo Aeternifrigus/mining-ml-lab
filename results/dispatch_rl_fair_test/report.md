@@ -212,4 +212,4 @@ These synthetic illustrations use 6,000 operating hours/year and 1 illustrative 
 
 Regenerate with `python scripts/report_dispatch_rl_fair_test.py`.
 
-[Preregistration and chronology](../../PREREGISTRATION_RL_FAIR_TEST.md) · [Final paired results](final.json) · [Frozen manifest](manifest.json)
+[Preregistration and chronology](../../docs/experiments/PREREGISTRATION_RL_FAIR_TEST.md) · [Final paired results](final.json) · [Frozen manifest](manifest.json)

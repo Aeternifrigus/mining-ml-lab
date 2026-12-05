@@ -19,7 +19,7 @@ from typing import List, Dict, Any
 import sys
 sys.path.insert(0, 'src')
 
-from minerl.multispec_config import multispec_params, multispec_rl_hero, MultiSpecParams
+from minerl.multispec_config import multispec_params, MultiSpecParams
 from minerl.multispec import make_multispec_mine_and_scenario, MultiSpecSim
 from minerl.multispec_rules import StockpileOptimizingRule, run_episode
 from minerl.rl_multispec import MultiSpecRLAgent, MultiSpecRLConfig, run_rl_episode

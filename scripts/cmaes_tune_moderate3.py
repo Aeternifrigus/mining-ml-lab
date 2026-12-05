@@ -3,13 +3,13 @@ import numpy as np
 import sys
 sys.path.insert(0, 'src')
 
-from minerl.multispec_config import MultiSpecParams, multispec_rl_hero
+from minerl.multispec_config import MultiSpecParams, multispec_high_uncertainty
 from minerl.multispec import make_multispec_mine_and_scenario, MultiSpecSim
 from minerl.multispec_rules import StockpileOptimizingRule, run_episode
 
 
 def create_moderate3_params():
-    base = multispec_rl_hero().to_dict()
+    base = multispec_high_uncertainty().to_dict()
     test = dict(
         base_price=110.0, proc_cost=3.0,
         band_lo=50.0, band_hi=70.0, band_penalty=5.0,

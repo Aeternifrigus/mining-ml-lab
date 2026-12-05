@@ -2,7 +2,7 @@
 
 ## Status and chronology
 
-This is a new exploratory study after several failed gates. It does not reopen or alter any earlier study or result. The routing follow-ups, ROM PPO attempts, Phase 5, Phase 6, and the learned congestion forecaster all failed their preregistered policy-success criteria. The congestion forecaster reduced validation forecast error by 76% for queue wait and 78% for route arrival, but all 6 size-condition policy cells failed on final mines. Earlier Moderate 3 PPO also failed its overall criteria despite positive validation headroom. The historical RL Hero claim remains withdrawn.
+This is a new exploratory study after several failed gates. It does not reopen or alter any earlier study or result. The routing follow-ups, ROM PPO attempts, Phase 5, Phase 6, and the learned congestion forecaster all failed their preregistered policy-success criteria. The congestion forecaster reduced validation forecast error by 76% for queue wait and 78% for route arrival, but all 6 size-condition policy cells failed on final mines. Earlier Moderate 3 PPO also failed its overall criteria despite positive validation headroom.
 
 This study gives RL one narrower role: choose whether and where to drill for information about upcoming geology. The frozen conventional policy continues to choose digging, stockpile assignment, and reclaim. This is a sequential information-acquisition problem, not an end-to-end replacement of mine operations. The hypothesis is that a policy trained on delayed simulator outcomes can time geological information acquisition better than the existing fixed drill rule. This is not a claim that RL has already succeeded.
 

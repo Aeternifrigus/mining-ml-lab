@@ -86,7 +86,7 @@ def main():
         lines += ["[Conditional PPO, memory ablation and final results](rl_report.md)"]
     else:
         raise RuntimeError("The qualifying gate requires its conditional PPO and final evaluation")
-    lines += ["", "[Preregistration](../../PREREGISTRATION_ROM_JOINT_SYNTHETIC.md) · "
+    lines += ["", "[Preregistration](../../docs/experiments/PREREGISTRATION_ROM_JOINT_SYNTHETIC.md) · "
               "[Paired mine data](gate.json) · [Frozen tuning selections](selected.json)"]
     (OUT / "report.md").write_text("\n".join(lines) + "\n")
 

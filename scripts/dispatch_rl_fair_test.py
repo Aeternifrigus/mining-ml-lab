@@ -45,7 +45,7 @@ def digest(path):
 
 
 def config():
-    files = ("PREREGISTRATION_RL_FAIR_TEST.md", "scripts/dispatch_rl_fair_test.py",
+    files = ("docs/experiments/PREREGISTRATION_RL_FAIR_TEST.md", "scripts/dispatch_rl_fair_test.py",
              "scripts/dispatch_rl_fair_sim.py", "src/minerl/dispatch_v3.py",
              "src/minerl/dispatch_rom_control.py", "src/minerl/dispatch_rom_confirm.py",
              "src/minerl/dispatch_rom_routing_v2.py", "scripts/dispatch_rom_routing_v2.py",

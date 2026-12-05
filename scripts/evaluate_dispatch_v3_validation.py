@@ -47,9 +47,9 @@ def policy_for(size, name):
 
 
 def configuration():
-    files = ("PREREGISTRATION_DISPATCH_V3.md", "PREREGISTRATION_DISPATCH_V3_AMENDMENT.md",
-             "PREREGISTRATION_DISPATCH_V3_AMENDMENT2.md", "PREREGISTRATION_DISPATCH_V3_AMENDMENT3.md",
-             "DISPATCH_V3_SCENARIO.md", "src/minerl/dispatch_v3.py",
+    files = ("docs/experiments/PREREGISTRATION_DISPATCH_V3.md", "docs/experiments/PREREGISTRATION_DISPATCH_V3_AMENDMENT.md",
+             "docs/experiments/PREREGISTRATION_DISPATCH_V3_AMENDMENT2.md", "docs/experiments/PREREGISTRATION_DISPATCH_V3_AMENDMENT3.md",
+             "docs/experiments/DISPATCH_V3_SCENARIO.md", "src/minerl/dispatch_v3.py",
              "scripts/tune_dispatch_v3.py", "scripts/evaluate_dispatch_v3_validation.py")
     hashes = {name: sha256((ROOT / name).read_bytes()).hexdigest() for name in files}
     selected = {str(size): {name: selected_parameters(size, name)[1] for name in POLICIES}

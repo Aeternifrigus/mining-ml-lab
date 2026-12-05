@@ -32,4 +32,4 @@ The initial tuning exposed an ineffective one-truck delivery forecast. The full 
 
 To reproduce in a fresh results directory, run `python scripts/drift_experiment.py --workers 8` with NumPy 2.5.5, SciPy 1.18.1, pycma 4.6.0 and Torch 2.15.0.
 
-[Preregistration](../../PREREGISTRATION_DRIFT.md) · [Scenario assumptions and sources](../../DRIFT_V1_SCENARIO.md) · [Validation data](drift_v1_gate.json) · [Run log](drift_v1_run.log)
+[Preregistration](../../docs/experiments/PREREGISTRATION_DRIFT.md) · [Scenario assumptions and sources](../../docs/experiments/DRIFT_V1_SCENARIO.md) · [Validation data](drift_v1_gate.json) · [Run log](drift_v1_run.log)

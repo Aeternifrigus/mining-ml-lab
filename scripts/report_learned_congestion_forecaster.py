@@ -31,7 +31,7 @@ def main():
     lines = [
         "# Learned congestion forecaster", "",
         "This is a supervised public-state forecasting study, not end-to-end RL. It follows the "
-        "failed dispatch and ROM PPO studies listed in the [preregistration](../../PREREGISTRATION_LEARNED_CONGESTION_FORECASTER.md). "
+        "failed dispatch and ROM PPO studies listed in the [preregistration](../../docs/experiments/PREREGISTRATION_LEARNED_CONGESTION_FORECASTER.md). "
         "Earlier results remain unchanged.", "",
         f"**Forecast accuracy gate: {'PASS' if gate['passed'] else 'FAIL'}.** "
         f"Training generated {manifest['episodes']} tuning-mine episodes and "
@@ -117,7 +117,7 @@ def main():
                 lines.append(f"| {row['size']} | {condition(row['stress'])} | {row['candidate']} | "
                              f"{mine['seed']} | {mine['delta']:+,.0f} | {mine['candidate']:,.0f} | "
                              f"{mine['reference']:,.0f} |")
-    lines += ["", "[Preregistration](../../PREREGISTRATION_LEARNED_CONGESTION_FORECASTER.md) · "
+    lines += ["", "[Preregistration](../../docs/experiments/PREREGISTRATION_LEARNED_CONGESTION_FORECASTER.md) · "
               "[Accuracy gate](forecast_gate.json) · [Final paired results](final.json)"]
     (OUT / "report.md").write_text("\n".join(lines) + "\n")
 

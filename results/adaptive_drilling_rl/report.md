@@ -2,7 +2,7 @@
 
 ## Executive summary
 
-PPO is used as a bounded information-acquisition policy. It chooses no drill or one unrevealed face; the frozen tuned rule controls digging, assignment, and reclaim. The study uses only generated simulator mines and follows the separate exploratory protocol in the [preregistration](../../PREREGISTRATION_ADAPTIVE_DRILLING_RL.md).
+PPO is used as a bounded information-acquisition policy. It chooses no drill or one unrevealed face; the frozen tuned rule controls digging, assignment, and reclaim. The study uses only generated simulator mines and follows the separate exploratory protocol in the [preregistration](../../docs/experiments/PREREGISTRATION_ADAPTIVE_DRILLING_RL.md).
 
 On 200 fresh final mines, all three PPO seeds passed the registered mean, median, confidence-interval, and loss-rate gate against the tuning-selected thresholded drilling rule. The lift was +2.88% to +4.38% on mean and +5.34% to +5.50% on median. The no-drill policy was nearly tied and had higher mean profit than one PPO seed, so the result is a scoped win over the selected drilling rule, not evidence that RL beats every baseline.
 

@@ -14,7 +14,7 @@ The earlier record is:
 | Stockpile V4 | Information and final RL gates | Opportunity gates passed, final RL criteria failed. |
 | Stockpile V5 | Validation of learned grade correction | Zero correction selected. |
 | Stockpile V5b | Held-out PPO uplift | Intervals included zero. |
-| Moderate 3 original comparison | Exploratory RL Hero claim against untuned rule | Claim withdrawn after identifying the weak reference, a loss-making scenario, and test-seed leakage. |
+| Moderate 3 original comparison | Exploratory curriculum comparison against an untuned rule | Claim withdrawn after identifying the weak reference, a loss-making scenario, and test-seed leakage. |
 | Moderate 3 checkpoint audit | Paired profit against retuned rule, constant draw, and idle | Plus 0.361M versus retuned rule, but constant-draw and idle checks failed. |
 | Moderate 3 bounded costs | Loss-size and idle gates | Loss-size gate passed, idle gate failed. |
 | Moderate 3 tail calibration | Validation and final RL | Validation passed, 0 of 3 final seeds passed. |
@@ -35,7 +35,7 @@ The earlier record is:
 | Eight-shovel ROM joint RL8 | Planner imitation plus PPO | Failed, 0 of 3 seeds. Selected policies substantially underperformed the tuned rule. |
 | Eight-shovel ROM joint RL8 V2 | Tuned-rule imitation plus PPO and confidence fallback | Failed, 0 of 3 seeds. Final mean lift versus the tuned rule was negative in both conditions for every seed. |
 
-The withdrawn RL Hero claim remains withdrawn. This protocol does not reopen or revise any earlier gate.
+This protocol does not reopen or revise any earlier gate.
 
 ## Question and fixed environment
 
